@@ -34,15 +34,19 @@ The subsequent Phase 3 read-only Knowledge audit was separately authorized and c
 
 ## 4. Relationship to the original Phase 2 package
 
-The original Phase 2 files `00_START_HERE.md` and `15_Phase_2_Final_Review_and_Closure_Readiness.md` retain wording that founder acceptance is pending. That wording describes the package's state when those files were prepared and was not updated after the later acceptance.
+The original Phase 2 package files `00_START_HERE.md` and `15_Phase_2_Final_Review_and_Closure_Readiness.md` retain wording that founder acceptance is pending. They are part of the separately maintained Phase 2 package, not files in this repository. That wording describes the package's state when those files were prepared and was not updated after the later acceptance.
 
 This record closes that documentary-status gap without rewriting the original review history, changing Baseline v1.1, or reopening Phase 2. The original files remain historical records unless a separate versioned reissue is approved.
 
 ## 5. Supporting governance record
 
-- `DEIXEN_Phase_3_Knowledge_Audit_v1.1_FINAL/01_Executive_Audit_Report.md` — identifies Baseline v1.1 as accepted and describes its use as the audit baseline.
-- `DEIXEN_Phase_3_Knowledge_Audit_v1.1_FINAL/07_Phase_3_Final_Review_and_Closure.md` — records Phase 3 closure and distinguishes audit closure from repository synchronization.
-- `01_Authority_and_Status_Governance.md` in the Phase 2 Baseline v1.1 package — defines the baseline's relationship to Topic Decision Records, FDRs, and domain-specific authorities.
+The following are supporting artifacts in the separately delivered Phase 2 and Phase 3 packages; **they are not paths within this GitHub repository**:
+
+- Phase 3 Audit v1.1 package, `01_Executive_Audit_Report.md` — identifies Baseline v1.1 as accepted and describes its use as the audit baseline.
+- Phase 3 Audit v1.1 package, `07_Phase_3_Final_Review_and_Closure.md` — records Phase 3 closure and distinguishes audit closure from repository synchronization.
+- Phase 2 Baseline v1.1 package, `01_Authority_and_Status_Governance.md` — defines the baseline's relationship to Topic Decision Records, FDR-01–04, and domain-specific authorities.
+
+The package filenames are provided to preserve provenance; they must not be interpreted as repository-relative links or as evidence that those packages have been uploaded into this repository.
 
 ## 6. Scope of this record
 
