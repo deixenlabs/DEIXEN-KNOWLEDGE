@@ -360,7 +360,7 @@ presented a navy/blue color language as "durable" although colors are open
 | Platform Direction (not PWA/backend-first; not a rejection) | CLOSED | Karim | Carry forward |
 | Localization — Arabic + English, RTL + LTR (D11) | CLOSED | Karim | Build approach decided in Phase 3/5 |
 | Design Positioning | CLOSED | Karim | Carry forward |
-| Design Execution (colors, type, logo, identity) | CLOSED for the slice — approved design, typefaces, lockup B, `tokens.css` (07 D42, 2026-09-26); identity provisional | Karim | Carry into Phase 5 (Build Spec §2) |
+| Design Execution and approved slice identity (colors, type, logo, identity) | CLOSED for the slice — D42 was the initial design direction; D81 selected the DEIXEN Kit and D91 completed it as Kit v0.3 (raven-in-D mark, lockup A, route band K11, and associated visual rules). The older “identity provisional” status is superseded. The working product name remains provisional under Constitution §1, separately from visual identity | Karim | Kit v0.3 / 07 D91; any later change requires Karim's explicit approval. Outstanding source-file delivery and platform/accessibility checks remain separate tracked items |
 | Working name DEIXEN | PROVISIONAL | Karim | Reopen only on evidence (Constitution §1) |
 | Personal-first & Saudi/Gulf framing | CLOSED | Karim | Carry forward |
 | Vertical Slice rule; slice boundary (D8A) | CLOSED — path adjusted by D22; all path commands VERIFIED | Karim | Slice Build Spec (3.3) |
