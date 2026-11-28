@@ -1462,9 +1462,9 @@ an ordinary technical implementation choice, not decided here.
   note after the refused `ER`; the build shows the feedback note, then
   Coach; `P1-E` "Completion" keeps the "Correct in DEIXEN" head before
   Coach — both what §7C item 4 says ("after its feedback note"). (b) The
-  desktop margin's notes scroll and bring the newest into view, because at
-  1024 and 1280 three refused `ER` with Coach and the offer ran over the
-  hint buttons (found in the screenshots, fixed, tested); while it scrolls
+  notes region scrolls and brings the newest information into view, because
+  at 1024 and 1280 three refused `ER` with Coach and the offer ran over the
+  hint buttons (found in first-build checks, fixed, tested); while it scrolls
   the notes block is a keyboard stop. (c) At the end of an assessment on a
   phone: the end note, then the completing entry's notes with
   `coach.fxpDone`, then the marker's words. (d) One older component test
@@ -3091,49 +3091,26 @@ If a dependency has not landed:
   `CLAUDE.md`, `deixen-app` (until
   the build).
 
-### Historical visual-design decision record — superseded by Decision 100
+### Current visual-approval boundary
 
-- **Decision 91 — Historical record only; superseded by Decision 100 (2026-11-28).** This entry no longer carries current visual authority. Decision 100 governs the current visual-approval status.
+No previous visual approval is current or should be used as a reference.
+Decision 100 is the sole authority for visual-approval status. Scenario Bank
+rules below are product and workflow decisions; they do not approve a visual
+presentation.
 
-- **Decision 92 — Scenario Bank v1: the Scenario Bank is a case page, and the scenario runs as a mode inside the Terminal.
-  Closed — Karim, 2026-10-23** (D29 item 1: product structure; in the project chat, answering the project lead's question
-  in the D91 build task: «سجّله ونفّذه (موصى به)» — record it and build it, the recommended option) **and by delegation
-  D29** (the details in (c), reversible by Karim). Self-review by the project lead, not an independent review (Constitution
-  §9). Basis: `DEIXEN_Identity_Closure_2026-10-22.md` §3 ("the scenario runs as a mode inside the Terminal"; product
-  structure, kept out of the identity) and D91 (k) as drafted, which left it to its own decision and an impact check.
-  **(a) The Scenario Bank area is a case page.** It holds no Terminal and no record. It opens with the route band (D91 (c);
-  as a scenario-case experience, drawn only from the scenario's own task data (`tasks.scenario`, JED to DXB). Under it, the case in
-  existing words only: `scn.title`; `scn.brief`; `ui.objective` with `scn.objective`; `ui.brief.constraints` with
-  `scn.constraints`; the case's result exactly as the scenario row shows it (Build Spec §7B item 19: `ui.growth.completed`,
-  or the dash with `ui.dash.notCompleted`); one primary button, `ui.fd.openScenario`; and `ui.fd.moreScenarios` labelled
-  `ui.planned`, not a link (no false affordance). No string is added. Opening the page records nothing.
-  **(b) The scenario runs as a mode inside the Terminal**, as the assessment does (03: assessment and practice are modes of
-  one practice environment). `ui.fd.openScenario`, on the case page and on the Flight Deck, opens the Terminal in scenario
-  mode, not yet started: the screen `P1-06` draws (`ui.mode.scenario`, the brief, objective and constraints, an empty
-  Terminal), now in the Terminal area. `scenario_started` is still recorded at the learner's first entry or first accepted
-  hint there (the D57 (e) trigger, unchanged); until then nothing is recorded and leaving asks nothing.
-  **(c) Areas and leaving. Amends D57 (e) and D59 (d).** `SCENARIO_SESSION` is in the Terminal area. While a scenario
-  runs, the Terminal link is the link to the area the learner is already in: nothing is asked and nothing changes. The
-  Scenario Bank link, like every other way out, asks first (D56); Leave records `scenario_ended` with `result` `abandoned`
-  and opens the case page. A scenario not yet started is not running: the Terminal link opens practice and the Scenario
-  Bank link the case page, and nothing is asked. After a scenario has ended, the Terminal link leads back to practice
-  (Build Spec §7A item 1) and `ui.fd.openScenario` opens a new, not-yet-started scenario.
-  **(d) What does not change:** events and event fields (§11); the run rules (§7A items 1 and 11); what "the scenario
-  completed" means (D59 (a)); the scenario and assessment rows (D59 (b)); the Flight Deck's one recommended action (§7B item
-  11 (d)); Growth; the scenario's content and its feedback; the engine; Coach in the scenario (§7C item 5); the assessment;
-  the five areas (03). The approved board `P1-06` stays the record of the scenario screen's content; only its current area
-  changes.
-  **(e) Impact check.** D57 (e), D59 (d): amended by (b)–(c). Build Spec §7B item 15 and item 20 ("Areas"): rewritten to
-  match. 03: not affected — the Scenario Bank stays one of the five areas, "realistic operational cases", and running the
-  case in the Terminal serves its rule that scenarios "connect to operational practice, not stand alone". LXA §8–§9
-  (`SCENARIO_SESSION`: the Terminal framed by the scenario's objective and constraints; Transition 2): unchanged. 06 (the
-  Coach's scenario touchpoint stays in the Terminal's DEIXEN panel): unchanged. The old screen materials are not current design references under D100.
-  unchanged. In the app: `src/ui/Shell.tsx` (screens, areas, leaving), a new case page, styles and tests; the bridge is
-  unchanged (`openScenario()` and `openPractice()` already behave as (b)–(c) need).
-  Files changed: 07 (this decision; the status line; current state), 13, 00 (A10), Execution Plan (status line, §7), Build
-  Spec (status line, §7B items 15 and 20). Reached by the same build branch as D91 in `deixen-app`.
+- **Decision 92 — Scenario Bank v1: case discovery and scenario execution inside the Terminal. Closed — Karim, 2026-10-23.** This decision establishes the Scenario Bank as the case-discovery area and scenario execution as a mode inside Terminal. It records functional and content boundaries only; it does not approve screen layout, composition, styling, or other visual treatment.
 
- * **Decision 93 — Project lead role and standing technical delegation moved from Claude (Opus) to Gemini. Closed — Karim, 2026-10-25** (D29 item 4: a change to the governance set and role assignment). Karim moves the project lead role (review, editing, synchronization, Amadeus verification under Decision 12, and execution preparation/implementation within authority) and the standing technical delegation of Decision 29 from Claude (Opus) to Gemini (Gemini 4 Argon as primary project lead). Roles attach to tasks, not model names. Self-reviews remain labeled as self-reviews under Decision 17. All boundaries of Decision 29 and the non-delegable Amadeus Verification Standard (Decisions 12, 13) remain unchanged. Operating Constitution §9, Execution Plan §2, and 07 Decisions 17 and 29 are read with this substitution going forward.
+  **(a) Case discovery.** The Scenario Bank presents a case before the learner starts an attempt. The case is sourced only from its own scenario task data (`tasks.scenario`), including its title, brief, objective, constraints, and truthful result state. The case page itself holds no Terminal session and no active booking. It offers the approved action to open the scenario; any feature not available in the current product scope must be truthfully identified as planned or unavailable. Opening the case page records no attempt and creates no evidence.
+
+  **(b) Scenario execution.** Choosing Open scenario enters the Terminal in scenario mode but does not start the attempt. The event `scenario_started` is recorded only at the learner's first entry or first accepted hint, following the attempt-start rule in Build Spec §7A item 1. Until that trigger occurs, no scenario attempt is recorded. Scenario execution uses the Terminal simulator and remains distinct from ordinary practice and from formal assessment.
+
+  **(c) Area and leaving semantics.** `SCENARIO_SESSION` belongs to the Terminal area. While a scenario is running, leaving the active attempt follows the existing confirmation and abandonment rules in D56 and Build Spec §7A. Leaving records `scenario_ended` with result `abandoned`; an abandoned attempt is neither passed nor failed. Returning to the Scenario Bank after a scenario ends allows a new, not-yet-started attempt. The relationship between active Terminal tasks and navigation remains governed by these functional rules, not by any earlier screen arrangement.
+
+  **(d) Preserved contracts.** This decision changes no event field, event type, scenario completion criterion, assessment rule, skill state, transfer scope, evidence formula, Growth meaning, engine behavior, or Amadeus truth. The existing scenario and assessment contracts remain distinct. Home's learner-orientation and next-action responsibilities remain governed by D98 and their owning sources. Coach's scenario touchpoint remains within Terminal under the current Coach contract.
+
+  **(e) Implementation and impact record.** The changes were synchronized to the Build Spec, decision register, Execution Plan, and application implementation. The application merge is recorded under Decision 94. This implementation history is not a visual reference or approval. Any future visual presentation of case discovery or scenario execution requires separate authorization and Karim's explicit approval under D100.
+
+* **Decision 93 — Project lead role and standing technical delegation moved from Claude (Opus) to Gemini. Closed — Karim, 2026-10-25** (D29 item 4: a change to the governance set and role assignment). Karim moves the project lead role (review, editing, synchronization, Amadeus verification under Decision 12, and execution preparation/implementation within authority) and the standing technical delegation of Decision 29 from Claude (Opus) to Gemini (Gemini 4 Argon as primary project lead). Roles attach to tasks, not model names. Self-reviews remain labeled as self-reviews under Decision 17. All boundaries of Decision 29 and the non-delegable Amadeus Verification Standard (Decisions 12, 13) remain unchanged. Operating Constitution §9, Execution Plan §2, and 07 Decisions 17 and 29 are read with this substitution going forward.
 
 * **Decision 94 — D90 accepted; application PR #1 merge and Scenario Bank SRCTCR route-node fix (PR #2) recorded; I-46 command-specific route independence rule decided. Partly closed — Karim (D90 acceptance) and by delegation D29 (SRCTCR fix and I-46 rule), 2026-10-25.**
   (a) **D90 acceptance:** Karim accepts the before-Phase-6 batch of Decision 90 merged into deixen-app main at 9efcbe0 (F-04 (C), F-06 (a)–(c), F-14 (a), and app I-36).
