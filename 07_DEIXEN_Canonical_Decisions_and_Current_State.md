@@ -103,7 +103,7 @@ Karim's learner test (the Phase 5 gate). No implementation or design
 execution is authorized by this status alone; each follows its Execution
 Plan gate.
 
-**Design and visual status:** Design Positioning remains closed: DEIXEN is professional, operational, serious aviation-operations software. **No visual identity or detailed visual-design baseline is currently approved (Decision 100, 2026-11-28).** Product structure and non-visual experience decisions remain governed by their owning records. The accessibility, localization, responsive, and anti-pattern requirements in 04 remain applicable. Decision 100 is a governance/status correction only: it does not redesign the application or authorize visual implementation. Any future visual exploration requires separate authorization from Karim and his explicit approval before adoption.
+**Product UX and visual status:** DEIXEN's product scope remains aviation travel-operations training and work simulation, as defined in 03. **No visual identity or detailed visual-design baseline is currently approved (Decision 100, 2026-11-28).** File 04 now owns non-visual UX constraints, accessibility, localization, and task-specific validation expectations only. Decision 100 does not authorize visual exploration, redesign, or implementation. Any future visual work requires a separate authorization and Karim's explicit approval before adoption.
 
 
 **Visual-authority interpretation — Decision 100.** Any visual treatment,
@@ -151,9 +151,9 @@ applies.
   boundary is Decision 8A below.
 
 ### Design — owned in detail by `04_DEIXEN_Canonical_Design_System.md`
-- Product Positioning — **Closed.** DEIXEN reads as professional,
-  operational, serious aviation-operations software — never a consumer app,
-  classroom product, generic LMS, or entertainment dashboard.
+- Product Positioning — **Closed.** DEIXEN is a training and work-simulation
+  product for aviation travel operations; it is not a travel-booking product,
+  airline, travel agency, generic course library, or certification provider.
 - Visual identity and detailed visual design — **OPEN under Decision 100
   (2026-11-28).** No visual identity or detailed visual-design baseline is
   currently approved. Future visual exploration requires separate
