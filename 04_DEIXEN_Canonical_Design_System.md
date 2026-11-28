@@ -67,9 +67,11 @@ as Non-Negotiable Product Rule #2 in
 > D91 supersedes the earlier Kit v0.2.1/pre-choice state where they differ.
 > The product working name remains provisional under Constitution §1; that is
 > separate from the approved visual identity. Later identity alternatives are
-> proposals unless Karim explicitly approves a superseding change. The
-> outstanding source-file delivery and platform/accessibility checks remain
-> separately tracked in 13; they do not reopen the identity decision.
+> proposals unless Karim explicitly approves a superseding change. Outstanding
+> source-file delivery, platform/accessibility checks, and the post-choice
+> design questions listed separately in 13 (including G4/G6 and the remaining
+> critic follow-ups) remain open on their own terms; they do not reopen or
+> silently alter the approved identity.
 
 **Current slice identity — CLOSED under 07 Decision 91.** The approved
 visual baseline is DEIXEN Kit v0.3, including the raven-in-D mark with
