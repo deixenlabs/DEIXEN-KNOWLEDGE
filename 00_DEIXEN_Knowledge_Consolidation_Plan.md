@@ -25,8 +25,8 @@ length, or the word "Canonical" in its title.
 
 | File | Role | Status |
 |---|---|---|
-| `DEIXEN_Operating_Constitution.md` | Working method, authority, evidence discipline, roles | Approved by Karim; §9 and a §8 clarification amended 2026-09-24; §5 repository address 2026-09-25, decided by Karim 2026-10-03 (07 D71) |
-| `DEIXEN_Execution_Plan.md` | Phases, gates, current phase | Approved by Karim, 2026-09-24 |
+| `DEIXEN_Operating_Constitution.md` | Working method, authority, evidence discipline, roles | Approved by Karim; §9 and a §8 clarification amended 2026-09-24; §5 repository address 2026-09-25 (07 D71); current team and delegation amended 2026-11-28 (07 D99) |
+| `DEIXEN_Execution_Plan.md` | Phases, gates, current phase, current role assignments | Approved by Karim, 2026-09-24; current team allocation synchronized 2026-11-28 (07 D99) |
 | `08_DEIXEN_Canonical_AI_Working_Rules_and_Dev_Process.md` | AI working rules, verification loop, dev process | Canonical (07 D16); renamed from `…_UNIFIED_PROPOSED.md` |
 
 ## A2. Canonical project truth
@@ -149,6 +149,7 @@ changes no decision and no current file.
 - 07 D95 (Lesson rewrite criteria standard v1.5 aligned with canonical decisions for F-08 preparation: 13-criterion framework N1–N4, P1–P6, T1–T3 with 5 canonical alignments) → 06, Curriculum Ledger, 13, this file (A10), 07 current state — impact check done 2026-10-25.
 - 07 D96 (F-08 Beginner Lessons formal acceptance and repository integration for L01-AN through L10-FQD in EN and AR; unverified concepts strictly untaught; U-14 resolved per approved task wording; F-21 content parity) → `text.json`, `text-1.json`, `deixen-app/content/{en,ar}/text.json`, `tests/content/content.test.ts`, 06, 13, this file (A10), Execution Plan §7, 07 current state — impact check done 2026-10-27.
 - 07 D97 (Native cumulative Ghost Mode and isolated independent workflow assessment: S2-28 and S2-74 closed; F-07 preserved; assessment isolation and task distinction; seven conditions of D97 (e) before first affected Phase 6 assessment) → 07 current state, Build Spec §7A item 11, §8, §9, 06 (Ghost Mode architecture), Execution Plan §7, 13, this file (A10) — impact check done 2026-10-28.
+- 07 D99 (current project team and role allocation: Fable 5.2 at two strategic engagements; Claude Opus as standing Project Lead and Implementation Executor with D29 delegation; Claude Sonnet and Haiku as Implementation Executors; no other model/tool has an active role absent Karim's decision) → 07 current state, Constitution §9, Execution Plan §2/§6, 08 §9.4, 13, this file (A1/A10). D17/D93 role assignments are superseded only where inconsistent; D29 reserved matters and D12/D13 non-delegable Amadeus rules remain unchanged. App-specific execution-instruction files are not updated by this governance change and require a separate task-bound review before the next implementation assignment.
 
 **Repository note (2026-09-26).** Checked by Claude against the Project: the
 12 files of the Phase 4 gate are current in the repository (see 13). The
