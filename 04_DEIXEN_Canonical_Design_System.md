@@ -60,32 +60,50 @@ as Non-Negotiable Product Rule #2 in
 > the kit and, after Step 4, in `tokens.css`; this document keeps principles,
 > accessibility, breakpoints and anti-patterns, which the identity must still
 > meet (WCAG 2.1 AA wins where a value fails, 07 D81 (e) item 2).
+>
+> **Update 2026-10-23 (07 Decision 91) — approved identity completed for the slice.**
+> The DEIXEN Kit v0.3 is the current approved identity, including the raven-in-D
+> mark with lockup A, route band K11, and the associated approved visual rules.
+> D91 supersedes the earlier Kit v0.2.1/pre-choice state where they differ.
+> The product working name remains provisional under Constitution §1; that is
+> separate from the approved visual identity. Later identity alternatives are
+> proposals unless Karim explicitly approves a superseding change. The
+> outstanding source-file delivery and platform/accessibility checks remain
+> separately tracked in 13; they do not reopen the identity decision.
 
-**Design Execution — OPEN (pre-choice framing; closed for the slice by 07 D42).** Exact colors and token values, typography/font
-choices, logo/wordmark, visual identity, composition and layout language,
-imagery, visual effects, detailed visual hierarchy, and overall visual
-expression are all genuinely reopened for the next dedicated design phase.
-This is what the rest of this document actually describes: NEW's abstract
-principles below (what colors/typography/motion should *mean and do*) and
-OLD's real, previously-built tokens further below are both **inputs to that
-open exploration**, not settled outcomes.
+**Current slice identity — CLOSED under 07 Decision 91.** The approved
+visual baseline is DEIXEN Kit v0.3, including the raven-in-D mark with
+lockup A, route band K11, and the associated approved visual rules. D91
+updates the earlier D81 kit where specified and closes the identity for the
+slice. The product working name remains provisional under Constitution §1;
+that is separate from visual-identity approval. Any later alternative logo,
+wordmark, or identity exploration remains a proposal until Karim explicitly
+approves a superseding change. Outstanding source-asset delivery and
+platform/accessibility checks are tracked separately in 13; they do not make
+the identity decision provisional.
 
-**Explicit non-interpretation:** none of this should be read as approving
-the earlier dark-navy/blue execution, nor as rejecting it. It is preserved
-purely as historical evidence and design input, with equal standing to any
-fresh direction the next design phase considers.
+**Historical pre-choice design framing — superseded for the approved slice
+by D81 and D91.** The following paragraphs preserve the questions and
+materials that were open before Karim selected the DEIXEN Kit and completed
+it as Kit v0.3. Statements below that colors, typography, logo/wordmark,
+visual identity, composition, imagery, or visual expression are open describe
+that earlier stage only; they are not the current design status. The durable
+principles, accessibility requirements, breakpoints, and anti-patterns below
+remain applicable alongside the approved Kit.
 
-*For context, not as something to resolve here:* NEW's own internal
-"Pre-Phase 3 Design Arbitration Outcome" concluded that its five-area
-architecture, Terminal centrality, and overall visual direction should be
-preserved rather than reopened. The architecture/Terminal-centrality part of
-that conclusion is unrelated to design and remains correctly closed per
-`03_DEIXEN_Canonical_Product_and_Architecture.md`. The visual-direction
-part of that same conclusion is the part superseded by the Design Execution
-reopening above — not because the arbitration was wrong, but because a newer,
-more specific instruction says this question gets a fresh look.
+**Historical non-interpretation.** The earlier dark-navy/blue execution is
+preserved as historical evidence only. It is neither the current approved
+identity nor a competing design with equal governing standing to Kit v0.3.
 
-## Design Identity (principle level — durable regardless of final visual outcome)
+*For historical context only:* NEW's internal "Pre-Phase 3 Design Arbitration
+Outcome" concluded that its five-area architecture, Terminal centrality, and
+overall visual direction should be preserved rather than reopened. The
+architecture/Terminal-centrality part remains closed per
+`03_DEIXEN_Canonical_Product_and_Architecture.md`. The visual-direction part
+was a pre-choice rationale; D81/D91 subsequently establish the approved
+identity for the slice.
+
+## Design Identity (durable principles supporting the approved Kit v0.3)
 
 DEIXEN should feel professional, precise, intelligent, calm under
 pressure, operational, trustworthy, modern, and global — closer to flight
@@ -96,10 +114,12 @@ responsibility."*
 
 **Color language — historical input, not binding.** The paragraph below is
 the earlier generation's color language, written around the dark-navy/blue
-execution. Exact palette: the approved `tokens.css` (07 D42); light-led direction
-(07 D31); what stays durable is the principle that color carries meaning
-(focus, primary action, relationships, success, warning) rather than
-decoration. Earlier wording: deep navy/dark backgrounds for
+execution. Its exact palette and light-led direction (`tokens.css`, 07 D42;
+07 D31) are historical and superseded where D81/D91 specify otherwise. The
+current slice identity and approved color jobs are governed by Kit v0.3 and
+the corresponding app token file. What stays durable is the principle that
+color carries meaning (focus, primary action, relationships, success,
+warning) rather than decoration. Earlier wording: deep navy/dark backgrounds for
 focus and reduced visual noise; a confident accent color (electric
 blue/periwinkle in NEW's language) for active states and primary actions;
 cyan-family tones for connections/routes/data relationships; a mint/green
