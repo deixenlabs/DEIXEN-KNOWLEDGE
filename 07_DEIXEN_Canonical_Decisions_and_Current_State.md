@@ -903,7 +903,7 @@ an ordinary technical implementation choice, not decided here.
   `out_of_scope` entries never move it; `FQD` only through a lesson or its
   own wrong entry. The starting point written in the previous handoff
   ("the first required step in path order without a valid entry") was
-  checked against the approved design and rejected: after a refused `ER`
+  checked against the hint and evidence rules and rejected: after a refused `ER`
   with `TK` missing it names `TK`, so Partial Reveal — `ER` only, §7A item
   10 — could never be offered where `P1-04b` and `P1-E` draw it and where
   `reveal.ER` / `er.partial.*` are meant to be used; and a learner who had
@@ -1499,7 +1499,7 @@ an ordinary technical implementation choice, not decided here.
   Closed — by delegation (D29), 2026-10-01.** Self-review (D17), with a
   read-only read of the app (`docs/DECISIONS.md` T9–T10, `docs/ISSUES.md`,
   the whole test tree listed, the accessibility and breakpoint browser
-  tests, the panel and wordmark code). Knowledge sync checked first: the
+  tests, the navigation and application interaction code). Knowledge sync checked first: the
   GitHub main folder holds the D62 files (07 "Decision 62", 13 "build step
   5 complete", the Execution Plan "07 D62", the Build Spec "app I-22").
   The rules are in a new Build Spec **§7D** (10 items). No event field,
@@ -1641,7 +1641,7 @@ an ordinary technical implementation choice, not decided here.
   I-23 and I-24 CLOSED by 07 D64, in the words of D64; T12 records both
   as closed and its `CLAUDE.md` §8 table reads ✔ on every line, leaving
   only "What no automated check proved". `tokens.css` is byte-identical
-  with `design/phase4/tokens.css` (sha256 as D42); the three content files
+  with the archived token-file hash recorded in the implementation report; the three content files
   are byte-identical with the knowledge files, 220 keys in each string
   file. **Only asserted:** 9B's own final runs — 1070 / 1070
   unit/component and 268 / 268 browser, the slow test 2.1 s, typecheck
@@ -2090,7 +2090,7 @@ Decision: Adopt LXA §22, which Build Spec §12 deferred "until real learner tes
 - In Ghost Mode, through an annotation step added to 06's schema (type / pause / reveal / annotate), with text written for the demonstration.
 - In practice, on request, beside the learner's own displays. Diagnostic only: not events, no effect on independence.
 - One owner for first-display explanations: these annotations, not Coach. The Learning touchpoint stays as D61 serves it, and is revisited after the re-test.
-- Shown with the existing margin-note and leader pattern (S3-04). *Replaced 2026-10-15 by Decision 86 (the opened display): the chosen identity removed this pattern (Decision 81 (e) item 4; Decision 84 (f)).*
+- The annotation's former visual presentation is withdrawn under D100. Its functional scope, source limits, task-answer protection, and accessible equivalent remain governed by Decisions 86–87.
 - *Content and scope settled 2026-10-15 by Decision 87: U-items are named with a dashed line and "not taught", never their meaning (Decision 86 (b)); `FQD` and `FXP` are left out until after the re-test (F-11); the task's own line is read as a line whose names would answer a step not yet done; not on the assessment screen. Built and merged into `main` 2026-10-16 (Decision 88).*
 
 Sources: S2-09, S2-10, S2-27, S2-35, S2-60, S2-67. Cites S2-11, S2-73, S2-78, S2-80, S3-04, S3-08.
@@ -3011,7 +3011,7 @@ If a dependency has not landed:
   Execution Plan (status line, §7), Build Spec (status line, §2, §7E items
   2, 4, 8), `CLAUDE.md` (status line, §4, §5). Not affected: Constitution,
   03, 04, 06, 08, LDS/LXA, Verified Reference, content files (identical,
-  F-21), `design/phase4/`, `design/identity/`.
+  F-21). Any visual materials from that build period are nonbinding under D100.
 
 - **Decision 89 — F-07's LDS note written. Done — project lead by
   delegation D29, 2026-10-16** (a before-Phase-6 item of D69 (c); F-07
@@ -3088,7 +3088,7 @@ If a dependency has not landed:
   §7), Build Spec (status line, §7C item 5, new §7F), `text.json`,
   `text-1.json`, `slice.json`. Not affected: Constitution, 03, 04, 06, 08,
   LDS/LXA, Verified Reference (V-11 already names `APM`/`APE`),
-  `CLAUDE.md`, `design/phase4/`, `design/identity/`, `deixen-app` (until
+  `CLAUDE.md`, `deixen-app` (until
   the build).
 
 ### Historical visual-design decision record — superseded by Decision 100
@@ -3127,7 +3127,7 @@ If a dependency has not landed:
   match. 03: not affected — the Scenario Bank stays one of the five areas, "realistic operational cases", and running the
   case in the Terminal serves its rule that scenarios "connect to operational practice, not stand alone". LXA §8–§9
   (`SCENARIO_SESSION`: the Terminal framed by the scenario's objective and constraints; Transition 2): unchanged. 06 (the
-  Coach's scenario touchpoint stays in the Terminal's DEIXEN panel): unchanged. Design Brief and `design/phase4/`: records,
+  Coach's scenario touchpoint stays in the Terminal's DEIXEN panel): unchanged. The old screen materials are not current design references under D100.
   unchanged. In the app: `src/ui/Shell.tsx` (screens, areas, leaving), a new case page, styles and tests; the bridge is
   unchanged (`openScenario()` and `openPractice()` already behave as (b)–(c) need).
   Files changed: 07 (this decision; the status line; current state), 13, 00 (A10), Execution Plan (status line, §7), Build
