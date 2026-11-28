@@ -76,19 +76,7 @@ aviation operations careers generally, and organizations needing realistic
 workforce preparation. Read the current framing as this stage's validation
 strategy, not the product's ceiling.
 
-**Naming and approved brand identity.** "DEIXEN" is the current working
-name (provisional — see `DEIXEN_Operating_Constitution.md` §1); the earlier
-working name was "AeroBridge". Neither is a final product name. Separately,
-the approved brand identity for the current slice is the **DEIXEN Kit v0.3**
-under 07 Decision 91: the raven-in-D brand mark with lockup A and its
-associated approved visual rules. This supersedes the older pre-choice
-statement that the logo, wordmark, and brand identity remained open. The
-provisional product name does not make the approved visual identity
-provisional. Any later logo, wordmark, or identity exploration remains a
-proposal unless Karim explicitly approves a superseding change. Decision 91
-is the current identity authority; see
-`04_DEIXEN_Canonical_Design_System.md` for durable design principles and the
-historical design record.
+**Naming and visual-design status.** “DEIXEN” remains the working product name and is provisional under Constitution §1. No visual identity or detailed visual-design baseline is currently approved (07 Decision 100). No previous visual selection, design artifact, prototype, or implementation appearance is a current authority for future visual work. Product architecture and non-visual experience decisions remain governed by their respective canonical records. Any future visual exploration requires separate authorization and Karim's explicit approval before adoption or implementation.
 
 ## Information Architecture — Five Areas (current, approved)
 
@@ -137,10 +125,8 @@ onto Growth/Readiness; Scenario Bank is new — the earlier model folded
 scenario content into Practice rather than separating it. The earlier
 Progression screen was known as Flight Deck in the historical implementation
 and design records. That legacy label does not change the current Home name.
-The earlier model's actually-built Progression screen (real visual work with
-documented historical Karim approval — see
-`04_DEIXEN_Canonical_Design_System.md`) is legitimate prior work toward
-this structure, not orphaned effort.
+The earlier model's actually-built Progression screen is implementation
+history, not a current visual-design reference.
 
 Assessment is an internal state within the Learning/Practice journey, not a
 separate top-level area — consistent with the earlier model's own "one
