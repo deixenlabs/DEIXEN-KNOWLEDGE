@@ -90,6 +90,59 @@ source basis: The nine canonical files, the Operating Constitution, the
 > 8. **Roles and names.** Manus and ChatGPT have no project role. Owner:
 >    Karim (earlier records: "Malik").
 
+> **Current product reading rule — Decision 98 (2026-11-06), applied
+> 2026-11-28.** This rule applies to the whole draft and overrides older
+> wording below only where it conflicts with the current approved product
+> naming and area responsibilities.
+>
+> 1. **Status and authority.** This file remains a draft, not a canonical
+>    product decision or an approved implementation specification. Decision
+>    98 does not approve or promote this document. Where this draft conflicts
+>    with current approved product architecture or decisions, the upstream
+>    source wins; unresolved implications remain proposals.
+> 2. **First-area name.** The current user-facing name is **Home / الرئيسية**.
+>    This replaces Flight Deck / قمرة القيادة as the current area name.
+>    References to Flight Deck, Progression, or قمرة القيادة below are
+>    historical labels or legacy implementation references unless explicitly
+>    identified as a historical artifact; they are not current navigation
+>    labels and do not define Home's present responsibility.
+> 3. **Home responsibility.** Under 07 Decision 98 and file 03, Home orients
+>    the learner around the relevant current situation, presents the most
+>    useful next action supported by actual learner state and the current
+>    learning/work sequence, briefly explains why it is appropriate, and
+>    provides concise context about the wider professional-development
+>    journey. That wider journey is context, not a competing curriculum map,
+>    full catalogue, or detailed evidence report. Home must not invent
+>    progress, competence, or job-readiness.
+> 4. **Learning responsibility.** Learning has two connected experiences:
+>    (a) overview/discovery of learning paths or tracks and courses, with
+>    navigation to modules and lessons; and (b) a focused lesson experience
+>    centered on one learning objective at a time. The experience-level
+>    discovery hierarchy is **learning paths / tracks → courses → modules →
+>    lessons**. This does not settle the final curriculum data model,
+>    taxonomy, naming, ordering, prerequisite relationships, or content;
+>    those remain with the relevant evidence-based curriculum work and
+>    canonical owners. Unapproved or future-plan content must not be
+>    represented as available. Lesson or course completion is not proof of
+>    independent competence.
+> 5. **Preserved architecture and behavior.** The five areas remain Home,
+>    Learning, Terminal, Scenario Bank, and Growth. Terminal remains the
+>    operational heart; Scenario Bank remains case discovery/selection with
+>    scenario execution inside Terminal; Assessment remains within the
+>    existing learning/operational journey, not a sixth area. The customer,
+>    learner/professional, and work-task lifecycle contracts remain distinct.
+>    Decision 98 does not change Amadeus truth, curriculum content or order,
+>    learning mechanics, assistance, Coach, F-07, Ghost Mode, assessment,
+>    scenario-transfer, evidence, Growth, Terminal-record, event-schema, or
+>    Booking Chain semantics. The Booking Chain remains one operational
+>    workflow, not the complete curriculum, competency, or professional map.
+> 6. **Approval boundary.** Decision 98 approves only the high-level Home/
+>    Learning direction and Home's current name. It does not approve detailed
+>    screen layouts, components, navigation mechanics, responsive behavior,
+>    final curriculum taxonomy, recommendation algorithms, or application
+>    code. Detailed UX specifications and validation must precede a separate
+>    implementation authorization.
+
 # DEIXEN — Learning Experience Architecture (DRAFT, FIRST BUILD)
 
 > **Read this before anything else.** This document answers one question:
