@@ -1,6 +1,6 @@
 ---
 name: DEIXEN Decision Resolution Register
-status: CURRENT — rewritten 2026-09-24 (Execution Plan Phase 2). Replaces the 2026-09 version whose verdict was "READY TO ENTER KNOWLEDGE RECOVERY"; that version remains in repository history.
+status: CURRENT — synchronized 2026-11-28 through 07 Decision 98; tracks the numbered decision register and its open-item statuses, not the complete integrated target-product baseline.
 owns: The audited status of every known decision and open item, and the disposition of the Phase 1 review findings
 does not own: the decisions themselves (file 07 states them); Amadeus domain truth (DEIXEN_Amadeus_Verified_Reference.md, Phase 3)
 ---
@@ -12,6 +12,8 @@ does not own: the decisions themselves (file 07 states them); Amadeus domain tru
 > status and the open items around them.
 
 # DEIXEN — Decision Resolution Register
+
+**Current synchronization note — 2026-11-28.** This register is synchronized through **07 Decision 98 — Home naming and the Home/Learning experience direction**. Phase 2 — Target Product Baseline v1.1 is accepted and closed at the documentary-baseline level; see `PHASE_2_Target_Product_Baseline_v1.1_Founder_Acceptance_Record.md`. This file continues to track the numbered decisions and open-item statuses recorded here; it is not a substitute for the accepted integrated baseline, topic-specific decision records, FDR-01–04, or domain authorities. The historical introductory summary and dated updates below retain their original context.
 
 ## 1. Summary
 
@@ -548,6 +550,8 @@ presented a navy/blue color language as "durable" although colors are open
 | Lesson rewrite criteria standard v1.5 aligned with canonical decisions for F-08 preparation (07 D95) | CLOSED — Karim (v1.2 owner decisions) and by delegation D29 (canonical alignment corrections), 2026-10-25 (07 D95): 13-criterion framework (N1–N4, P1–P6, T1–T3) with 5 canonical alignments | Karim; Gemini (D29) | Governed F-08 rewrite |
 | F-08 Beginner Lessons: formal acceptance and repository integration (07 D96) | CLOSED — Karim, 2026-10-27 (07 D96): L01-AN through L10-FQD in English and Arabic; 5 unverified concepts untaught; U-14 resolved; merged into `DEIXEN-KNOWLEDGE` (PR #2, `f6a583a`) and `deixen-app` (PR #4, `dde5469`); F-21 byte parity verified; F-11 learner re-test is separate stage | Karim | — |
 | Native Cumulative Ghost Mode and Isolated Independent Workflow Assessment (07 D97) | CLOSED — Karim, 2026-10-28 (07 D97): closes S2-28 and S2-74; native cumulative Ghost Mode without state injection on isolated demo booking; F-07 preserved; assessment isolated in fresh session with clean booking and distinct task instance; seven conditions in D97 (e) before first affected Phase 6 assessment | Karim | Phase 6 chunk spec & tests |
+
+| Home naming and Home/Learning experience direction (07 D98) | CLOSED — Karim, 2026-11-06 (07 D98): Home / الرئيسية replaces Flight Deck / قمرة القيادة as the current user-facing name; Home prioritizes the learner's current need and most useful next action with concise context about the wider professional journey; Learning provides discovery for paths/tracks and courses followed by focused lessons; exact curriculum taxonomy, order, prerequisites, and detailed flows remain subject to curriculum design and validation; five areas, Terminal centrality, Scenario Bank, Growth, Booking Chain semantics, Amadeus truth, skill/evidence/assessment rules remain unchanged; app implementation is neither authorized nor claimed by D98 | Karim | Prepare and validate detailed Home/Learning UX specifications before implementation |
 
 ## 4. What Is Not Blocking
 
