@@ -467,10 +467,9 @@ an ordinary technical implementation choice, not decided here.
   no verified text exists — **one short training line**, labeled "Training
   message" (Decision 23, kind 2). Feedback texts, hints, Coach explanations
   and every other DEIXEN explanation live in a separate **DEIXEN panel**:
-  beside the Terminal on desktop, on demand on mobile (LXA §18). This refines
-  where Decision 23's three kinds are placed; it does not change what each
-  kind may say. File 06's error-message discipline (official message shown
-  verbatim, explanation alongside) is unchanged — the panel is "alongside".
+  as a separate DEIXEN explanation area. This preserves the distinction
+  between official system output and DEIXEN-authored explanation without
+  prescribing the explanation area's physical placement.
 - **Decision 31 — Superseded by Decision 100 (2026-11-28).** Historical entry retained for numbering and provenance only; it establishes no current project requirement.
 
 - **Decision 32 — Script and direction inside the Terminal. Closed — by
@@ -502,20 +501,16 @@ an ordinary technical implementation choice, not decided here.
   Terminal shows its first sentence, labeled; the rest of the same string
   appears in the DEIXEN panel. The split is made on the authored text before
   tokens such as `{RF_TEXT}` are filled. No text is rewritten.
-- **Decision 35 — Phase 4 validation matrix. Closed — by delegation (D29),
-  2026-09-25.** The refinement of direction A is checked on: the eight
-  learner states at 1440 and 390 px, in English and Arabic; Flight Deck and
-  Terminal practice at 320 / 360 / 430 / 768 / 1024 / 1280 px in English,
-  and in Arabic at 320 and 1024 px. This narrows the Design Brief §8 item 2
-  deliverable for the design phase only. It does **not** narrow the build:
-  the Definition of Done below still requires every state to pass at every
-  breakpoint of file 04, in both languages.
-- **Decision 36 — Terminal on a phone. Closed — by delegation (D29),
-  2026-09-25.** Terminal columns never wrap; the Terminal sheet pans
-  sideways (direction A's approach), so Amadeus layouts keep their verified
-  line structure. The pan must work by touch and by keyboard (file 04
-  keyboard rule); WCAG 2.1 reflow allows two-dimensional content such as
-  this to scroll.
+- **Decision 35 — Historical design-validation plan. Superseded by Decision 100.**
+  Its former viewport and visual-review matrix is not a current specification
+  or validation baseline. Each future implementation task must define its own
+  representative viewports and acceptance evidence under the current
+  accessibility, localization, and product requirements.
+- **Decision 36 — Accessing long Terminal records on a phone. Closed — by
+  delegation (D29), 2026-09-25.** Long Amadeus record lines must retain their
+  verified line structure and remain accessible on narrow screens. Any
+  horizontal navigation needed to inspect such content must work by touch
+  and keyboard; future presentation details are open under Decision 100.
 - **Decision 37 — Retry and reset in the Terminal. Closed — by delegation
   (D29), 2026-09-25.** File 03's "Reset / retry" learner action is one
   control, **Reset task**, in Terminal practice only: it starts the practice
@@ -552,33 +547,13 @@ an ordinary technical implementation choice, not decided here.
 
 ### Decisions of 2026-09-26 — Phase 4 (by delegation D29)
 
-- **Decision 41 — Answers to the Part 2 design review. Closed — by
-  delegation (D29), 2026-09-26.** Review of the refinement of direction A
-  (self-review, D17; every Terminal line in every frame compared with the
-  Verified Reference renderings and the demo lines built from V-14/V-15/V-18:
-  no mismatch; no demonstration frame holds the task's answer). Design
-  answers: (a) Arabic notes sit on a grid of record lines that grows; leaders
-  in RTL as drawn; the whole entry line stays left-to-right; the Arabic
-  training strip is anchored at column 0 with its words right-to-left inside
-  it (consistent with D32). (b) Phones: the "Layout detail not fully
-  verified" bracket stays in the gutter, always in view; its words stand
-  beside the display (reached by panning) **and** are repeated in the DEIXEN
-  drawer; the bracket carries the words as its accessible name — so the
-  marker stays visible on phones (D27). (c) 768 uses the phone header with
-  Menu; the Terminal runs full width; DEIXEN's margin docks under it.
-  (d) Phones: the language switch lives in the menu sheet. (e) Completion:
-  the learner's `FXP` entry line, then the V-17 display exactly as recorded,
-  including its own first line `FXP` — nothing merged or dropped (D23).
-  (f) Phones: Reset task and Start assessment at the foot of the DEIXEN
-  drawer, in practice only (D37). (g) "Next" appears on the Flight Deck
-  only; Growth lists evidence. (h) No display-size type on learner screens.
-  (i) Growth with no recorded practice does not show "Reset everything"
-  (nothing to reset — no false affordance). Wording fixes for chrome drafts:
-  "Booking now" → EN "Booking as it stands" / AR «الحجز كما هو الآن» (the
-  old words read as a call to book); AR for "Reset task" → «ابدأ المهمة من
-  جديد». Chrome words become string keys at the Phase 4 gate.
-
-### Decisions of 2026-09-26 — Phase 4 gate and Phase 5 preparation (Karim, and by delegation D29)
+- **Decision 41 — Historical pre-build interface review record. Superseded
+  for visual and detailed presentation matters by Decision 100.** No former
+  screen composition, position, spacing, annotation treatment, or other
+  visual choice from this review is a current design requirement or reference.
+  The underlying Amadeus record text, verified source rules, Arabic/English
+  support, and non-visual interaction constraints remain governed by their
+  owning decisions and the Amadeus Verified Reference.
 
 - **Decision 42 — Phase 4 gate. Closed as a historical phase milestone — Karim, 2026-09-26.** The Phase 4 gate closed at that time. Its detailed visual approvals are superseded by Decision 100 and create no current visual requirement. Amadeus display accuracy remains governed by the Verified Reference and Decision 12; interface wording remains governed by the current content files and their owning decisions.
 
@@ -600,7 +575,7 @@ an ordinary technical implementation choice, not decided here.
   header takes its value from `slice.json`, which held none (found in the
   Part 1 review). Rule: every `AN` display in the slice — main task,
   scenario, Ghost Mode demo — shows the fixed value **30** (the value of the
-  V-14 DEIXEN rendering and the approved design), whatever the date or
+  fixed illustrative value recorded for the slice), whatever the date or
   route (`slice.json` `displays.AN.headerNumber`). It is not computed from
   the date: that would simulate the one non-official reading ("days until
   departure", Verified Reference U-09), which Decision 13 forbids. The
@@ -1021,14 +996,13 @@ an ordinary technical implementation choice, not decided here.
   save fails later in a load, the same notice replaces the screen: nothing
   is ever shown as recorded that was not written (Restricted Areas,
   "never show success when nothing happened"). Build Spec §7B item 8.
-  (g) **I-14 — the name as a word.** One key, `ui.brand.name` = "DEIXEN"
-  (same in both files), for every place the name stands alone as a word
-  and for the wordmark's accessible name; strings that contain the name
-  inside a sentence keep it there; the drawn wordmark is a drawing, not
-  text. Reason: the name is provisional (Constitution §1), so it should
-  live in one place. Build Spec §7B item 9. (h) **I-15 — how elements read
-  in "Booking as it stands"** (the panel list; the boards draw only the
-  name and the segment). Rule: the panel lists the elements the Terminal
+  (g) **I-14 — the product name as interface text.** One key,
+  `ui.brand.name` = "DEIXEN" (same in both files), for standalone uses of
+  the name and the accessible name of the relevant navigation control.
+  Strings that contain the name inside a sentence keep it there. Reason:
+  the name is provisional (Constitution §1), so it should live in one place.
+  Build Spec §7B item 9. (h) **I-15 — how elements read
+  in "Booking as it stands"** (the panel list). Rule: the panel lists the elements the Terminal
   would display at that moment, in the same order, with the number from
   the one numbering function (§4), and never a second form of an element:
   name → the name as displayed (`ALHARBI/SAAD MR`); segment → airline and
@@ -1055,19 +1029,17 @@ an ordinary technical implementation choice, not decided here.
   D52, moved before 4B by D54. K3 covers only closing the browser. Three
   options were weighed: (a) leaving ends the attempt as abandoned;
   (b) the attempt stays running and the learner can come back in the same
-  load; (c) navigation disabled while it runs. (c) is rejected: the
-  approved controls board says area links are "never disabled"
-  (`P1-F-Controls`), and the assessment and scenario boards draw the
-  navigation live (`P1-05`, `P1-06`); it would also leave no way out of a
-  stuck attempt except closing the browser. (b) is rejected: the
+  load; (c) navigation disabled while it runs. (c) is rejected: the chosen interaction rule keeps navigation available; disabling all
+  navigation would leave no way out of a stuck attempt except closing the
+  browser. (b) is rejected: the
   assessment is announced as "on your own" (`ui.assessment.intro`) and its
   result says the path works "on this occasion"; a learner could open a
   lesson or Ghost Mode mid-attempt and return, and "completed with every
   checklist item met" (§7A item 11) would not show it — this would change
   what the assessment means, which delegation may not do (Constitution §8).
-  **Rule — (a), with a confirmation:** every way the app itself offers to
-  leave a running assessment or scenario (an area link, the wordmark, the
-  phone menu's Scope Disclosure link, and the browser's Back button if the
+  **Rule — (a), with a confirmation:** every app navigation action that would actually leave a running assessment
+  or scenario (a different-area link, a menu destination, or the browser's
+  Back button if the
   app keeps browser history) first asks: `ui.leave.assessment` EN "If you
   leave now, this assessment ends and is recorded as abandoned — neither
   passed nor failed." / AR «إذا غادرت الآن، ينتهي هذا التقييم ويُسجَّل
@@ -1083,11 +1055,10 @@ an ordinary technical implementation choice, not decided here.
   link to the area the learner is already in. After task completion the
   attempt has ended and nothing is asked. Abandoned attempts are neither
   passed nor failed and are skipped by Growth (§7A item 13), as with K3.
-  Layout: the reset confirmation's pattern (`P1-08`) with existing tokens
-  and control styles; the reset-action style stays reserved for Reset
-  everything (`P1-F`). Build Spec §7B item 7, pointers in §7A items 1 and
-  11 and §9. What a learner experiences: they can always leave, they are
-  told first what leaving costs, and they can stay. Karim may reverse it.
+  The confirmation must truthfully explain the consequence, offer a clear
+  choice to stay or leave, and record an abandoned attempt as neither passed
+  nor failed. Build Spec §7B item 7 and §7A items 1, 11, and 13 govern the
+  behavior. Visual treatment is not specified by this historical decision.
 
 - **Decision 57 — Rules for build step 4B. Closed — by delegation (D29),
   2026-09-29.** Self-review (D17). While preparing 4B the project lead
@@ -1101,9 +1072,8 @@ an ordinary technical implementation choice, not decided here.
   required skill in path order below `DEMONSTRATED_INDEPENDENT` → its
   lesson (`ui.lesson.start`); the assessment not yet completed with every
   checklist item met → Start assessment; the scenario not yet completed →
-  Open scenario; otherwise Open Growth. Basis: LDS §23 (Advance, Reassess),
-  §3, 07 D40 and the approved `P1-01` ("Next" on lesson 4 after `AN`,
-  `SS`, `NM`). A current weakness comes first, as in Growth (§7A item 13).
+  Open scenario; otherwise Open Growth. Basis: LDS §23 (Advance, Reassess), §3, 07 D40, and the evidence order
+  in Build Spec §7A item 13. A current weakness comes first, as in Growth.
   (b) **The practice run when the learner moves around:** it lives for the
   load (§7A item 1) — leaving the Terminal and coming back shows the same
   run. A lesson's or Ghost Mode's practice button starts a new practice run
@@ -1111,19 +1081,19 @@ an ordinary technical implementation choice, not decided here.
   lesson's skill already has a `valid` entry in it — otherwise every entry
   would get `tm.sliceEnd` or repeat a step already done — and otherwise
   continues it; either way §7B item 1 (c) applies. (c) **Learning:** no
-  lesson is locked (LDS §23 "Revisit"; the ten lessons are links in
-  `P1-02`); the Learning area opens the recommended lesson, else lesson 1.
+  lesson is locked (LDS §23 "Revisit"); Learning opens the recommended
+  lesson, else lesson 1.
   (d) **Ghost Mode:** each start, including each Replay, records one
   `ghost_played` (a replay is a new start, §7A item 5); Pause records
-  nothing. (e) **When the scenario and the assessment start.** The
-  approved `P1-06` marks the Scenario Bank as the current area and shows
-  the scenario screen before any entry, so opening it must not start
-  anything: `scenario_started` is recorded at the learner's first entry or
-  first accepted hint there (the same trigger as a practice run, §7A item
-  1); until then nothing is recorded and leaving asks nothing (D56 applies
-  only to a running one). The assessment starts when Start assessment is
-  pressed, and the announcement shows then (07 Assessment contract). After
-  either has ended, a new attempt can start the same way. Also: 4B-1 now
+  nothing. (e) **When the scenario and the assessment start.** Opening a scenario
+  does not itself start an attempt: `scenario_started` is recorded at the
+  learner's first entry or first accepted hint there (the same trigger as a
+  practice run, §7A item 1). Until then nothing is recorded and leaving
+  asks nothing (D56 applies only to a running attempt). Scenario execution
+  is a Terminal mode under D92. The assessment starts when Start assessment
+  is pressed, and its announcement shows then (07 Assessment contract).
+  After either attempt has ended, a new attempt can start under its normal
+  contract. Also: 4B-1 now
   includes the Scope Disclosure page, because the Flight Deck links to it
   (`P1-01`). Files changed: Build Spec (status, §7B items 11–15), 13,
   Execution Plan §7. Karim may reverse any of these.
@@ -1187,22 +1157,16 @@ an ordinary technical implementation choice, not decided here.
   Both are added in session 7 before the merge. **Also found:** the app
   keeps no browser history (T8), so the Back-button clause of D56 does not
   arise; screens change inside the app. **Open items, answered by
-  delegation:** (a) **I-17 — no board draws a way into Ghost Mode**
-  (`P1-03` draws Ghost Mode inside Learning; `P1-02` has no control for
-  it; LXA §8.3 makes it learner-initiated from Learning). A gap, not a
-  disagreement, so not a stop. Accepted as built: a link in the lesson's
-  action row, between the practice button and Back to Flight Deck,
-  worded `ui.ghost.title` ("Watch …" with the script's commands), in the
-  existing link style. Build Spec §7B item 16. (b) **I-18 — Ghost typing
-  speed.** `slice.json`'s note said setup entries at 15 ms per character
-  and the lesson's own at 60; the approved `tokens.css` (D42), "the single
-  source of every … motion … value", has `--motion-demo-key` (70 ms) and
-  `--motion-demo-hold` (1200 ms), both 0 under reduced motion. The
-  approved design is later than the note and owns motion (`CLAUDE.md`
-  §4), so the tokens govern; the note is corrected to point to them; no
-  token is added (a new token changes the approved design, which is
-  Karim's). The longest script (`L09-FXP`) takes about 18 seconds.
-  Learner-test watch point. Build Spec §7B item 17. (c) **I-16 — "In
+  delegation:** (a) **I-17 — learner-initiated access to Ghost Mode.** The learner
+  initiates Ghost Mode from Learning (LXA §8.3); Build Spec §7B item 16
+  governs the behavior. Any visual placement or link styling is not a
+  current requirement under D100. (b) **I-18 — Ghost timing and readable progression.** The Ghost script's
+  timing behavior is recorded in Build Spec §7B item 17. The learner must
+  be able to read each demonstration response before the next one appears;
+  reduced-motion behavior follows the current accessibility requirement.
+  No prior token file or visual motion specification is a current authority
+  under D100. The longest historical script (`L09-FXP`) was estimated at
+  about 18 seconds; this was a learner-test watch point. (c) **I-16 — "In
   your task".** No per-lesson fact exists in the content, and for some
   lessons no sentence of the brief fits (`RF`); choosing one would be
   writing content (`CLAUDE.md` §3 rule 3). Accepted as built: the whole
@@ -1265,23 +1229,18 @@ an ordinary technical implementation choice, not decided here.
   (`P1-05`), and closes with `ui.assessment.continue`. The note is not
   an event. Without (c) a learner who bypassed the warning would see the
   pricing display and no word that the attempt did not count. (d)
-  **Leaving and areas.** The approved boards mark the current area:
-  `TERMINAL_ASSESSMENT` is in the Terminal area (`P1-05`),
-  `SCENARIO_SESSION` in the Scenario Bank (`P1-06`). So during a running
-  assessment the Terminal link, and during a running scenario the
-  Scenario Bank link, are "the link to the area the learner is already
-  in" (§7B item 7): not leaving, nothing asked, nothing changes. Every
-  other area link, the wordmark, the phone menu's Scope Disclosure link,
-  ask first (D56); the app keeps no browser history (app T8), so
-  the Back-button clause does not arise unless history is added. A lesson's or Ghost Mode's practice button can be pressed only
+  **Leaving and active attempts.** A navigation action that exits a running
+  assessment or scenario must ask first (D56); remaining within the active
+  Terminal task does not abandon it. Scenario execution is inside Terminal
+  under D92. The app keeps no browser history (app T8), so the Back-button
+  clause does not arise unless history is added. A lesson's or Ghost Mode's practice button can be pressed only
   on a screen reached by leaving, which has already ended the attempt;
   the bridge's refusal of those buttons while an attempt runs stays as a
   guard, and a test shows no such button can be on screen while an
-  attempt runs. (e) **What the two screens hold** (from the approved
-  boards, `P1-05` and `P1-06`, and §7B items 2, 15; D37): the same
-  Terminal and DEIXEN panel as practice; the hint label and the hint
-  levels (Partial Reveal only at `ER`); no Reset task and no Start
-  assessment. Files changed: Build Spec (status, §7A item 13, §7B items
+  attempt runs. (e) **Attempt behavior.** Assessment and scenario attempts retain their
+  distinct contracts; hint availability follows the current step; Reset
+  task is unavailable during an active assessment or scenario; and an
+  assessment cannot be started from inside another active attempt. Files changed: Build Spec (status, §7A item 13, §7B items
   11 (d) and 19–20, §10), `slice.json` (`ui` list, status), both string
   files (217 keys each), 13, Execution Plan §7. Karim may reverse any of
   these.
@@ -1551,7 +1510,7 @@ an ordinary technical implementation choice, not decided here.
   existing tests do not yet prove): the automated WCAG check runs at four
   widths (1440, 1024, 768, 390), not all eight; no test checks touch-target
   size (file 04: ≥44 px primary, ≥24 px dense); reduced motion is tested
-  only in Ghost Mode; no test checks the header wordmark is lockup B; the
+  only in Ghost Mode; no test had verified all assistive-technology and responsive edge cases; the
   scrolling notes block made a keyboard stop in step 5 has no role or name
   (a focusable box a screen reader cannot describe); the phone drawer opens
   where it was left, so at 320 px the escalation offer can sit out of view;
@@ -1570,7 +1529,7 @@ an ordinary technical implementation choice, not decided here.
   every state, both languages (§7D item 5); (f) the localization pass,
   including digits written as the approved Arabic boards write them (§7D
   item 6); (g) the breakpoint pass, every state × eight widths × two
-  languages (§7D item 7); (h) lockup B tested; the trace re-run (§7D items
+  languages (§7D item 7); (h) the Amadeus-string trace re-run (§7D items
   8–9). **Stated openly (§7D item 10):** automated checks cannot prove how
   a screen reader speaks the app, whether the reading order is meaningful,
   whether the Arabic reads naturally, touch on a real phone, or the fonts on
@@ -1611,9 +1570,9 @@ an ordinary technical implementation choice, not decided here.
   with every overlay; keyboard; focus contrast; touch targets with the
   dense controls named — Reset task, Start assessment, the phone training
   strip; reduced motion; text spacing; 480 / 640 / 900; names and roles),
-  the localization pass (digits: every approved Arabic board writes 0–9,
-  and the app does too), the breakpoint pass (298 screenshots, which ones
-  were looked at by eye and which were not), lockup B, the trace re-run
+  the localization pass (Arabic digits render as required), the breakpoint
+  pass (298 historical screenshots, with the inspected subset recorded),
+  the Amadeus-string trace re-run
   (no Amadeus string without a source), 74 accessibility trees, what no
   automated check proved, and `CLAUDE.md` §8 line by line. **Only
   asserted:** the totals — 1070 unit/component throughout; browser 187 →
@@ -1629,17 +1588,11 @@ an ordinary technical implementation choice, not decided here.
   assertion depends on it; 07 D62 had given one test the same) — a real
   hang now takes longer to show; failures that did not repeat when a fault
   was planted again were not counted, and T12 says so. **App I-23 — reduced
-  motion and `--motion-demo-hold`.** The approved `tokens.css` sets four
-  motion tokens to 0 under reduced motion but keeps the 1200 ms hold
-  between Ghost Mode displays. D58 and Build Spec §7B item 17 said "both 0",
-  and §7D item 5 (d) said "every motion token": the project lead's error,
-  not the token file's. Decided: **keep the token file unchanged**; the
-  spec is corrected. Reasons: nothing moves during the hold — it is a
-  still pause for reading, which reduced motion does not ask to remove;
-  with the typing already 0, a 0 hold would run a whole Ghost Mode script
-  in one instant, so the learner would see only its last display; and
-  changing `tokens.css` would change the approved design, which is Karim's
-  (D29 item 2). **App I-24 — English words in the approved Arabic
+  motion and `--motion-demo-hold`.** The Ghost Mode reading hold remains 1200 ms under the current functional
+  rule in Build Spec §7B item 17 and §7D item 5 (d). The hold is a still
+  pause for reading, not animated movement, and reduced-motion settings do
+  not remove it. This timing rule is independent of any visual system or
+  token file and remains subject to its owning specification. **App I-24 — English words in the approved Arabic
   content** (`L02-SS.body` «البيع المختصر (short sell)»; the PRINT element
   names in `L03-NM.body`; "Received From" in `L07-RF.objective`,
   `er.partial.received`, `tm.rfMissing`, `tm.rfLine`; "fare basis" in
@@ -1960,9 +1913,17 @@ Decision: Each training line — in the Terminal, and as a row in "Booking as it
 
 A training line that stands for a stored element (tm.rfLine, tm.ctcrLine, and any later key of this kind) takes the role of the entry that created the element, not of the entry whose redisplay contains it; the same holds for its row in "Booking as it stands".
 
-The bridge exposes each training block's role. It derives the role in one place from the entry's result, additively and outside src/engine/. A test covers every key against every result it can appear with. Every key Phase 6 adds falls under the same rule and test.
+The bridge exposes each training block's role. It derives the role in one
+place from the entry's result, additively and outside src/engine/. A test
+covers every key against every result it can appear with. Every key Phase 6
+adds falls under the same rule and test.
 
-These stay: the label "Training message" (D30), D33, D34, and every message's wording. In Step 4, the three roles must be told apart without colour alone, and a training line must never look like Amadeus text. Red stays reserved unless Karim changes tokens.css (S2-13). No role names are added. If Step 4 needs words, they are learning content and come through the content pipeline via the return path.
+The label "Training message" (D30), D33, D34, and each message's wording
+remain governed by their content and operational rules. The three training
+line roles must be semantically distinguishable, and a training line must
+never be mistaken for Amadeus output. Visual differentiation and all color
+assignments are open under D100. New role wording is learning content and
+must follow the normal content-approval pipeline.
 
 Sources: S2-14, S2-15, S2-40, S2-62, S3-01. Cites S1-27, S2-13, S2-71, S2-72, S2-77.
 Learner benefit:
@@ -2001,7 +1962,9 @@ Reopen if: the re-test shows the marker is still read as being about the entry.
 Decision:
 - (A) Two terms, one meaning each. T1 means "this entry met DEIXEN's checklist": the panel, any valid entry. T2 means "this step counts as done on your own": the chain rows on the Flight Deck and Growth, at DEMONSTRATED_INDEPENDENT or higher. "Correct in DEIXEN" stays on exactly one of them; the other gets a new term, and disc.9 defines both.
   Karim's choice (2026-10-03): "Correct in DEIXEN" stays for T1 — the panel, as disc.9 already defines it; the panel label is unchanged. T2 gets a new term that says "on your own", written through the content pipeline in both copies (F-21). This amends D40's chain word.
-  No token's job in tokens.css changes: green stays with "Correct in DEIXEN" (T1), so the T2 term is not green unless Karim later changes tokens.css.
+  Color assignments are not carried forward under D100. The non-visual
+  distinction between T1 (valid checklist entry) and T2 (a workflow step
+  completed independently) remains unchanged.
 - (B) Say why an entry doesn't count. When a valid entry will not count as done on your own, the panel says so after that entry and names the reason: a hint on this step, a demonstration of this command just before, or corrective feedback just before. The wording treats asking for help as normal practice, and never says how to make an entry count. Nothing is said before an entry.
 - (C) Explain dashes and statuses. The Flight Deck and Growth say why a step shows a dash (no correct entry yet, or correct entries but none on your own). Growth explains "In progress" with one sentence per Completed condition still unmet, computed from the same values as the status. The three statuses get learner-facing definitions.
 
@@ -2302,7 +2265,9 @@ Authority: restates D28; settles package v1.8 §14 item 8 (the two copies are id
 **Open items** (13, by ID; status as of 2026-10-03):
 - S1-37 — migrate or wipe the stored record when its format changes. Closed by Karim, 2026-10-03: keep the reset (wipe), F-15(b); reopened only if a learner would lose meaningful progress.
 - S2-03 — Karim's Flight Deck design notes. Closed by Karim, 2026-10-03: there are no notes before Step 4; Step 4 uses only what is recorded.
-- S2-13 — red for wrong entries, while tokens.css reserves red for Reset everything and colour alone fails WCAG 1.4.1. Decided for now by Karim, 2026-10-03: tokens.css is not changed; the roles are told apart by shape and label (F-02). Open again after the re-test (F-11).
+- S2-13 — former visual color-role proposal for wrong entries. Superseded
+  by D100; it creates no current color assignment or visual requirement.
+  The semantic distinction between training-message roles remains in F-02.
 - S2-17, S2-18, S2-19, S2-20 — learner-test results with no reason recorded: the full path alone "slow"; the scenario, Growth and Arabic "confused". Open — they resolve at the re-test (F-11), after Step 4 or at the start of Phase 6.
 - S2-24 — reverse D33 (apply a well-formed off-task entry and teach recovery) once a verified undo exists. Open — Karim; it opens when an undo (for example XE) is VERIFIED and Karim wants recovery practice (F-12).
 - S2-28, S2-74 — cumulative or non-cumulative Ghost Mode scripts. Closed — Karim, 2026-10-28 (Decision 97): standard architecture is native cumulative Ghost Mode for shared operational workflows without state injection; full-workflow independent assessment is isolated in a fresh session with a clean booking and distinct task instance, preserving F-07 and existing contracts.
@@ -2334,11 +2299,11 @@ Step 4 may create a new file only if the recorded design scope explicitly names 
 
 Narrowed by this Freeze:
 
-Design files
-- src/styles/tokens.css is not edited. It is the approved design (D42; D29 item 2; CLAUDE.md §4).
-- Role tokens are used only for the jobs their comments state. Green means "Correct in DEIXEN"; red means the one irreversible action, Reset everything (S3-10).
-- Any other need goes to Karim as a change request.
-- Boards and typefaces stay as approved. The design/phase4/ boards, the canvas, the typefaces and lockup B are not edited. Step 4 lists each board difference it creates, with the F-ID or row it serves.
+Former visual-specific Freeze constraints and presentation choices are
+superseded by D100. No token, color, typeface, board, logo, layout, or
+screen-composition instruction from this Step 4 scope remains current. A
+future visual task requires separate authorization and a new specification
+approved by Karim.
 
 Source paths (deixen-app)
 - May edit: src/ui/** only.
@@ -2870,16 +2835,12 @@ If a dependency has not landed:
   tests. **Only asserted:** the totals — 1354 unit/component (1283 + 71) and
   279 browser (271 + 8), 0 failed; typecheck and build; the second browser
   run leaving the evidence folders unchanged; the planted results.
-  **App I-27 — "Completed" on the scenario and assessment rows is green.**
-  Decided by delegation (D29): it is drawn in interface text like the chain
-  word, not green. Reasons: Decision 69 (b) says green means "Correct in
-  DEIXEN" and nothing else, and `tokens.css` gives `--text-valid` that one
-  job; the approved boards draw those rows only with a dash, never a green
-  "Completed" (`P1-07a`), so the green was a builder's choice in 4B-2, not
-  the approved design; keeping it would make the one remaining green word on
-  the chain rows a progress word, the confusion F-04 removes. This changes no
-  token and no wording. It is applied in Step 4 (styling in `src/ui/`,
-  inside its design scope), not by a separate task. The outdated comment on
+  **App I-27 — Meaning of the scenario and assessment "Completed" status.**
+  The learner-facing status must not be confused with T1 (an entry meeting
+  DEIXEN's checklist) or T2 (a workflow step completed independently). The
+  status appears only when the corresponding attempt meets its full
+  completion criteria; otherwise it remains unmet. No color mapping or
+  visual treatment is established by this historical record. The outdated comment on
   `Progress.correct` in `src/evidence/recommend.ts` is corrected the next
   time that folder is opened. Karim may reverse either. **Closed:**
   before-Step-4 item 3 of Decision 69 (c); every before-Step-4 task is done
