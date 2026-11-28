@@ -212,10 +212,9 @@ applies.
 ### Curriculum & Coach — owned in detail by `06_DEIXEN_Canonical_Curriculum_and_Coach.md`
 - Coach Core Guided Learning Layer (Decision 9) — **Closed — Approved.**
   Mandatory, five required touchpoints, state-bound, never static. Layout
-  ownership (global element vs. per-page component) is explicitly **Open**
-  for whoever implements it to resolve within that approved boundary. For
-  the slice: drawn in the approved design (Decision 42); the rules for
-  building it are Decision 61 (Build Spec §7C).
+  ownership (global element vs. per-page component, placement, and appearance)
+  remains open under Decision 100. The functional Coach contract and build
+  rules remain governed by Decision 61 (Build Spec §7C).
 - Customer Service Curriculum Contract (Decision 6) — **Closed — Approved
   Scope Boundary.** Separate global competency; not part of the initial
   slice; no CS proficiency/readiness metric shown as measured evidence until
@@ -3175,9 +3174,9 @@ If a dependency has not landed:
 
  * **Decision 93 — Project lead role and standing technical delegation moved from Claude (Opus) to Gemini. Closed — Karim, 2026-10-25** (D29 item 4: a change to the governance set and role assignment). Karim moves the project lead role (review, editing, synchronization, Amadeus verification under Decision 12, and execution preparation/implementation within authority) and the standing technical delegation of Decision 29 from Claude (Opus) to Gemini (Gemini 4 Argon as primary project lead). Roles attach to tasks, not model names. Self-reviews remain labeled as self-reviews under Decision 17. All boundaries of Decision 29 and the non-delegable Amadeus Verification Standard (Decisions 12, 13) remain unchanged. Operating Constitution §9, Execution Plan §2, and 07 Decisions 17 and 29 are read with this substitution going forward.
 
-* **Decision 94 — D90 accepted; D91–D92 (PR #1) and Scenario Bank SRCTCR route-node fix (PR #2) merge record; I-46 command-specific route independence rule decided. Partly closed — Karim (D90 acceptance) and by delegation D29 (SRCTCR fix and I-46 rule), 2026-10-25.**
+* **Decision 94 — D90 accepted; application PR #1 merge and Scenario Bank SRCTCR route-node fix (PR #2) recorded; I-46 command-specific route independence rule decided. Partly closed — Karim (D90 acceptance) and by delegation D29 (SRCTCR fix and I-46 rule), 2026-10-25.**
   (a) **D90 acceptance:** Karim accepts the before-Phase-6 batch of Decision 90 merged into deixen-app main at 9efcbe0 (F-04 (C), F-06 (a)–(c), F-14 (a), and app I-36).
-  (b) **D91–D92 merge (PR #1):** Branch feature/identity-d91 (Kit v0.3 identity completion of Decision 91 and Scenario Bank v1 of Decision 92) is merged into deixen-app main at 6022358.
+  (b) **PR #1 merge:** The application branch containing the Step 4-era implementation and Scenario Bank v1 (Decision 92) was merged into deixen-app/main at 6022358. This merge record does not establish current visual approval under D100.
   (c) **Scenario Bank SRCTCR route-node display fix (PR #2):** Fixed a route-node display defect in Scenario Bank where the SRCTCR step could appear as "Done on your own" using generic CTC skill evidence originating from an SRCTCM entry. Reported merged in PR #2 (Vitest 1686/1686, Playwright 411/411).
   (d) **App I-46 (cross-context SRCTCR/SRCTCM evidence semantics — decided by delegation D29):** Under 07 Decisions 59, 60, 76 (F-04 disc.9) and LDS §10 (#45, #46), skill-level progression for the shared CTC skill (CONSOLIDATED and TRANSFERRED) legitimately counts qualifying independent entries across drill (SRCTCM) and scenario (SRCTCR) contexts. However, command-specific route and chain steps must never cross-credit one command for another. An independent SRCTCR entry in the Scenario must never cause the main route's SRCTCM step to display "Done on your own" or satisfy the SRCTCM step requirement for Growth Completed.
 
