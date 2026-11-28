@@ -36,7 +36,7 @@ length, or the word "Canonical" in its title.
 | `07_DEIXEN_Canonical_Decisions_and_Current_State.md` | Every decision; current state; Verification Standard (D12) | Constitution, Plan |
 | `13_DEIXEN_Decision_Resolution_Register.md` | Status of every decision/open item; Phase 1 findings | 07 |
 | `03_DEIXEN_Canonical_Product_and_Architecture.md` | Product identity, 5 areas, platform, persistence, vertical-slice rule | 07 |
-| `04_DEIXEN_Canonical_Design_System.md` | Product-facing design principles, accessibility, responsive constraints, anti-patterns, and current visual-approval status; no visual identity or detailed visual-design baseline is currently approved (07 D100) | 03, 07 |
+| `04_DEIXEN_Canonical_Design_System.md` | Non-visual product UX constraints, accessibility, localization, validation expectations, and current visual-approval status; no visual identity or detailed visual-design baseline is currently approved (07 D100) | 03, 07 |
 | `06_DEIXEN_Canonical_Curriculum_and_Coach.md` | Curriculum goal and historical baseline; Coach contract; Ghost Mode; Speed Drills | 07 (D12, D13, D18), Verified Reference |
 
 ## A3. Amadeus domain truth, and planned files
@@ -248,7 +248,7 @@ latter was never provided.
 | `01_AeroBridge_Repository_Reality_Report.md` | What the supplied code actually does, verified line-by-line where it mattered. Hash mismatch, architecture, per-command verification, tech-debt current status. |
 | `02_AeroBridge_Source_Reconciliation_Report.md` | The OLD-vs-NEW comparison itself: topic by topic, what each generation said, and the classification. |
 | `03_DEIXEN_Canonical_Product_and_Architecture.md` | Product identity, vision, personas, the 5-area IA, platform direction, navigation. |
-| `04_DEIXEN_Canonical_Design_System.md` | Product-facing design principles, current visual-approval status (D100), accessibility baseline, responsive constraints, and anti-patterns. |
+| `04_DEIXEN_Canonical_Design_System.md` | Non-visual UX constraints, accessibility, localization, validation expectations, and the current visual-approval status (D100). |
 | `05_DEIXEN_Canonical_Amadeus_Engine_Reference.md` | The full command set, RBD table, error taxonomy, and current-implementation status per command. |
 | `06_DEIXEN_Canonical_Curriculum_and_Coach.md` | Lesson structure, both tracks, Ghost Mode, Speed Drills, and the Coach behavioral contract. |
 | `07_DEIXEN_Canonical_Decisions_and_Current_State.md` | The single decisions log going forward — supersedes reading the original NEW `Decisions_and_Current_State.md` in isolation. |
