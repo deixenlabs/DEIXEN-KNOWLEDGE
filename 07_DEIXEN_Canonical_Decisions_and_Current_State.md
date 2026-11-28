@@ -472,7 +472,7 @@ an ordinary technical implementation choice, not decided here.
   where Decision 23's three kinds are placed; it does not change what each
   kind may say. File 06's error-message discipline (official message shown
   verbatim, explanation alongside) is unchanged — the panel is "alongside".
-- **Decision 31 — Historical visual-design decision. Superseded by Decision 100 (2026-11-28).** This entry is retained only as decision history. Its former visual approval has been withdrawn; it establishes no current visual direction, identity, palette, typography, or screen-design rule.
+- **Decision 31 — Superseded by Decision 100 (2026-11-28).** Historical entry retained for numbering and provenance only; it establishes no current project requirement.
 
 - **Decision 32 — Script and direction inside the Terminal. Closed — by
   delegation (D29), 2026-09-25.** Terminal entries and Amadeus output are
@@ -581,7 +581,7 @@ an ordinary technical implementation choice, not decided here.
 
 ### Decisions of 2026-09-26 — Phase 4 gate and Phase 5 preparation (Karim, and by delegation D29)
 
-- **Decision 42 — Phase 4 gate. Closed as a historical phase milestone — Karim, 2026-09-26.** The Phase 4 gate was closed at that time. All visual identity and detailed visual-design approvals contained in this gate were subsequently withdrawn by Decision 100. This entry is not a current visual-design baseline. Domain-display accuracy remains governed by the Amadeus Verified Reference and Decision 12; interface wording remains governed by the current content files and their owning decisions.
+- **Decision 42 — Phase 4 gate. Closed as a historical phase milestone — Karim, 2026-09-26.** The Phase 4 gate closed at that time. Its detailed visual approvals are superseded by Decision 100 and create no current visual requirement. Amadeus display accuracy remains governed by the Verified Reference and Decision 12; interface wording remains governed by the current content files and their owning decisions.
 
 - **Decision 43 — Interface words become string keys. Closed — by
   delegation (D29), 2026-09-26.** The 71 interface words of the approved
@@ -607,7 +607,7 @@ an ordinary technical implementation choice, not decided here.
   departure", Verified Reference U-09), which Decision 13 forbids. The
   display carries the "Layout detail not fully verified" marker; the number
   is never taught; `disc.6` already lists it.
-- **Decision 45 — Historical repository export record. Closed — Karim, 2026-09-26.** Repository materials were exported for implementation work during that period. They are retained only as historical artifacts and do not establish a current visual identity or detailed visual-design baseline under Decision 100. No exported design artifact is a required input or binding reference for future visual work.
+- **Decision 45 — Historical repository export record. Closed — Karim, 2026-09-26.** Repository materials were exported for implementation work at that time. The export is retained as repository history only and is not a required input or binding reference for future work under Decision 100.
 
 ### Decisions of 2026-09-26 — Phase 5, build step 1 (by delegation D29)
 
