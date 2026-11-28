@@ -307,6 +307,8 @@ The project may currently assign roles such as:
 
 `DEIXEN_Execution_Plan.md` assigns the current occupants under 07 Decision 99: Fable 5.2 as Project Developer, Planner, and Strategic Expert at exactly two planned engagements; Claude Opus as standing Project Lead and Implementation Executor, holding the D29 delegation; and Claude Sonnet and Claude Haiku as Implementation Executors. The separate formal independent-review stage remains waived under D17; Fable's scheduled post-build strategic review is not that role. This document defines what each role permits.
 
+**Current implementation environment (Karim's clarification, 2026-11-28): Claude Code, not Antigravity.** Claude Code is the environment in which Opus, Sonnet, and Haiku carry out assigned implementation work; it is not a separate project participant or source of authority. Model roles and permissions remain those assigned by D99 and bounded by D29.
+
 ### 9.5 No Silent Role Substitution
 
 An agent must not self-assign another role or the authority associated with it merely by declaring that it is the reviewer, the stronger model, the final authority, or the executor.

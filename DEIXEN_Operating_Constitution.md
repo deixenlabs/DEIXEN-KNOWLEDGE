@@ -15,7 +15,7 @@ owns: How work is performed in DEIXEN — method, authority boundaries, evidence
 | 2026-09-24 | §10, §17 | Reading note only (text unchanged): references to a separate "Opus review stage" describe the earlier plan; under the current Execution Plan, §10's reassessment principle applies to the project lead's reviews | Karim (07 Decisions 16–17) |
 | 2026-09-25 | §5 | Repository address updated to `https://github.com/deixenlabs/DEIXEN-KNOWLEDGE` (the old address only redirects there) | Factual correction; Karim informed. Decided by Karim 2026-10-03 (07 Decision 71) |
 | 2026-10-25 | §9 | Project lead role (review, editing, synchronization, Amadeus verification, execution preparation/implementation within authority) and standing technical delegation of Decision 29 moved from Claude (Opus) to Gemini (Gemini 4 Argon as primary project lead); roles attach to tasks, not model names; self-reviews remain labeled as self-reviews | Karim (07 Decision 93) |
-| 2026-11-28 | §9 | Current project team set to Fable 5.2 (two strategic engagements), Claude Opus (standing project lead and implementation executor; D29 delegate), Claude Sonnet and Claude Haiku (implementation executors); D17/D93 current-role assignments superseded where inconsistent; owner-reserved matters and non-delegable Amadeus verification preserved | Karim (07 Decision 99) |
+| 2026-11-28 | §9 | Current project team set to Fable 5.2 (two strategic engagements), Claude Opus (standing project lead and implementation executor; D29 delegate), Claude Sonnet and Claude Haiku (implementation executors); Claude Code confirmed as the current development environment (not Antigravity); no change to role authority or reserved matters | Karim (07 Decision 99; implementation-environment clarification, 2026-11-28) |
 
 This document governs how work is performed inside the DEIXEN project.
 
@@ -439,6 +439,8 @@ Sonnet and Haiku execute bounded project tasks with Opus. Opus assigns work acco
 Other AI Models and Tools
 
 No other AI model or tool has an active project role unless Karim explicitly adds it through a later decision. Karim may request consultative input from another tool; that input does not make the tool a project member, confer authority, or authorize execution or file changes. A product surface or execution environment does not itself become a project participant and does not create authority. The use of an environment to run an approved model must preserve the model's assigned role, task scope, and permissions.
+
+**Current development environment (Karim's clarification, 2026-11-28): Claude Code.** Claude Code is the approved environment for implementation work; it is not a separate project participant and carries no authority independently of the assigned model. The active model's D99 role and permissions remain controlling. Antigravity is not the current DEIXEN development environment.
 
 The waiver of a separate formal independent-review stage under Decision 17 remains in force. Self-reviews must be labeled as such. Fable's scheduled post-build strategic review is not to be described as a formal independent review. The Amadeus Verification Standard and teaching boundary under Decisions 12 and 13 remain non-delegable.
 
