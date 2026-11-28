@@ -121,15 +121,13 @@ code follows Build Spec §7C; 22 planted faults recorded as planted. App
 I-22 (the escalation offer at a bypass) kept as the spec says and written
 into §7C item 6. Next: build steps 6 and 7, then Karim's learner test.
 
-Update 2026-10-01 (rules for build steps 6 and 7 closed): 07 D63, Build
-Spec §7D. Step 6 is a check proved as a Definition of Done trace; step 7
-is the pass, with what "the accessibility baseline passes" means written
-out (WCAG check at all eight widths, keyboard, touch targets, reduced
-motion, text spacing, in-between widths, non-text contrast, names). Gaps
-found in the repository closed as rules: the scrolling notes block gets a
-role and name; the phone drawer opens on the newest notes; the end note
-stays in view; lockup B gets a test. No string, token or event added.
-Next: session 9 (steps 6 and 7), then Karim's learner test.
+Update 2026-10-01 (rules for build steps 6 and 7 closed): 07 D63 and Build
+Spec §7D. Step 6 is a Definition of Done trace; step 7 records the first-build
+accessibility, localization, keyboard, touch-target, motion, text-spacing,
+responsive, and naming checks. Remaining browser/device/assistive-technology
+limitations are disclosed separately. No event field, event type, or Amadeus
+behavior changed. These are first-build verification records, not current
+visual-design instructions under D100.
 
 Update 2026-10-02 (build steps 6 and 7 checked): 07 D64. Session 9 ran
 step 6 (tag `step-6-check`: the Definition of Done trace, every §13 line
@@ -426,10 +424,10 @@ Two further inconsistencies found while editing: file 04 still called localizati
 | The class figure after each class letter and the `AN` header number (U-09): the official Amadeus System Certification Course Guide (2012, re-hosted copy) defines them | OPEN — not started; recommended as its own verification item after F-09 (handoff 2026-10-15e). If it passes D12: the dashed lines become named and the fixed `30` (07 D44) would have to be computed (an engine change) | Claude, then Karim | Karim chooses when |
 | `INVALID FORMAT/NOT ENTERED/` after an incorrect `NM` | OPEN — its own Amadeus verification task under D12: confirm the V-entry in the Verified Reference, then the `slice.json` mapping in both copies, then the engine | Claude, then Karim starts the task | Karim chooses when |
 | Recovery from a correct but off-path entry (07 D77 item 5) | OPEN — a learning requirement; the recovery method only from verified Amadeus behaviour (D12, D13) | Claude, then Karim | Phase 6 curriculum work |
-| Package v1.8 §14 items 8–10: `tokens.css` and the content files in Step 4's scope; the untested parts of the learner test; the package review was not run in a fresh session | CLOSED 2026-10-03 — item 8 settled by the Freeze (07 D69: `tokens.css` not edited by step 4; content changes kept identical in both copies, F-21); item 9 carried into the re-test (F-11); item 10 history (Karim accepted the review result and proceeded) | Karim | — |
+| Package v1.8 §14 items 8–10: first-build implementation scope, content parity, learner-test coverage, and review-session conditions | CLOSED AS HISTORICAL PROCESS RECORD — F-21 content parity was preserved; learner-test coverage remains tracked under F-11. No visual-scope instruction from that package is current under D100 | Karim | — |
 | The detour's Freeze Package (step 3) | CLOSED — accepted by Karim 2026-10-03 with his changes; the Freeze, design scope and landing times recorded verbatim (07 D69); the record checked against the accepted text (match) | Karim | Before-Step-4 tasks (07 D69 (c)) |
-| Freeze open items (07 D69): S1-37 storage reset (closed); S2-03 historical Home/Flight Deck note (closed as a record item); S3-06 Step 4 executor (closed); the former visual color/presentation item is withdrawn under D100 and has no current design authority; S2-17–S2-20 results with no reason recorded (open — re-test); S2-24 reversing D33 (open — Karim, once a verified undo exists); S2-28/S2-74 Ghost scripts (closed by Karim 2026-10-28, 07 D97: native cumulative Ghost Mode standard architecture without state injection; full-workflow independent assessment isolated in a fresh session with clean booking and distinct task instance, preserving F-07); S3-03 master `CLAUDE.md` = app copy (closed 2026-10-03); S3-08 presentation of later learning changes (open — re-test) | As listed; 07 D69 is the record | Karim | Each as listed |
-| Master `CLAUDE.md` in `DEIXEN-KNOWLEDGE` differs from the `deixen-app` copy in the §4 design-path line (S3-03) | CLOSED 2026-10-03 — decided by Karim (07 D69); done: Karim copied the app's `CLAUDE.md` over the master and uploaded it; GitHub main (commit 381998c) changes only that line, which now reads `../DEIXEN-KNOWLEDGE/design/phase4/` | Karim | — |
+| Freeze open items (07 D69): S1-37 storage reset (closed); S2-03 historical first-area note (superseded by Home under D98); S3-06 Step 4 executor (closed); visual-specific items from the Freeze are superseded by D100 and have no current design authority; S2-17–S2-20 results with no reason recorded (open — re-test); S2-24 reversing D33 (open — Karim, once a verified undo exists); S2-28/S2-74 Ghost scripts (closed by Karim 2026-10-28, 07 D97: native cumulative Ghost Mode standard architecture without state injection; full-workflow independent assessment isolated in a fresh session with clean booking and distinct task instance, preserving F-07); S3-03 master `CLAUDE.md` = app copy (closed 2026-10-03); S3-08 presentation of later learning changes (open — re-test) | As listed; 07 D69 is the record | Karim | Each as listed |
+| Master `CLAUDE.md` in `DEIXEN-KNOWLEDGE` differed from the `deixen-app` copy in a first-build repository path line (S3-03) | CLOSED 2026-10-03 — Karim synchronized the master and app copies; commit 381998c records the repository path update. This is first-build implementation history only and does not make archived visual materials current inputs under D100 | Karim | — |
 | Learner re-test (07 D69, F-11) | OPEN — after step 4 or at the start of Phase 6, Karim's choice; not a gate. With a real learner who does not know the project, Karim's brother among the first; its results are evidence (07 D77 item 3) | Karim | Karim chooses the point |
 | Constitution §5 repository address (`deixenlabs/DEIXEN-KNOWLEDGE`) | CLOSED — decided by Karim 2026-10-03 (07 D71); Amendment Record updated | Karim | — |
 | The copy of the Constitution in the claude.ai Project's instructions still shows the old §5 address | CLOSED 2026-10-05 — Karim replaced the instructions' copy with the repository text (07 D78) | Karim | — |
@@ -437,7 +435,7 @@ Two further inconsistencies found while editing: file 04 still called localizati
 | Claude cannot push to `deixenlabs/DEIXEN-KNOWLEDGE` (no GitHub App installation) | NOTED — not blocking; Karim uploads every change | Karim | Optional: install the Claude GitHub App |
 | Reduced motion keeps Ghost Mode's 1.2 s reading hold between displays (app I-23) | CLOSED — Build Spec §7B item 17 and §7D item 5 (d) specify the behavior (07 D64); visual transition styling remains open under D100 | Project lead (D29) | Preserve the reading hold unless a separate functional decision changes it |
 | English terms inside the approved Arabic content (app I-24) | CLOSED — allowed; Build Spec §7D item 6 (07 D64) | Claude (D29); Karim may change the content | Stays until the Arabic check of the re-test (07 D69, F-10, F-11) |
-| Learner-test watch points from step 7: the scenario's folded title wrapping to four lines at 1024; taller lesson links on phones; the drawer opening at the newest note; notes added inside an open phone drawer not announced to a screen reader | NOTED (07 D64) | Karim | Re-test (07 D69, F-11) — the Phase 5 learner test is done (07 D67) |
+| Learner-test watch points from step 7: usability of dense scenario/lesson content, phone navigation continuity, and screen-reader announcements for updated notes | NOTED (07 D64) — first-build observations, not current layout requirements | Karim | Reassess in the learner re-test (F-11) and any future authorized UX validation |
 | The unit suite's per-test time limit raised to 30 s (machine load) | NOTED — accepted; a real hang shows later (07 D64) | Claude Code | Watch for slow tests |
 | Accessibility, localization, and responsive validation requirements | CLOSED AS BUILD ACCEPTANCE CRITERIA for the first-build slice; future interfaces must be validated against the current accessibility and localization requirements, not old screenshots or boards | Karim | Define checks in each separately authorized implementation task |
 | Screen-reader use of the slice (how it is spoken; meaningful reading order) | OPEN — not provable by automated checks; accessibility trees saved for reading (07 D63; Build Spec §7D item 10) | Karim | Disclose; revisit before real learners other than Karim |
