@@ -107,8 +107,8 @@ Plan gate.
 
 
 **Visual-authority interpretation — Decision 100.** Any visual treatment,
-screen composition, layout, component styling, typography, color, theme, token,
-logo, wordmark, imagery, or motion detail recorded in an earlier decision,
+screen composition, layout, styling, typography, color, theme, imagery,
+or motion detail recorded in an earlier decision,
 build note, specification, screenshot, prototype, or implementation record
 is historical only and is not an approved DEIXEN visual rule. Do not carry
 such details into new design work or use them as a starting point. This does
