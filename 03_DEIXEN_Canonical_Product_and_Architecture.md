@@ -76,12 +76,19 @@ aviation operations careers generally, and organizations needing realistic
 workforce preparation. Read the current framing as this stage's validation
 strategy, not the product's ceiling.
 
-**Naming:** "DEIXEN" is the current working name (provisional — see
-`DEIXEN_Operating_Constitution.md` §1); the earlier working name was
-"AeroBridge". Neither is a final product name. Logo, wordmark, and brand
-identity remain open alongside Design Execution (see
-`04_DEIXEN_Canonical_Design_System.md`) — historical branding is context,
-not a locked-in decision.
+**Naming and approved brand identity.** "DEIXEN" is the current working
+name (provisional — see `DEIXEN_Operating_Constitution.md` §1); the earlier
+working name was "AeroBridge". Neither is a final product name. Separately,
+the approved brand identity for the current slice is the **DEIXEN Kit v0.3**
+under 07 Decision 91: the raven-in-D brand mark with lockup A and its
+associated approved visual rules. This supersedes the older pre-choice
+statement that the logo, wordmark, and brand identity remained open. The
+provisional product name does not make the approved visual identity
+provisional. Any later logo, wordmark, or identity exploration remains a
+proposal unless Karim explicitly approves a superseding change. Decision 91
+is the current identity authority; see
+`04_DEIXEN_Canonical_Design_System.md` for durable design principles and the
+historical design record.
 
 ## Information Architecture — Five Areas (current, approved)
 
