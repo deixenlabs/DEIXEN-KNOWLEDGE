@@ -106,6 +106,15 @@ Plan gate.
 **Design and visual status:** Design Positioning remains closed: DEIXEN is professional, operational, serious aviation-operations software. **No visual identity or detailed visual-design baseline is currently approved (Decision 100, 2026-11-28).** Product structure and non-visual experience decisions remain governed by their owning records. The accessibility, localization, responsive, and anti-pattern requirements in 04 remain applicable. Decision 100 is a governance/status correction only: it does not redesign the application or authorize visual implementation. Any future visual exploration requires separate authorization from Karim and his explicit approval before adoption.
 
 
+**Visual-authority interpretation — Decision 100.** Any visual treatment,
+screen composition, layout, component styling, typography, color, theme, token,
+logo, wordmark, imagery, or motion detail recorded in an earlier decision,
+build note, specification, screenshot, prototype, or implementation record
+is historical only and is not an approved DEIXEN visual rule. Do not carry
+such details into new design work or use them as a starting point. This does
+not cancel independent non-visual product, operational, learning, Amadeus,
+accessibility, localization, evidence, or functional-interaction decisions.
+The current visual status and approval gate are governed by D100 and file 04.
 ## Decisions Ledger
 
 Decisions are grouped by owning topic. Status values: **Closed**, **Approved
@@ -142,18 +151,14 @@ applies.
   boundary is Decision 8A below.
 
 ### Design — owned in detail by `04_DEIXEN_Canonical_Design_System.md`
-- Design Positioning — **Closed.** DEIXEN reads as professional,
+- Product Positioning — **Closed.** DEIXEN reads as professional,
   operational, serious aviation-operations software — never a consumer app,
-  classroom product, generic LMS, or entertainment dashboard. Not reopened by
-  this consolidation; not affected by the item below.
-- Visual identity and detailed visual-design baseline — **OPEN under Decision 100 (2026-11-28).** No visual identity or detailed visual-design baseline is currently approved; prior visual approvals are superseded. Product positioning remains closed, and future visual work requires separate authorization and Karim's explicit approval.
-  Karim chose direction A "Margin" (Decision 31): light-led, with tokens
-  structured so a dark theme can be added later — this closes the
-  light-vs-dark question. At the Phase 4 gate he approved the refined
-  design, the typefaces, header lockup B and `tokens.css` as the one token
-  file (Decision 42). Identity stays provisional: DEIXEN is a working name
-  (Constitution §1); a dark theme is not designed. The earlier dark-navy/blue
-  execution in file 04 remains historical input only.
+  classroom product, generic LMS, or entertainment dashboard.
+- Visual identity and detailed visual design — **OPEN under Decision 100
+  (2026-11-28).** No visual identity or detailed visual-design baseline is
+  currently approved. Future visual exploration requires separate
+  authorization and Karim's explicit approval before adoption or implementation.
+
 
 ### Amadeus — domain truth, implementation history, and the frozen slice
 - **Domain truth** is owned by `DEIXEN_Amadeus_Verified_Reference.md`
@@ -180,8 +185,9 @@ applies.
   **Explicitly deferred from this boundary:** full curriculum authoring, full
   Scenario Bank expansion, Customer Service curriculum, any Amadeus behavior
   not VERIFIED under Decision 12, broad Saudi readiness scoring,
-  backend/auth/PWA expansion, new top-level areas, scoring/persistence
-  redesign, and visual-identity work beyond what the Design phase approves.
+  backend/auth/PWA expansion, new top-level areas, and scoring/persistence
+  redesign. Visual design is governed separately by D100 and is not approved
+  or authorized by this frozen build boundary.
   Any change to the command set, scenario count, or evidence type needs an
   explicit decision update — including the case covered by Decision 20
   (verification shows the path lacks a required step).
@@ -2913,284 +2919,28 @@ If a dependency has not landed:
 
 - **Decision 83 — Historical visual-design record. Superseded by Decision 100.** This entry carries no current visual identity, visual-design, typography, theme, layout, or styling authority. The implementation history does not imply current approval of the appearance.
 
-- **Decision 84 — The Detour Closing Report accepted; Step 4's design
-  changes join the project. Closed — Karim, 2026-10-15** (D68, D69: Karim
-  accepts the report; D29 item 2 for the look). Step 4 ran in Claude Code on
-  the branch `claude/sleepy-archimedes-lgsz6i` of `deixen-app` from
-  `step4-base` (`8f9c355`), pushed and not merged; its report is
-  `docs/DETOUR_CLOSING_REPORT.md` on that branch (commit `a2d1c0e`; head
-  verified `03c6fa8`: typecheck clean, 1389/1389 unit and component tests,
-  348/348 browser tests, Chromium only). The project lead reviewed it (a
-  self-review, Constitution §9) and checked the branch directly: the
-  `tokens.css` sha256, the wordmark token names, the `.gitignore`
-  difference, and the screens. **(a) Accepted:** the design changes D-1 to
-  D-15 of the report (§3), inside the recorded design scope (report §3.1);
-  the detour's four steps are complete. **(b) Token file:** the app's
-  `src/styles/tokens.css` is now sha256
-  `f147cdde58a68100f67f0bdb447182ca453a2e1284f77e131c78909b8111aa49`; it
-  replaces the D42 file (`fd09cb17…f80e`) in the app; the knowledge copy
-  `design/phase4/tokens.css` keeps the D42 value as the record (D81 (d)).
-  **(c) Merge:** Claude Code merges the branch into `main` (a merge commit,
-  history kept), applies (d), copies the master `CLAUDE.md` of (g) into the
-  app byte for byte, runs the full verification, tags `detour-step4`, and
-  pushes `main` and the tag. **(d) `.gitignore` (app I-28):** Karim chose
-  both: the branch's list (`node_modules/`, `dist/`, `coverage/`,
-  `*.tsbuildinfo`, `.vite/`, `test-results/`, `playwright-report/`) plus
-  `.env` and `.env.*` from `b44559e`. **(e) S3-03:** closed — done
-  2026-10-03 (13), and the app copy and the master were identical at the
-  report. **(f) Still open, each where D69 (c) puts it:** the before-Phase-6
-  tasks (F-14 (a), F-03's explanation, F-04 (C), F-06 (a)–(c), F-07's LDS
-  note, F-08, F-09, F-10 (1)); the owner decision S2-28 / S2-74 before the
-  first Phase 6 Ghost script; the re-test F-11 (Karim chooses when); the
-  `INVALID FORMAT/NOT ENTERED/` task (D81 (e) item 8); app I-32 (K2's two
-  cells, a Phase 6 bridge task); app I-35 (Safari on iOS, a known limit);
-  the D81 (f) rows. **F-09 needs a pattern first:** F-09 names the
-  margin-note and leader pattern, which the chosen identity removed (D81 (e)
-  item 4); Karim chooses a presentation pattern that fits the kit before the
-  F-09 task starts (D29 item 2), the project lead preparing the options.
-  Coverage note: every check ran in Chromium; Safari, Firefox, real phones
-  and a screen reader were not available (report §9). **(g) Documents:**
-  the lines that named lockup B or the D42 token file and typefaces now
-  name the typeset wordmark (D83 (c)), the D84 token file and the D81
-  typefaces: `CLAUDE.md` §4, §5, §8; Build Spec §2, §7B items 4 and 9, §7D
-  item 8 (report §7; project lead by delegation, D29, as they follow D83 and
-  this decision). Phase 6 has not started: Karim starts it after the
-  before-Phase-6 tasks land. Files changed: 07, 13, 00 (A10), Execution
-  Plan, Build Spec, `CLAUDE.md`. Not affected: Constitution, 03, 04, 06, 08,
-  LDS/LXA, Verified Reference, content files (checked identical at the
-  push, F-21), `design/phase4/`, `design/identity/`.
+- **Decision 84 — Detour Closing Report accepted; Phase 5 detour tasks closed. Closed — Karim, 2026-10-15.** The implementation report for the pre-Phase-6 detour was accepted. The historical code branch was checked by the project lead as a self-review (Constitution §9); reported verification at the reviewed branch was typecheck clean, 1389/1389 unit and component tests, and 348/348 browser tests (Chromium only). These are historical build results, not tests of the current documentation changes.
 
-- **Decision 85 — The Step 4 branch merged into `main`; the detour closed
-  in the code. Recorded — project lead, 2026-10-15** (D84 (c) carried out;
-  the push to `main` approved by Karim). **(a) The phone drawer:** before
-  the merge, the project lead asked whether the entry echo, the dashed rule
-  and the marker words above "Feedback" in the open phone drawer
-  (`docs/screens/step4/moment-b-390-en.png`, `-ar`) belong to the drawer or
-  are the Terminal record showing through it (D83 "no boxes"). They belong
-  to the drawer: `MarkerNote` inside `section#deixen-notes.drawer`, as D41
-  (b) requires; the same order is in `step4-base`; `latestMarked` is
-  unchanged. Checked by Claude Code in the page and by the project lead in
-  the code, the screens and `step4-base`. No defect. **(b) The merge:**
-  Claude Code read D84 at knowledge `main` = `fa7d343` and merged on
-  `deixen-app` `main`: merge commit `6453ac3` (parents `b44559e` and
-  `a2d1c0e`; no squash, no conflicts), then `.gitignore` as D84 (d)
-  (`938413b`), then the master `CLAUDE.md` byte for byte (`73e4b3a`, sha256
-  `215f49868fcbb1bc8caaae04cc783181c46f9b7b20b5801a79e490cd37c30762`).
-  Verification reported by Claude Code at `73e4b3a`: typecheck clean,
-  1389/1389 unit and component tests, 348/348 browser tests (Chromium
-  only); `text.json`, `text-1.json` and `slice.json` byte-identical with
-  knowledge `fa7d343` (F-21). The project lead did not re-run the tests; it
-  checked the merge parents, the `CLAUDE.md` sha256 and the `.gitignore`
-  lines on the pushed commit. **(c) The push:** Claude Code's push of
-  `main` and the tag was refused (HTTP 403), also after Karim reconnected
-  GitHub; it pushed the same commit to its branch only (fast-forward, no
-  force). With Karim's approval the project lead moved the remote `main`
-  from `b44559e` to `73e4b3a` (fast-forward, no force); its tag push was
-  refused too, and Karim created `detour-step4` on GitHub. Checked on the
-  remote: `main` = tag `detour-step4` = `73e4b3a`. **(d) Open, not
-  decided:** (1) why the Claude Code session could not push to `main` is
-  not known — earlier sessions did (D72–D76); a later task that must push
-  `main` or a tag may meet it again. (2) The phone drawer shows the marker
-  words of the latest display that has a marker, directly above the
-  feedback of the latest entry; in moment B that is the `RF` display above
-  "Feedback ER", tied only by the entry echo. Unchanged since `step4-base`;
-  a reader may take the marker for the `ER` entry's. Changing it is Karim's
-  decision (13). Files changed: 07, 13, 00 (A10), Execution Plan. Not
-  affected: Constitution, 03, 04, 06, 08, LDS/LXA, Verified Reference,
-  Build Spec, `CLAUDE.md`, content files, `design/phase4/`,
-  `design/identity/`.
+  **(a) Detour completion.** The four detour steps were accepted as complete. The before-Phase-6 tasks and remaining learner-validation items were tracked separately under D69, D90, and their owning records.
+  **(b) Repository change.** Karim approved the .gitignore additions for generated build/test outputs and environment files: node_modules/, dist/, coverage/, *.tsbuildinfo, .vite/, test-results/, playwright-report/, .env, and .env.*.
+  **(c) Documentation synchronization.** The master CLAUDE.md and app copy were confirmed byte-identical at the report stage; S3-03 was closed.
+  **(d) Remaining items at that time.** F-14 (a), F-03's explanation, F-04 (C), F-06 (a)–(c), F-07's LDS note, F-08, F-09, F-10 (1), the learner re-test F-11, the INVALID FORMAT/NOT ENTERED/ verification task, app I-32, and app I-35 were tracked under their owning decisions. Later closures are recorded in D88, D94, D96, and D97 as applicable.
+  **(e) Validation coverage.** The reported browser checks were Chromium-only. Safari, Firefox, real phones, and screen-reader behavior were not established by that report.
+  **(f) Visual authority.** This implementation milestone does not establish a current visual-design baseline. D100 governs all visual approval status. Files changed at the time included 07, 13, 00, the Execution Plan, Build Spec, and CLAUDE.md; this is repository history, not a current design instruction.
+**Decision 85 — Historical application merge and verification record. Recorded — project lead, 2026-10-15.** The Step 4 branch was merged into deixen-app/main at merge commit 6453ac3; .gitignore was updated at 938413b; the master CLAUDE.md was copied at 73e4b3a. The recorded verification at 73e4b3a was typecheck clean, 1389/1389 unit and component tests, and 348/348 browser tests (Chromium only). The project lead checked merge parents, the CLAUDE.md hash, and .gitignore; it did not rerun the tests. The remote main and tag detour-step4 were recorded at 73e4b3a.
 
-- **Decision 86 — F-09's presentation pattern: the opened display. Closed —
-  Karim, 2026-10-15** (D29 item 2: visual direction; answers D84 (f)). The
-  project lead rendered four options on the app at `73e4b3a` with the main
-  task's real `AN` display, English and Arabic, 1440 and 390 (A column
-  names, B one field at a time, C quoted in the panel, D ties to the names;
-  D came from Karim's question whether the Terminal's tie could link each
-  name to its field). Karim chose D in the project chat, 21:33 — «موافق،
-  بس فيه مصطلحات في التيرمنال انت موضحتهاش، وضح الجميع وخلي شكلهم كيرتيف»
-  — and approved its complete form, 21:39 — «موافق». Record of the work:
-  the comparison page (claude.ai artifact "F-09 Annotation Patterns",
-  versions 1–3), the project-lead self-review in it (Constitution §9).
-  **(a) What is chosen.** On request in practice, and in Ghost Mode's
-  annotation step (F-09), the display opens: the record's text stays whole
-  and unchanged in the middle; the header line's elements rise to their
-  names above the display; the last flight line's elements drop to their
-  names below it. Each element has its own line: it leaves the element
-  vertically (never across a record character), turns once with the rail's
-  turn (K4, 4 px), and ends beside its name. The element nearest the far
-  edge takes the row nearest the display and each name sits right of its
-  own line, so no line crosses another line, a name or the record. The
-  lines are grey, never red (red keeps its one job, K7, D77 item 2). Names
-  are DEIXEN's voice (K1, sans, label grey); the record keeps
-  `white-space: pre` and is never wrapped (D69 (b) limit 1).
-  **(b) Two kinds of line.** A solid line and a name: a verified field
-  identity of the display's V-entry (V-14 to V-18), named as the entry
-  names it ("airport" only if verified; otherwise origin and destination).
-  A dashed line (K6, not settled): a detail `disc.6` lists as partly
-  verified (for `AN`: the number before the weekday, the figure after each
-  class letter, `E0`; the header time when a time was entered), named only
-  as `disc.6` names it and marked as not taught — never its meaning (F-03,
-  D27, U-09, U-10). So every element of a display has a line, and nothing
-  unverified is taught. For `AN` as rendered: above — display name,
-  destination, destination name and country code, number before the
-  weekday (dashed), weekday, date, time; below (line 3 of the main task) —
-  line number, airline code, flight number, booking classes (each letter),
-  figure after each class letter (dashed), origin, destination, departure
-  time, arrival time, `E0` (dashed), equipment code, flying time.
-  **(c) Kept from F-09:** only the last flight line is annotated, and never
-  the task's own line or value (F-09); diagnostic only — not events, no
-  effect on independence; one owner for first-display explanations (F-03,
-  F-09). The entry line itself is not annotated (the lessons explain it).
-  **(d) The kit:** this adds a fourth K5 line (after the rail, the red tie
-  and the booking line) and needs its own grey role token: the joining grey
-  `#333` (D81 (e) item 2) is not visible on the lit band (K3). The F-09
-  task adds the token under a role name, with a value that passes WCAG 2.1
-  AA 1.4.11 (3:1) on the lit band; the renders used `--rule-mark-color`.
-  `design/identity/` stays the record of the kit as chosen on 2026-10-13;
-  this decision amends it, as D83 did. **(e) Open for the F-09 task** (D69
-  (c); Karim starts it): the names' wording in both languages (approved
-  content, D28; the renders' text was placeholder); the token value; the
-  same pattern for V-15 to V-18 (which line is last, longer displays); a
-  display whose last line is the task's own line; where the request
-  control sits, in practice and on phone (the record pans: names on the
-  right appear when panned, as rendered); how Ghost Mode groups the names
-  (no motion rule, G6); a text equivalent for screen readers (the lines are
-  decoration; the names in display order need to be reachable). **Known
-  costs, accepted by the choice:** the display grows (about 300 px for
-  `AN`) while names show; in Arabic a line meets the end of its name, not
-  its start (the cost of no crossings). **How the renders were made:** the
-  app at `73e4b3a` built offline with each option drawn onto the live
-  screen by a script; nothing committed to either repository; typefaces
-  from the identity's reference render (the package registry was not
-  reachable); Chromium only. Files changed: 07 (this decision, F-09's
-  pattern line, the status line, current state), 13, 00 (A10), Execution
-  Plan (status line, §3). Not affected: Constitution, 03, 04, 06, 08,
-  LDS/LXA, Verified Reference, Build Spec, `CLAUDE.md`, content files,
-  `design/phase4/`, `design/identity/`, `deixen-app`. Reached later, by the
-  F-09 task: 06 (the annotation step), Build Spec, LXA §22, the content
-  files in both copies (F-21), `tokens.css`, `src/ui/**`, the bridge
-  (field positions).
+  **Open technical notes retained from that merge:** the reason an earlier Claude Code push was refused was unknown; later push attempts also encountered transient errors (see the F-09 build record). A phone-drawer reading-order question was noted for learner validation. The browser/device and screen-reader coverage limitations remained disclosed. This is an implementation-history record only; no appearance, layout, styling, or other visual choice from the merged branch is a current design approval under D100.
+**Decision 86 — F-09: reveal verified field names and meanings without altering the Amadeus record. Functional learning rule retained; any former visual arrangement is not current under D100.** The learner may request explanatory names for fields of a displayed Amadeus record in practice and in the Ghost annotation step. The record's Amadeus text itself remains whole and unchanged. Labels must follow the exact field identity supported by the corresponding Verified Reference entry; partially verified details must be identified only with the wording and limits specified in disc.6 and must never be taught as verified meaning. Only eligible display lines may be annotated; the task's own answer-bearing line must not be disclosed. The annotation is diagnostic only: it creates no event, gives no performance credit, and changes no independence calculation. The precise layout, position, color, typography, control styling, motion, and responsive arrangement of this capability are open for a future separately authorized visual design.
+**Decision 87 — F-09 content, annotation eligibility, and accessible equivalent. Closed — Karim and by delegation D29, 2026-10-15.** The following non-visual content and functional rules remain recorded:
 
-### Decisions of 2026-10-15 — F-09's content (Karim, and by delegation D29)
-
-- **Decision 87 — F-09's content, and the questions Decision 86 (e) left
-  open. Closed — Karim, 2026-10-15** (the names, the Ghost Mode texts,
-  `disc.6` and `ui.ann.markerFirst`: approved content, D28; F-09 is
-  reserved to him, D29 item 1; items (a)–(e)) **and by delegation D29**
-  (the token value, the control, Ghost Mode's grouping, the screen-reader
-  list, where the names and the explanation show; item (f); reversible by
-  Karim). The project lead wrote the content draft
-  (`DEIXEN_F09_Task_Draft_2026-10-15.md`, in the Project; handoff
-  2026-10-15e) with four questions, K1–K4, recommending "agree" on each.
-  Karim, in the project chat, 22:17: «موافق على K1–K4». Before writing the
-  files the project lead put two more questions to him, and he chose the
-  recommended answer of both: the correction in (d) and the explanation in
-  (e). This is a self-review by the project lead, not an independent
-  review (Constitution §9).
-  **(a) The names (K1).** Every part of a named line gets a name from the
-  content files, English and Arabic: `ann.*` (40 keys) — solid, a field
-  identity of V-14, V-15 or V-18 named as that entry names it ("origin"
-  and "destination", never "airport", which is not verified); dashed
-  (`ann.nt.*`, 7 keys), a detail `disc.6` lists, named as `disc.6` names
-  it and shown "not taught", never its meaning (U-07, U-09, U-10, U-15,
-  U-16). Ghost Mode's sentences: `ghost.ann.*` (12 keys) for L01-AN,
-  L02-SS and L08-ER, each restating a lesson or a V-entry. Which part gets
-  which key: Build Spec §7E item 2. Not named on purpose: what `RP`
-  means; that `7` is Sunday; that `Z` is UTC; why the `TK` date is what
-  it is. The draft's suffix key `ann.notTaught` is carried, with the same
-  words, by `ui.ann.nameNotTaught` and `ui.ann.itemNotTaught`, so no
-  punctuation is built in code.
-  **(b) "Never the task's own line" (K2).** Read as: never a line whose
-  names would answer a step the learner has not done yet. `AN`: names
-  drop from the last flight line unless that line is the task's own
-  flight; then only the header is named — the main task's `AN` from line
-  3, never line 2; the scenario's `AN` header only (its last line is the
-  task's `6X 515`). The sell response and the booking displays (V-15,
-  V-18) are named in practice: every line in them is something the
-  learner has already entered. Their named lower line is the last line of
-  the Amadeus block; a training line is never named.
-  **(c) `FXP` and `FQD` (K3)** are not annotated in this task. The opened
-  display reaches only a display's first and last lines, and theirs are
-  the repeated entry and the total or the page line; their useful lines
-  are in the middle and mostly not taught. F-09's list of displays is
-  narrowed to `AN`, the sell response and the PNR until they are looked at
-  again after the re-test (F-11); opening a display at a middle line would
-  split the record (D86 (a)) and needs Karim's choice with renders.
-  **(d) `disc.6` (K4), both languages.** Adds the two details that now get
-  a dashed line — the one-letter codes after the equipment in a segment
-  line before end of transaction (`E 0`, V-15) and `HK1` in a stored
-  mobile-contact line (V-18) —; replaces the marker words it still quoted
-  ('Layout detail not fully verified', replaced on 2026-10-12, D81 (d) — a
-  defect found in this review; the same words in `slice.json`
-  `displays.AN.rule`, a note for the build, now name the marker by its
-  key); and says DEIXEN «يميّز» these displays
-  instead of «يعلّم» — **F-10 (1) is done in the knowledge copies.**
-  **Correction approved by Karim before the files were written:** the
-  draft's text would have said every display holding `E 0` carries the
-  marker, but the sell response and the `NM` redisplay have no marker
-  reason (D74; Build Spec §5). The codes therefore stand in a sentence of
-  their own (shown without their meaning, not taught), and no display's
-  marker changes. New U-15 and U-16 in the Verified Reference §3; no
-  V-entry changes; U-09 unchanged.
-  **(e) F-03's one-time explanation**, approved by Karim with the
-  wording of the draft: `ui.ann.markerFirst`, once, in the DEIXEN panel
-  (the drawer on phones), with the learner's first `AN` display in
-  practice — the first marked display a learner meets, and one whose
-  names show dashed parts. "First" is derived from the stored events,
-  never stored; Claude Code stops and asks if it cannot derive it. This
-  lands F-03's explanation (D69 (c)) with F-09, one owner.
-  **(f) By delegation (D29), reported to Karim:** (1) **The token:**
-  primitive `--p-annotate: #767676`, role `--rule-annotate-color` for the
-  solid lines — 3.29:1 on the lit band `#272727`, 4.33:1 on the ground
-  `#0b0b0b` (WCAG 2.1 1.4.11, 3:1); the renders' `--rule-mark-color`
-  `#707070` passes the lit band by 0.02 only. Dashed lines keep
-  `--rule-mark-color`; names use `--text-deixen`. `tokens.css` gets these
-  two lines only — the decided design change D86 (d) foresaw; its new
-  sha256 is recorded when Karim accepts the task, and `CLAUDE.md` §4's
-  sha256 pointer is updated then. (2) **The control:** one toggle, "Show
-  names" / "Hide names", at the end of the newest nameable exchange,
-  after its marker note; one on screen; on the practice and scenario
-  screens, **not on the assessment screen** — a new aid inside the
-  assessment would change what it measures, which only Karim can decide;
-  its state is not stored. (3) **Ghost Mode:** the `annotate` step of 06
-  — groups in `slice.json`, one after another, each with its sentence in
-  Ghost Mode's panel and the `--motion-demo-hold` hold; no motion; under
-  reduced motion the same, since the hold is a still reading pause (§7B
-  item 17, D64) — this corrects the draft, which had shown everything at
-  once under reduced motion; the annotate step is not an entry and does
-  not change `ui.ghost.progress`; nothing recorded. (4) **Screen
-  readers:** the lines are decoration; while names show, a list follows
-  the display in display order (`ui.ann.list`, `ui.ann.header`,
-  `ui.ann.line`, `ui.ann.element`, `ui.ann.item`, `ui.ann.itemNotTaught`;
-  tokens `{NAME}`, `{VALUE}`). (5) Unused in today's slice but kept so
-  every booking line has names: the name line's keys (`ann.surname`,
-  `ann.firstName`, `ann.title`).
-  **(g) The build.** Build Spec §7E holds the rules. The project lead
-  writes the Claude Code prompt (`DEIXEN_F09_Build_PROMPT.md`, in the
-  Project); Karim starts the session (D69 (c)): Claude Code, Opus 5.5,
-  High, from `deixen-app` `main` = `73e4b3a`, after Karim has uploaded
-  this decision's files. It copies the three content files into the app
-  byte for byte (F-21), adds the token, builds and tests, merges into
-  `main`, and reports; if its push is refused again (D85 (d) 1) it stops
-  and reports.
-  **Still open:** the class figure after each class letter and the header
-  number (U-09) — a separate verification item the project lead
-  recommended after F-09 (handoff 2026-10-15e item 1), not started; the
-  other before-Phase-6 tasks of D69 (c) (F-14 (a), F-04 (C), F-06 (a)–(c),
-  F-07's LDS note, F-08), the owner decision S2-28 / S2-74; the items of
-  D85 (f) and D85 (d). Files changed: 07 (this decision; notes on F-03,
-  F-09, F-10; the status line; current state), 13, 00 (A10), Execution
-  Plan (status line, §7), Build Spec (status line, §2, §5, new §7E, §12),
-  Verified Reference (status line, §3 U-15–U-16 and the handling note,
-  change log), 06 (the `annotate` step), LXA §22 (the candidate
-  answered), `text.json`, `text-1.json`, `slice.json`. Not affected:
-  Constitution, 03, 04, 08, LDS, `CLAUDE.md` (until the acceptance),
-  `design/phase4/`, `design/identity/` (D86 amends it), `deixen-app`
-  (until the build).
-
-### Decisions of 2026-10-16 — F-09 landed (Karim, and by delegation D29)
-
-- **Decision 88 — F-09 built and merged into `main`; F-03's explanation
+  **(a) Content labels.** The English and Arabic ann.* and ann.nt.* keys name only field identities verified by V-14, V-15, or V-18, or details explicitly listed in disc.6. A detail not taught must remain labeled as not taught; its meaning must not be inferred. Ghost annotation sentences use ghost.ann.* and must restate a lesson or verified Reference entry.
+  **(b) Task-answer protection.** Annotation must not reveal the task's own answer-bearing line. For the main task and scenario, only the permitted display/line information defined by the current Build Spec may be named. Training-message text is never treated as a display field.
+  **(c) Eligible displays.** The initial F-09 scope covers AN, the sell response, and the PNR. FXP and FQD are not included in that annotation scope unless separately reviewed after learner validation and the required source checks.
+  **(d) disc.6 and source boundaries.** The two language copies identify the listed not-fully-verified details without teaching their meaning. The additional E 0 and stored HK1 details are recorded as not taught. Their presence does not change any Amadeus V-entry or verification status.
+  **(e) First-display explanation.** ui.ann.markerFirst is shown once, with the learner's first eligible AN display in practice, according to the event history. It is explanatory content, not a separate performance event.
+  **(f) Functional interaction and accessibility.** A learner can request and dismiss the explanatory names; this aid is not available during Independent Assessment. Ghost Mode may expose the relevant annotations in its script, without treating the annotation step as a learner entry or changing Ghost progress. A screen-reader equivalent presents the same permitted labels in display order while the aid is active. Exact control placement and all visual presentation details are open under D100.
+  **(g) Implementation record.** Build Spec §7E contains historical implementation-level rules for the first-build slice. The application build copied the English and Arabic content keys byte-for-byte under F-21. Any future implementation must reconcile the behavior with the current approved task specification and D100; old styling or layout details are not a current instruction.
+**Decision 88 — F-09 built and merged into `main`; F-03's explanation
   and F-10 (1) landed with it. Accepted — Karim, 2026-10-16** (he pushed
   the merge to GitHub himself and, after the project lead's report, asked
   in the project chat at 23:33 to go on towards Phase 6; items (d) and (g)
