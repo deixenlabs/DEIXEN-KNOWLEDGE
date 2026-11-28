@@ -1,221 +1,103 @@
 ---
-name: DEIXEN Canonical Design System & UX Principles
-owns: Visual/UX principles, accessibility baseline, anti-patterns, historical token evidence
+name: DEIXEN Canonical UX, Accessibility & Visual Approval Status
+owns: Non-visual product UX requirements, accessibility, localization, validation expectations, and current visual-approval status
 supersedes reading in isolation: AeroBridge_Design_System_and_UX_Principles.md, DESIGN_SYSTEM_UI_BLUEPRINT.md
 ---
 
-> **Synchronization note — Phase 2, 2026-09-24.** Working name: **DEIXEN**
-> (provisional; see `DEIXEN_Operating_Constitution.md` §1). "AeroBridge" survives
-> only inside historical filenames and provenance statements. Owner: **Karim** —
-> earlier project records used the name "Malik" for the same person; those
-> references now read "Karim". Current project state and every decision:
-> `07_DEIXEN_Canonical_Decisions_and_Current_State.md`. Amadeus facts: only
-> claims marked VERIFIED under 07 Decision 12 may be taught as fact.
+# DEIXEN — Canonical UX, Accessibility & Visual Approval Status
 
+## Authority and Current Status
 
-# DEIXEN — Canonical Design System & UX Principles
+**Product positioning — CLOSED.** DEIXEN is a training and work-simulation
+product for aviation travel operations. It is not a travel-booking product,
+airline, travel agency, generic course library, or certification provider.
+This is product scope and positioning only; it does not prescribe a visual
+style.
 
-## Design Positioning vs. Design Execution — read this before anything else in this file
+**Visual identity and detailed visual design — OPEN (07 Decision 100,
+2026-11-28).** No visual identity, visual language, visual system, or
+detailed visual-design baseline is currently approved.
 
-These are two different decisions, deliberately kept separate:
+No prior aesthetic preference, logo or brand treatment, composition, layout,
+color, typography, theme, imagery, motion, component appearance, spacing
+system, shape language, or design artifact is a current approval or binding
+starting point. Existing application appearance is implementation state
+only, not evidence of design approval.
 
-**Design Positioning — CLOSED.** DEIXEN should read as professional,
-operational, serious aviation-operations software. It should not drift
-toward a consumer app, classroom product, generic LMS, entertainment
-dashboard, or similar positioning. This is a foundational product/design
-decision, it is not being reopened by this consolidation, and nothing below
-should be read as unsettling it — this is the same commitment already stated
-as Non-Negotiable Product Rule #2 in
-`03_DEIXEN_Canonical_Product_and_Architecture.md`.
+Any future visual exploration must start from a new, separately authorized
+task. A proposal becomes current only after Karim explicitly approves it.
+This file does not authorize visual exploration, redesign, asset replacement,
+or implementation.
 
-> **Update 2026-09-25 (07 Decision 31).** Karim chose direction A "Margin"
-> in Phase 4: light-led, with tokens structured so a dark theme can be added
-> later.
->
-> **Update 2026-09-26 (07 Decision 42) — Design Execution CLOSED for the
-> slice.** Karim approved the refined direction A at the Phase 4 gate: the
-> Claude Design canvas (version and boards in 07 D42 and Build Spec §2), the
-> typefaces (IBM Plex Mono; Public Sans + IBM Plex Sans Arabic; Literata +
-> Noto Naskh Arabic), header lockup B, and `tokens.css` as the one token file
-> in the code repository. Exact values now live only in that file — this
-> document keeps principles, accessibility, breakpoints and anti-patterns,
-> which the approved design must still meet. The name and identity stay
-> provisional (Constitution §1); a dark theme is not designed. The rest of
-> this section is the pre-choice framing, kept for context.
->
-> **Update 2026-10-05 (07 Decisions 77–78).** Karim decided that the
-> product's primary visual direction is dark (it supersedes D31's
-> "light-led" item) and that red also marks errors, wrong entries and refused
-> states — never by colour alone. The kind of dark and the visual language
-> are not designed yet: an identity exploration runs before detour step 4
-> (07 D78). Until Karim records the chosen direction, the approved light
-> `tokens.css` stays in the code. Principles, accessibility, breakpoints and
-> anti-patterns below apply to any direction.
->
-> **Update 2026-10-13 (07 Decisions 80–81).** Karim chose the identity: the
-> DEIXEN Kit (dark; JetBrains Mono for the record, Inter and Noto Sans Arabic
-> for DEIXEN's words), read from `design/identity/`, and Option C (one
-> composition in both languages; Arabic text right-to-left inside each part).
-> It replaces direction A "Margin" in the app at Step 4. Exact values stay in
-> the kit and, after Step 4, in `tokens.css`; this document keeps principles,
-> accessibility, breakpoints and anti-patterns, which the identity must still
-> meet (WCAG 2.1 AA wins where a value fails, 07 D81 (e) item 2).
+This file owns non-visual product UX constraints, accessibility and
+localization requirements, validation expectations, and the current visual
+approval status. It does not preserve earlier aesthetic preferences or
+pre-approve any visual direction.
 
-**Design Execution — OPEN (pre-choice framing; closed for the slice by 07 D42).** Exact colors and token values, typography/font
-choices, logo/wordmark, visual identity, composition and layout language,
-imagery, visual effects, detailed visual hierarchy, and overall visual
-expression are all genuinely reopened for the next dedicated design phase.
-This is what the rest of this document actually describes: NEW's abstract
-principles below (what colors/typography/motion should *mean and do*) and
-OLD's real, previously-built tokens further below are both **inputs to that
-open exploration**, not settled outcomes.
+## Non-Visual Product UX Requirements
 
-**Explicit non-interpretation:** none of this should be read as approving
-the earlier dark-navy/blue execution, nor as rejecting it. It is preserved
-purely as historical evidence and design input, with equal standing to any
-fresh direction the next design phase considers.
+- **Operational truth:** the Terminal remains the authoritative simulation
+  environment. Amadeus output must follow the verified domain source and
+  must not be rewritten, fabricated, or confused with DEIXEN teaching text.
+- **Information distinction:** the product must make it possible to
+  distinguish learner input, system output, DEIXEN explanations, hints,
+  feedback, and recorded evidence. Their meaning must not depend on visual
+  styling alone.
+- **Evidence integrity:** interface copy and state presentation must not
+  imply that lesson completion, attendance, assisted work, or a final state
+  proves independent competence. Evidence and assessment meanings remain
+  governed by their owning canonical contracts.
+- **Truthful interaction:** a visible control must perform its stated action
+  or be truthfully identified as planned or unavailable. A successful state
+  must never be shown when the underlying action or persistence did not
+  succeed.
+- **Workflow continuity:** UX decisions must preserve the approved
+  operational workflow, Terminal authority, scenario behavior, learning
+  boundaries, and evidence rules. Detailed navigation and presentation
+  belong to their owning product decisions and future task specifications.
 
-*For context, not as something to resolve here:* NEW's own internal
-"Pre-Phase 3 Design Arbitration Outcome" concluded that its five-area
-architecture, Terminal centrality, and overall visual direction should be
-preserved rather than reopened. The architecture/Terminal-centrality part of
-that conclusion is unrelated to design and remains correctly closed per
-`03_DEIXEN_Canonical_Product_and_Architecture.md`. The visual-direction
-part of that same conclusion is the part superseded by the Design Execution
-reopening above — not because the arbitration was wrong, but because a newer,
-more specific instruction says this question gets a fresh look.
+## Accessibility Baseline
 
-## Design Identity (principle level — durable regardless of final visual outcome)
+- **Contrast:** WCAG 2.1 AA — 4.5:1 for normal text and 3:1 for large text
+  and UI components. This is a minimum requirement for any future visual
+  proposal.
+- **Keyboard and focus:** every interactive element must be reachable and
+  operable by keyboard with a visible focus state, including Terminal input
+  and mode-switch controls.
+- **Semantic structure:** controls must expose appropriate names, roles,
+  values, and states to assistive technology; styling alone is insufficient.
+- **Touch targets:** primary actions should be at least 44×44 px. Dense
+  secondary controls may use the WCAG 2.2 AA minimum of 24×24 px only where
+  density genuinely requires it.
+- **Reduced motion:** any future motion must respect the platform's
+  reduced-motion preference. Motion must not be required to understand
+  task state, feedback, or system output.
+- **Status communication:** color must never be the sole signal for
+  success, error, warning, refusal, or other meaningful status.
 
-DEIXEN should feel professional, precise, intelligent, calm under
-pressure, operational, trustworthy, modern, and global — closer to flight
-operations interfaces, professional control systems, and advanced simulation
-software than to entertainment dashboards, consumer apps, or generic SaaS
-templates. The experience should communicate: *"Training for real operational
-responsibility."*
+## Localization and Directionality
 
-**Color language — historical input, not binding.** The paragraph below is
-the earlier generation's color language, written around the dark-navy/blue
-execution. Exact palette: the approved `tokens.css` (07 D42); light-led direction
-(07 D31); what stays durable is the principle that color carries meaning
-(focus, primary action, relationships, success, warning) rather than
-decoration. Earlier wording: deep navy/dark backgrounds for
-focus and reduced visual noise; a confident accent color (electric
-blue/periwinkle in NEW's language) for active states and primary actions;
-cyan-family tones for connections/routes/data relationships; a mint/green
-family for success and valid outcomes; amber for warnings and attention
-states. Exact numeric values belong to whichever token file the eventual
-implementation actually reads — a principles document and a token file that
-both claim to be authoritative will drift apart, so only one may be.
+Arabic and English with RTL and LTR support are a closed product decision
+(07 Decision 11). Future UX and implementation work must preserve correct
+reading order, script handling, input direction, and mixed-script behavior.
+The Terminal remains strictly left-to-right, including when the wider
+application interface is Arabic.
 
-**Typography:** communicates precision, confidence, professionalism; strong
-hierarchy distinguishing headings/actions/data/status; excellent readability
-on desktop and mobile; never playful or decorative; a functional tool, not
-only visual styling.
+## Responsive Validation
 
-**Clarity over decoration:** every visual element needs a purpose. Avoid
-decorative elements without function, excessive animation, or complexity that
-reduces usability. Terminal specifically must never look like a game, a quiz
-interface, or a simple exercise screen — design decisions must protect its
-importance.
+No detailed responsive layout or breakpoint matrix is currently approved
+by this document. Every future implementation task must define and test a
+representative viewport matrix for small phones, larger phones, tablets,
+and desktop, using real Arabic and English content. The chosen viewports
+and acceptance criteria must be recorded in that task's approved scope;
+they must not be inferred from an earlier design artifact.
 
-## Historical implementation evidence (OLD) — preserved, not pre-approved
+## Future Visual Approval Gate
 
-The earlier implementation actually built the following exact tokens (dark
-theme), with project documentation recording Karim's approval of them on a
-real screen:
+A future visual proposal must be reviewed as a new proposal, not as a
+continuation or revision of an earlier visual selection. Its scope must
+identify the surfaces and states it covers, show real DEIXEN content in
+Arabic and English, and include accessibility and responsive evidence.
+No palette, font, logo, layout, component treatment, or visual language
+becomes binding until Karim explicitly approves it.
 
-| Token | Value |
-|---|---|
-| `--color-bg` | `#0B0E1A` |
-| `--color-surface` | `#121627` |
-| `--color-surface-2` | `#1A2035` |
-| `--color-border` / `--color-border-2` | `#23293E` / `#2E3856` |
-| `--color-text` / `-2` / `-3` | `#DFE6F5` / `#8290AA` / `#44526A` |
-| `--color-accent` | `#4F7BF5` (chosen over an original amber-primary plan after a direct side-by-side comparison) |
-| `--color-success` | `#3BAA84` |
-| `--color-amber` | `#C49040` (demoted to a minor highlight, not primary) |
-
-A parallel light-theme token set also exists in the actual repository CSS
-(`--color-bg: #F4F6FB`, `--color-accent: #3A63D8`, etc.) that was never
-tabulated in the original design document. Terminal-specific tokens
-(`--term-bg: #050A12`, `--term-command: #4EA1F3`, etc.) were defined but not
-yet build-verified at the time they were written. Typography: Plus Jakarta
-Sans (Latin), Cairo (Arabic, re-confirmed over an earlier Manrope/Alexandria
-plan after seeing it live), JetBrains Mono for the terminal. Spacing scale
-4/8/12/16/24/32/48px; card radius 8px, button/input radius 6px; linear icons
-at 1.5px stroke, deliberately almost absent inside the terminal itself for
-realism.
-
-These values are real and tested, with documented historical Karim approval
-— and are presented here purely as evidence for the next design phase, per
-the
-governing instruction in the box above.
-
-## Accessibility Baseline (current, formal — an improvement over prior looser language)
-
-- **Contrast:** WCAG 2.1 AA — 4.5:1 for normal text, 3:1 for large text/UI
-  components. This is a floor: if the approved color language conflicts with
-  it in a specific instance, adjust that instance's shade, not the palette.
-- **Keyboard & focus:** every interactive element reachable and operable by
-  keyboard with a visible focus state, including Terminal's command input and
-  any tab-like segmented control.
-- **Semantic structure:** segmented controls (mode switches, filters) use
-  real ARIA roles/states (`role="tab"`, `aria-selected`), not styling alone.
-- **Touch targets:** primary actions ≥44×44px; secondary/dense controls may
-  use the WCAG 2.2 AA minimum of 24×24px where density genuinely requires it.
-- **Reduced motion:** motion must explain change, confirm actions, or improve
-  understanding — never decorative — and must respect the platform's
-  reduced-motion preference where exposed.
-
-## Responsive Density & Breakpoints
-
-Professional, balanced visual density across sizes — cards must not be
-enlarged merely to fill space or shrunk merely to fit more content. On
-mobile, the goal is organized compactness: minimal dead space, no excessive
-vertical stacking, no oversized or overcompressed controls, and Terminal's
-required workspace must never be sacrificed for density elsewhere. Validate
-at minimum: **320 / 360 / 390 / 430px** (mobile) and **768 / 1024 /
-1280–1440px** (tablet/desktop) — desktop is not "mobile stretched wide";
-Terminal and dense surfaces like Growth/Readiness should use the extra width
-for genuine workspace density (side-by-side panels, richer simultaneous
-context).
-
-## Design Anti-Pattern List (canonical, complete)
-
-Avoid: generic SaaS dashboard templates; classroom/children's-app aesthetics;
-over-gamification; content-library visual language; excessive or purposeless
-cards/card-grids; excessive pill-based UI; repetitive hero sections; fake
-KPIs or meaningless decorative charts; decorative glassmorphism without
-functional need; consumer or travel-app aesthetics; visual complexity for its
-own sake; template-based, visibly AI-generated design patterns.
-
-## Visual Vitality
-
-DEIXEN should feel professional without feeling sterile. Selective,
-high-quality imagery may add atmosphere or human presence where it supports
-the product narrative — a strong hero image or scenario visual can give a
-screen identity while the surrounding UI stays structured and restrained.
-Never become a photo gallery, travel-style site, or stock-image collection.
-Visual references (whenever design work resumes) are inspiration for
-composition, rhythm, and atmosphere only — never to be copied literally or
-allowed to redefine DEIXEN's identity.
-
-## Localization / RTL — status CLOSED (07 Decision 11)
-
-DEIXEN supports Arabic + English with RTL + LTR — a closed product decision
-(07 Decision 11). How it is built (string handling, per-component RTL
-behavior, libraries) is an ordinary implementation choice. Historical
-evidence: the earlier implementation shipped a working Arabic-default, RTL,
-dark-default interface with a live language/theme toggle, confirmed at the
-time in its code and approved by Karim; it is proof of feasibility, not a
-template to copy.
-
-## Design Evaluation Framework (for whatever comes next)
-
-Brand Alignment (does it feel like professional aviation operations
-software?) · Product Alignment (does it support the mission?) · Operational
-Realism (does it resemble real workflows?) · User Clarity (do people
-understand what's happening and what to do next?) · Terminal Support (does it
-strengthen the simulation?) · Professional Readiness (does it move users
-closer to job confidence?)
