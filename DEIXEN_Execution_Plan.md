@@ -30,6 +30,8 @@ learner.
 
 Opus allocates work to itself, Sonnet, and Haiku according to task-relevant capability. Only Fable 5.2, Claude Opus, Claude Sonnet, and Claude Haiku are authorized active AI project participants under D99. No other model or tool has an active project role unless Karim explicitly adds it through a later decision. Karim may request consultative input from another tool, but that does not authorize it to execute project tasks or modify project files. A product surface or execution environment is not a separate project participant and carries no authority of its own.
 
+**Current implementation environment (Karim's clarification, 2026-11-28): Claude Code, not Antigravity.** Opus, Sonnet, and Haiku perform their assigned implementation work in Claude Code. Claude Code is the development environment, not an additional agent or authority; each model retains only the role and permissions assigned by D99 and the boundaries of D29.
+
 The waiver of a separate formal independent-review stage under D17 remains in force. Every self-review is labeled as a self-review. Fable's post-build strategic review is a scheduled review, not a formal independent review and not a substitute for Karim's learner test.
 
 
