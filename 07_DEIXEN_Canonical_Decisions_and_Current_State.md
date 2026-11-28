@@ -56,17 +56,14 @@ locked 2026-09-26 (Decision 46); step 2 part A (engine core, `AN`, `SS`,
 `NM`, `AP`) locked the same day (Decision 48); step 2 part B prepared (Decision 49: the D48 follow-ups I-4, I-5, I-6 closed, and the part B rules written into Build Spec §6A); Claude Code built part B in its third session (not merged: two layouts were missing); the project lead supplied them (Decision 50); session 3B finished, merged and tagged part B (Decision 51). Build step 3 (bridge, independence flag, skill states, Growth status, one-tab rule D47) prepared (Decision 52: Build Spec §7A), built in session 4 and locked (Decision 53, tag `step-3-bridge`, 723 tests). Build step 4 prepared (Decision 54: Build Spec §7B) and split into 4A (app shell and Terminal practice) and 4B (the other seven states). 4A built in session 5 and locked (Decision 55, tag `step-4a-terminal`, 818 unit/component and 69 browser tests); leaving a running assessment or scenario inside the app decided (Decision 56); the rules 4B would otherwise guess closed (Decision 57: Build Spec §7B items 11–15). 4B-1 (Flight Deck, Learning, Ghost Mode, Growth, Reset, Scope Disclosure) built in session 6 and checked (Decision 58: 943 unit/component and 104 browser tests; merged and tagged `step-4b1-screens` at the start of session 7); the rules for 4B-2 written (Decision 59: Build Spec §7B items 19–20, the meaning of "the scenario completed"). Session 7 merged 4B-1 (tag `step-4b1-screens`) and built 4B-2 (Decision 60: tag `step-4b2-screens`, 994 unit/component and 158 browser tests); build step 4 is complete — all eight states. The rules for build step 5 (Coach; app I-21) are closed (Decision 61: Build Spec §7C); session 8 built step 5 (Decision 62: tag `step-5-coach`, 1070 unit/component and 187 browser tests). The rules for build steps 6 and 7 are closed (Decision 63: Build Spec §7D); session 9 ran both (Decision 64: tag `step-6-check`; step 7 complete on `feature/step7-pass`, 1070 unit/component and 268 browser tests); session 9B closed app I-23 and I-24 in the app and merged step 7 (Decision 65: `main` = tag `step-7-pass` = `3fdb342`). Every build step of `CLAUDE.md` §7 is done. The learner test is prepared (Decision 66). Karim ran it and closed Phase 5 (Decision 67): the slice works end to end; what the test found about teaching a beginner goes into the four-step detour Karim inserted before Phase 6 (Decision 68; Step 1 targets tag `phase-5-final` = `3fdb342`). Detour steps 1–3 ran on 2026-10-02 and 2026-10-03; Karim accepted the Freeze Package, and its Freeze, design scope and landing times are recorded as Decision 69. The first before-Step-4 task, F-19 (reproducible test evidence), landed on 2026-10-04 (Decision 72: `main` = `c093d5e`); the second, F-02 (a role for every training line), landed the same day (Decision 73: `main` = `b5c66e5`); the third, F-03 (the V-entry and marker reasons of every Amadeus block), landed the same day (Decision 74: `main` = `d7d9f55`); the fourth, F-05 (the two practice-run continuity facts), landed the same day (Decision 75: `main` = `8928197`); the fifth, F-04 (A)(B) (one term per meaning, and why a valid entry does not count), landed the same day with the words Karim approved (Decision 76: `main` = `8f9c355`). Every before-Step-4 task of Decision 69 (c) is done. Karim tagged the base for Step 4 (`step4-base`, 2026-10-05); Prompt 7 built the Design Exploration Skill, which Karim installed and accepted (Decisions 70, 78). Karim's earlier visual approvals were withdrawn by Decision 100 (2026-11-28); no visual identity or detailed visual-design baseline is currently approved. This does not change non-visual product, operational, learning, Amadeus, Scenario Bank, or evidence decisions.  Both merged into `deixen-app` `main` at `6022358` (PR #1) with the SRCTCR route-node fix at `fcbbcb4` (PR #2). Post-D93 defect closures merged at `b2f5bd5` (PR #3). F-08 (beginner lessons L01-AN through L10-FQD) is complete, verified, and merged across both repositories (PR #2 in `DEIXEN-KNOWLEDGE` at `f6a583a`; PR #4 in `deixen-app` at `dde5469`; formal acceptance recorded in Decision 96). Owner decision S2-28 / S2-74 (native cumulative Ghost Mode and isolated independent workflow assessment) closed by Decision 97 (2026-10-28). Next: Karim starts Phase 6 himself. Separately, Karim may start the `INVALID FORMAT/NOT ENTERED/` task (Decision 81 (e) item 8) and chooses when the learner re-test runs (F-11). The slice build is complete and closed (Decision 67). Standing delegation to the project lead: Decision 29 is currently held by Claude Opus under Decision 99; Decision 93's prior Gemini assignment is superseded for the current team.
 **Integrated target-product baseline (Phase 2 — Target Product Baseline v1.1):** Accepted by Karim and closed at the documentary-baseline level. The acceptance is recorded in `PHASE_2_Target_Product_Baseline_v1.1_Founder_Acceptance_Record.md`. This integrated baseline does not replace the subject-specific authority or provenance of founder-approved Topic Decision Records, FDR-01–04, or bounded domain authorities, and it does not establish application implementation or external validation.
 
-Phase 4 record: Claude Design proposed three directions (A "Margin",
-B "Instrument", C "Airside"); Karim chose **A** (Decision 31) and fixed what
-the Terminal may contain (Decision 30). A was refined against the validation
-matrix of Decision 35; Part 1 and Part 2 were reviewed by the project lead
-on 2026-09-25/26 (self-review, D17; answers in Decision 41); a third Claude
-Design session applied the last fixes, checked by the project lead on
-2026-09-26; Karim approved the gate the same day (Decision 42). Preparing
-Phase 5, the interface words became string keys (Decision 43) and the `AN`
-header-number gap was closed (Decision 44); the approved boards were
-exported read-only into the repository so Claude Code can read them
-(Decision 45).
+Phase 4 record: the design phase and its gate were completed on 2026-09-26
+(Decision 42). Under Decision 100, all visual approvals and the detailed
+visual-design baseline from that period are withdrawn and are not current
+project authority. Non-visual Phase 4 decisions and technical milestones
+remain recorded under their owning decisions. Interface wording became
+string keys (Decision 43), the Amadeus header-number rule was recorded
+(Decision 44), and repository materials were exported for implementation
+history (Decision 45).
 
 **Phase 3 record:** Phase 2 (Foundation Synchronization) completed on
 2026-09-24. Phase 3: Step 3.1 produced `DEIXEN_Amadeus_Verified_Reference.md`
@@ -469,18 +466,8 @@ an ordinary technical implementation choice, not decided here.
   where Decision 23's three kinds are placed; it does not change what each
   kind may say. File 06's error-message discipline (official message shown
   verbatim, explanation alongside) is unchanged — the panel is "alongside".
-- **Decision 31 — Visual direction A "Margin". Closed — Approved (Karim,
-  2026-09-25).** Of the three directions Claude Design proposed (A "Margin":
-  light, two inks, DEIXEN in the margin; B "Instrument": dark cockpit;
-  C "Airside": light room, black screen, yellow — artifact
-  https://claude.ai/artifact/PaSoos61b5By1yqdmUK1JM), Karim chose **A**,
-  judging B and C closer to an AI-generated look, and asked for A to be
-  refined to remove every AI trace. The project lead had recommended C; the
-  choice is Karim's (D29 reserved item 2). This closes the Design Brief's
-  reserved "visual direction" item and the light-vs-dark item:
-  **light-led, with tokens structured so a dark theme can be added later**.
-  Identity remains provisional (the name is not final — Constitution §1).
-  Refined values are approved at the Phase 4 gate.
+- **Decision 31 — Historical visual-design decision. Superseded by Decision 100 (2026-11-28).** This entry is retained only as decision history. Its former visual approval has been withdrawn; it establishes no current visual direction, identity, palette, typography, or screen-design rule.
+
 - **Decision 32 — Script and direction inside the Terminal. Closed — by
   delegation (D29), 2026-09-25.** Terminal entries and Amadeus output are
   Latin, monospace and left-to-right in both interface languages. The
@@ -588,35 +575,8 @@ an ordinary technical implementation choice, not decided here.
 
 ### Decisions of 2026-09-26 — Phase 4 gate and Phase 5 preparation (Karim, and by delegation D29)
 
-- **Decision 42 — Phase 4 gate. Closed — Approved (Karim, 2026-09-26).**
-  Karim approved the four gate items (D29 reserved item 2; Execution Plan
-  §5): (a) **the refined direction A "Margin"** — the Claude Design canvas
-  https://claude.ai/artifact/PaSoos61b5By1yqdmUK1JM at version
-  `1790413092-0523`: identity, rules, tokens, behaviour and controls boards
-  (`P1-B` to `P1-F`), the eight states in English (`P1-01` to `P1-08`) and
-  Arabic (`P2-AR-*`), the other widths (`P2-BP-*`), the phone menu
-  (`P2-Menu-*`) and the final issues board (`P2-Issues`). The session-1
-  boards (directions A, B, C), the audit board and the map board are
-  history, not part of the approved design. (b) **Typefaces:** IBM Plex Mono
-  for the record (Terminal); Public Sans with IBM Plex Sans Arabic for the
-  interface; Literata with Noto Naskh Arabic for DEIXEN's voice — all free,
-  open licences. (c) **Header lockup B:** below 24 px cap height (the 18 px
-  desktop header, the 15 px phone header) the wordmark keeps its field line
-  and drops the ticks; from 24 px up A and B are the same drawing. The
-  frames draw A; B governs the build. (d) **`tokens.css`** — the canvas file
-  `project/tokens.css` (sha256
-  `fd09cb17c72ce208eb10baef724111b9db76fb279871bb8a6748bd641645f80e`),
-  unchanged — becomes the one token file in the code repository (new file
-  approved, Execution Plan §5). Basis: the project lead's check of the
-  session-3 result (self-review, D17): the six fixes of Decision 41 applied;
-  every Amadeus display line in every frame matches the Verified Reference
-  renderings (V-14, V-15, V-17, with V-18 numbering) and the demonstration
-  lines keep the verified columns and correct weekdays; `tokens.css` unchanged since Part 2. Karim was
-  asked to check line breaks in both scripts with the real fonts before
-  approving; the build still checks every breakpoint in both languages
-  (Definition of Done). Design Execution is closed for the slice; the name
-  and identity stay provisional (Constitution §1). Phase 4 is closed;
-  Phase 5 (Build) is next.
+- **Decision 42 — Phase 4 gate. Closed as a historical phase milestone — Karim, 2026-09-26.** The Phase 4 gate was closed at that time. All visual identity and detailed visual-design approvals contained in this gate were subsequently withdrawn by Decision 100. This entry is not a current visual-design baseline. Domain-display accuracy remains governed by the Amadeus Verified Reference and Decision 12; interface wording remains governed by the current content files and their owning decisions.
+
 - **Decision 43 — Interface words become string keys. Closed — by
   delegation (D29), 2026-09-26.** The 71 interface words of the approved
   design (both lists on `P2-Issues`, with the Decision 41 fixes) are added
@@ -641,22 +601,7 @@ an ordinary technical implementation choice, not decided here.
   departure", Verified Reference U-09), which Decision 13 forbids. The
   display carries the "Layout detail not fully verified" marker; the number
   is never taught; `disc.6` already lists it.
-- **Decision 45 — Approved boards exported into the repository. Closed —
-  Approved (Karim, 2026-09-26).** A Claude Code session on Karim's computer
-  cannot open the Claude Design canvas (a claude.ai page behind sign-in).
-  So the approved design is copied, read-only, into
-  `DEIXEN-KNOWLEDGE/design/phase4/`: the 68 boards listed in Build Spec §2
-  and `tokens.css`, taken unchanged from canvas version `1790413092-0523`
-  (`tokens.css` sha256 as in D42), with `MANIFEST.md` giving each file's
-  sha256 (and the same list as `MANIFEST.sha256`, for `sha256sum -c`). The canvas stays the approved original and the folder is its copy:
-  a file whose sha256 differs from the manifest is not the approved design.
-  The boards expect the canvas runtime (`support.js`), which is not copied;
-  Claude Code reads them as HTML markup — layout, role tokens, words, ARIA
-  roles. Words still come from the string files and behaviour from the Build
-  Spec (Build Spec §2, "What a frame is"). New files approved (Execution
-  Plan §5). Closes the file 13 open item "how Claude Code reads the approved
-  boards"; `CLAUDE.md` §4's "stop and ask" now applies when a board it needs
-  is missing from the folder or fails its manifest check.
+- **Decision 45 — Historical repository export record. Closed — Karim, 2026-09-26.** Repository materials were exported for implementation work during that period. They are retained only as historical artifacts and do not establish a current visual identity or detailed visual-design baseline under Decision 100. No exported design artifact is a required input or binding reference for future visual work.
 
 ### Decisions of 2026-09-26 — Phase 5, build step 1 (by delegation D29)
 
@@ -2944,506 +2889,29 @@ If a dependency has not landed:
   changed: 07, 13, Execution Plan §3 and §7, Build Spec; the three content
   files (Karim's approval).
 
-### Decisions of 2026-10-05 — Karim's seven owner decisions, and the identity exploration before Step 4 (Karim)
+### Decisions of 2026-10-05 to 2026-10-13 — Owner decisions and historical design-process records
 
-- **Decision 77 — Seven owner decisions. Closed — Karim, 2026-10-05**
-  (owner decisions: D29 reserved items 2 (visual) and 4 (governance), and
-  scope; Constitution §8). Karim stated them in the project chat on
-  2026-10-05 as final ("قرارات محسومة مني أنا كصاحب المشروع"), not open
-  questions, together with this rule: any direction or visual proposal from
-  the exploration tool stays a proposal for exploration and comparison; no
-  design proposal becomes a project decision until Karim has reviewed and
-  approved it. His words are recorded verbatim (Arabic), each followed by
-  what it means for the record.
-  1. «الاتجاه البصري الأساسي للمنتج يكون DARK. أنا أفضل الاتجاه الغامق، فمفيش
-     داعي نرجع نناقش Light vs Dark.» — The product's primary visual direction
-     is dark. **Supersedes** the light-vs-dark item of Decision 31
-     ("light-led, with tokens structured so a dark theme can be added later");
-     the rest of D31 and D42 stand until Karim records a chosen identity
-     (Decision 78). The kind of dark, the palette and the visual language are
-     not decided: they are explored (D78). Until the chosen direction is
-     implemented, the slice keeps the approved light `tokens.css`.
-  2. «الأحمر مش بس لإعادة التصفير أو الحذف. استخدمه كـsemantic color لحالات
-     الخطأ، والإدخال الغلط، والحالة المرفوضة عند الحاجة. وطبعًا الحالة لازم
-     تكون مفهومة من النص والبنية، مش اللون لوحده.» — Red is a semantic
-     colour for errors, wrong entries and refused states where needed, as well
-     as for the irreversible action; a state is always understood from text
-     and structure, never from colour alone (WCAG 2.1 SC 1.4.1). **Amends**
-     Decision 69 (b) "Design files" (S3-10: "red means the one irreversible
-     action, Reset everything") and the F-02 line "Red stays reserved unless
-     Karim changes tokens.css (S2-13)"; **closes** Freeze open item S2-13.
-     Green keeps its one job ("Correct in DEIXEN"). Nothing here says anything
-     about real Amadeus colours: no such claim is made without verified
-     evidence (D12). It needs a `tokens.css` change (the role comments and,
-     where needed, a role for the error state); that change lands with the
-     chosen identity (D78), not before.
-  3. «هنختبر المنتج على متعلم حقيقي مش عارف تفاصيل المشروع. أخويا هيكون من أوائل
-     المتدربين في الاختبار. نتيجة الاختبار ده تعتبر evidence حقيقية،
-     وهنستخدمها لاكتشاف مشاكل الوضوح، المسار، التعليمات، السيناريو، كمية
-     المحتوى، اللغة، وطريقة عرض النتائج.» — The learner re-test (F-11) runs
-     with a real learner who does not know the project; Karim's brother is
-     among the first. Its results are real evidence for clarity, the path,
-     the instructions, the scenario, the amount of content, the language and
-     how results are shown. When it runs stays Karim's choice (D69 (c)).
-  4. «إعادة مشاهدة الشرح متاح للمتعلم بقدر ما يحتاج، لكن إعادة المشاهدة لا تضيف
-     progress جديد، ولا evidence جديد، ولا achievement، ولا أي قيمة تقييمية
-     إضافية. الهدف من الشرح هو الفهم، مش زيادة التقدم بسبب التكرار.» — Replaying
-     an explanation is allowed as often as the learner needs; a replay adds no
-     progress, no evidence of skill, no achievement and no assessment value.
-     **Consistent with the current rules** (Build Spec: Ghost Mode never above
-     INTRODUCED; each replay records one `ghost_played`, which only marks help
-     — the next entry on that skill does not count as done on your own, F-07 —
-     and never raises a skill state). Reading recorded here: that event is a
-     record of help, not new evidence of competence. No change needed.
-  5. «عايزين نعلّم المتعلم recovery: يعني لو نفذ حاجة صحيحة لكنها كانت خارج سياق
-     المهمة أو خارج المسار المطلوب، لازم يتعلم إيه اللي حصل، وليه خرج عن
-     المسار، وإزاي يرجع للمسار الصح ويكمل المهمة. لكن ممنوع اختراع أي طريقة
-     recovery أو أي أمر في Amadeus من عندنا؛ الطريقة نفسها لازم تكون مبنية على
-     سلوك موثق وحقيقي في Amadeus.» — A learning requirement: when a learner
-     makes an entry that is correct but outside the task or the required path,
-     DEIXEN teaches what happened, why it left the path and how to return and
-     finish. The recovery method itself comes only from verified Amadeus
-     behaviour (D12, D13; verify → spec → build → test). It joins the
-     curriculum work of Phase 6 (with the LDS's error-recovery practice); it is
-     learning logic and content, outside any design round.
-  6. «تفاصيل المحتوى الدقيقة لسه مش مجمدة. اللي اتحسم هو أهداف التعلم، والبنية
-     التعليمية الأساسية، والعلاقة بين الدرس والممارسة، والحدود اللي بيفرضها
-     المحتوى الحقيقي. أما طول الشرح، الصياغة، ترتيب بعض الجمل، عدد الملاحظات،
-     كمية التوجيه، الأمثلة، وكمية النص الظاهر، فدي كلها حاجات ممكن نعدلها بعد
-     ما نشوف التصميم ونتيجة اختبار المتعلم.» — Fixed: the learning objectives,
-     the basic learning structure, the relation between lesson and practice,
-     and the limits real content sets. Adjustable after the design and the
-     learner test: length, wording, sentence order, the number of notes, the
-     amount of guidance, examples and the amount of visible text. Such changes
-     go through the content pipeline as before (Karim approves the words, D28;
-     both copies identical, F-21; anything Amadeus under D12/D13). A design
-     round or the exploration tool may note where content does not fit; it
-     never rewrites learning content itself (D69 (b) limit 4 stands).
-  7. «المنتج لازم يدعم العربية والإنجليزية من البداية، مش كإضافة مستقبلية.
-     العربية RTL والإنجليزية LTR، وده لازم ينعكس من البداية على تخطيط الصفحات،
-     والمحاذاة، والقوائم، والجداول، والتنقل، والمكونات، والمحتوى التعليمي.» —
-     Arabic (RTL) and English (LTR) from the start in layout, alignment, lists,
-     tables, navigation, components and learning content. **Confirms**
-     Decision 11 and the slice as built; every design direction is tested in
-     both from its first round.
-  Files changed: 07, 13, Execution Plan, 04, 00 (A10). Reached later, by the
-  tasks that implement them: `tokens.css` and the boards (items 1–2, with
-  D78), the Build Spec (item 2 when implemented; item 5 with its Phase 6
-  chunk), the curriculum files 06/LDS (item 5), the content files (item 6,
-  each change approved by Karim).
+- **Decision 77 — Seven owner decisions. Partly current; visual-only portions withdrawn by Decision 100.** The following non-visual decisions remain in force:
+  1. Learner re-test (F-11) with a real beginner unfamiliar with the project; Karim chooses when it runs.
+  2. Learners may replay explanations without earning additional progress, competence evidence, or assessment value.
+  3. Recovery from a correct but off-path entry is a learning requirement; the method must be based only on verified Amadeus behavior.
+  4. Content details remain adjustable through the approved content process; learning objectives, core learning structure, and lesson-to-practice relationship remain governed by their owning sources.
+  5. Arabic and English remain supported from the start, with RTL/LTR behavior governed by Decision 11 and the relevant operational rules.
+  Any visual-design or visual-identity approval formerly associated with this decision is withdrawn by D100 and is not a current rule.
 
-- **Decision 78 — An identity exploration before Step 4, over the whole
-  visual identity; the Design Exploration Skill accepted. Closed — Karim,
-  2026-10-05** (D29 items 2 and 4: visual direction, and a change to the
-  work sequence). Karim chose, in the project chat, to explore the identity
-  first and implement it once, rather than run Step 4 on the light design and
-  redo it later. **Sequence:** before detour step 4, an identity exploration
-  runs; Step 4 waits. It is not a fifth detour step and not a gate; Step 4 is
-  prepared only after Karim has recorded his choice from it. **Scope — what
-  it opens:** the whole visual identity: colour (dark as the primary
-  direction, D77 item 1; red for errors and refused states, D77 item 2),
-  typography (the approved typefaces of D42 (b) may be challenged), surfaces
-  and materials, composition, layout, hierarchy and density, iconography and
-  imagery, motion, Terminal presentation (styling and container), and the way
-  information and states are shown. The wordmark, logo and lockup only when
-  the exploration question names them. **What stays closed:** the product
-  and its structure (the five areas; the Terminal at the centre, Constitution
-  §12); the name (provisional, Constitution §1 — not explored); engine output
-  rendered exactly as received (D69 (b) limit 1); what counts as an attempt,
-  hint, reveal or mastery, and when learning support appears (limits 2–3);
-  learning content and the wording of verified Amadeus output and training
-  messages (limit 4; content changes follow D77 item 6); 07 D30 placement;
-  the jobs of colour as amended by D77 item 2 (one job per colour except red,
-  which carries errors and the irreversible action, never by colour alone);
-  WCAG 2.1 AA; Arabic and English, RTL and LTR (D77 item 7). **How:** with the
-  DEIXEN Design Exploration Skill (v1.1) in open identity mode, in a fresh
-  session (Opus 5.5, Max): Claude Code on Karim's computer, in a working
-  folder outside both repositories (there the named typefaces render, and
-  Node, Playwright and Chromium are present), or a chat in the DEIXEN
-  claude.ai Project. Its log is a working file outside both repositories,
-  kept in the Project (`claude/design-exploration/`). **What it may change:** nothing in `deixen-app`,
-  `DEIXEN-KNOWLEDGE`, `tokens.css`, the boards, the content files or 07.
-  Everything it produces is a proposal (D77). **After it:** Karim chooses a
-  direction, or none; his choice is recorded in 07 as a new decision, which
-  also restates Step 4's design scope so that Step 4 can implement the chosen
-  direction (the `tokens.css` dark theme under the existing role names, the
-  red role of D77 item 2, the typefaces and boards as chosen). Until that
-  decision exists, D69 (b) stands unchanged. Step 4's base stays the tag
-  `step4-base` Karim created on 2026-10-05 at `main` =
-  `8f9c355f3407fdbc33c9eebc5f7ff65e3989a434` (its SHA to be confirmed
-  read-only before the Step 4 prompt is final). **The Skill (D70):** Karim
-  installed it in claude.ai and Claude Code on 2026-10-05 and uses it for this
-  exploration; this is his acceptance of it as a tool. The project lead
-  updated it to v1.1 for D77 and D78 (tooling only; Karim re-installs it).
-  The Prompt 7 report's open points are answered: the colour conflict and the
-  dark-versus-D31 difference by D77 items 1–2; Step 4 and dark by this
-  decision; the Project instructions' copy of the Constitution now matches
-  the repository (Karim, 2026-10-05; closes the D71 follow-up); install and
-  Claude Design as the report recommends. Files changed: 07, 13, Execution
-  Plan §3 and §7 and status line, 00 (A10).
+- **Decision 78 — Historical visual-exploration process. Superseded by Decision 100.** This entry records a former process and tooling arrangement only. It grants no current visual direction, design authority, workflow requirement, or authorization to use a prior design artifact.
 
-### Decisions of 2026-10-06 — Claude Design after the identity exploration (Karim)
+- **Decision 79 — Historical design-tool proposal. Superseded as a project-role or design-authority record by Decisions 99 and 100.** It assigns no current project role and approves no current visual direction.
 
-- **Decision 79 — Claude Design may refine the direction Karim chooses from
-  the identity exploration. Closed — Karim, 2026-10-06** (D29 items 2 and 4:
-  visual direction, and a change to the work sequence and a tool's place in
-  it). Karim approved it in the project chat on 2026-10-06. **When:** after
-  the identity exploration (D78) and after Karim has chosen a direction from
-  it; never during the exploration and never on a direction he has not
-  chosen. If he chooses none, there is nothing to refine. Using it is Karim's
-  choice, not a required step; it is not a detour step and not a gate.
-  **What Claude Design receives** (the project lead prepares it as one
-  brief — a working file outside both repositories, kept in the Project
-  beside the exploration log, `claude/design-exploration/`; not a canonical
-  file): (1) the render of the chosen direction, as Karim saw it in the
-  exploration; (2) Karim's notes on it, in his words; (3) the project lead's
-  notes; (4) the exploration's frozen controls (the negative controls the
-  Skill freezes before any direction is written, D78), given as
-  prohibitions: a refinement that moves toward one of them moves the wrong
-  way; (5) what is fixed and what is open, from D77 and D78 — what D78 lists
-  as closed stays closed; (6) real DEIXEN content in Arabic and English
-  (the approved content files and the Skill's fixtures), never placeholder
-  text. **Success test** (Karim's own, from his brief): the identity must
-  not be a visual skin that could be put on any site; it avoids both AI
-  clichés and "professional" clichés. The project lead checks the result
-  against this test and the controls only from renders it has actually seen
-  (screenshots or exports Karim supplies where the canvas cannot be opened);
-  a judgement on a render not seen is marked UNSEEN. **Status of its
-  output:** a proposal (D77) until Karim approves it; nothing in it is a
-  decision before then. **Scope:** the refinement stays inside what D77 and
-  D78 open. Anything outside — product truth or structure, engine output,
-  learning logic or content, the wording of Amadeus output and training
-  messages, the jobs of colour, D30 placement, accessibility, the two
-  languages, the name — is written down as a change-request candidate and
-  not applied; it reaches a decision only through the return path (D68: one
-  round, Karim decides). **What it may change:** nothing in `deixen-app`,
-  `DEIXEN-KNOWLEDGE`, `tokens.css`, the boards, the content files or 07 (as
-  D78). **Step 4:** this decision does not restate, widen or narrow Step 4's
-  scope; D69 (b) stands unchanged. The restatement of Step 4's design scope
-  that D78 calls for is written only on a direction Karim has approved — the
-  refined one, if he used Claude Design — so Step 4 still implements the
-  identity once. **Left to that later decision:** how an approved refinement
-  reaches Claude Code (Claude Code cannot open the Claude Design canvas,
-  D45), whether boards are exported into the repository (a new file needs
-  Karim's approval, Execution Plan §5), and Step 4's restated scope.
-  **Roles:** consistent with Constitution §9 (Claude Design proposes and
-  improves; it holds no final authority) and D17; the Constitution is not
-  amended. Files changed: 07, Execution Plan (status line, §2, §3, §7), 13,
-  00 (A10).
+- **Decision 80 — Historical composition decision. Superseded by Decision 100 for visual design.** No current screen composition, panel placement, ordering, or layout rule derives from this entry. Arabic/English support and Terminal direction remain governed by Decisions 11 and 32 and their current owning sources.
 
-### Decisions of 2026-10-12/13 — The chosen identity, Option C, and Step 4's restated design scope (Karim)
+- **Decision 81 — Historical design approval and implementation-scope record. Superseded by Decision 100 for all visual identity and detailed visual-design matters.** No visual selection, visual specification, exported material, or design-scope instruction from this entry is a current reference or approval. Non-visual content and domain rules remain governed by their independent current sources; this entry does not override those sources or authorize implementation.
 
-- **Decision 80 — Option C: one composition in both languages. Closed —
-  Karim, 2026-10-12** (D29 item 2: visual direction). Decided during the
-  identity exploration (D78; handoff 2026-10-12 (c) §2; the wording below is
-  the reconciled text kept in Kit v0.2.1 §4 item 1). In Arabic and English the
-  screen has one composition: the Terminal on the left, the DEIXEN panel on
-  the right, the same header order and the same control places. Arabic text
-  inside each part is set right-to-left and starts at the part's right edge;
-  the Terminal, the record and the entry line stay left-to-right in both
-  languages. Screens with no Terminal keep the same two parts the same way
-  (Kit K8). **Amends** the layout reading of Decision 11 and D77 item 7: RTL
-  governs text, alignment, lists, tables and navigation inside each part; it
-  does not swap the parts. Arrows and other directional signs inside Arabic
-  text still mirror (Build Spec §7D item 6). **Changes** the `CLAUDE.md` §8
-  line "Arabic/RTL and English/LTR both render; layout mirrors correctly" to
-  "Arabic/RTL and English/LTR both render; Arabic text inside each part is RTL
-  and right-aligned; the composition is the same in both languages". Applies
-  to the desktop composition; below desktop width the approved board
-  structures stand (Decision 81 (e)). Files changed: 07, `CLAUDE.md` (master
-  copy; Karim copies it into `deixen-app` before Step 4, as S3-03), Build Spec
-  §2 and §7D item 6 (pointer), 08 §28 (header mirroring line), 13, 00 (A10).
+### Decisions of 2026-10-15 — Historical Step 4 implementation record
 
-- **Decision 81 — The chosen identity, and Step 4's design scope restated.
-  Closed — Karim, 2026-10-13** (D29 item 2: visual direction; D78 "after
-  it"; Execution Plan §5 for the new folder). Karim chose in the project chat:
-  Step 4 Part 1, 17:07 — «موافق علي التوصية.. كمل التاسك» (the recommendation
-  of handoff 2026-10-13 (j) §9: choose this identity, with the two lines in
-  (b) below); Part 2, 22:21 — «موافق إن الجزء التاني ما يغيّرش حاجة، يعني لا B
-  ولا C، وتتسجّل الهوية زي ما اخترتها في الجزء الأول». He approved the restated
-  scope (d)–(f), the folder (g) and not using Claude Design's refinement on
-  2026-10-13, 22:58 — «موافق علي توصياتك..» (the project lead's three
-  recommendations in the chat).
+- **Decision 82 — Historical implementation checkpoint.** The application build and content changes from this period remain implementation history. All visual selections, presentation details, and detailed visual-design approvals recorded in this checkpoint are withdrawn under Decision 100. Any non-visual Amadeus, learning, or content behavior remains governed by the current Verified Reference, Build Specification, and approved content files — not by this historical design checkpoint.
 
-  **(a) What is chosen.** The DEIXEN Kit (desktop), Kit v0.2.1 of 2026-10-13
-  as Karim chose it, with its reference renders — the Terminal states sheet r1
-  (S1–S7, 2026-10-12) and the Flight Deck and Growth renders of Step 4 Part 1
-  (baseline B1–B3 and fixes X1–X4, 2026-10-13). Elements: K1 two voices
-  (Amadeus and the learner's entries in JetBrains Mono, unlabelled; DEIXEN in
-  Inter / Noto Sans Arabic); K2 the cell family (cursor, the refused cell with
-  a mono "?", the wrong-character cell, the fix cell); K3 the light (one "now"
-  per region, square and flat, never dimming history); K4 the rail and the
-  numbered exchange; K5 lines that join (rail, red tie, booking line, booking
-  chain); K6 dashed = not settled; K7 colour jobs on a near-black ground
-  (frosted white for interaction only, red for refused and wrong entries,
-  errors and Reset everything, green only for "Correct in DEIXEN", no brand
-  accent); K8 composition (Decision 80); K9 the verified Amadeus response in
-  the training line's place; K10 controls (2 px corner, one filled control per
-  screen, no pills, icons or keycaps). Shell (Karim, 2026-10-13, Kit G3): the
-  Terminal's shell on every screen — 64 px bar with a 1 px rule under it, nav
-  centred, 32 px page margins, 48 px column gap, the Terminal's language
-  control. One token layer (Kit G5b): the Terminal's rendered values. The
-  refused-entry mark is the refused cell (K2), approved by Karim 2026-10-12
-  over ✕. Record of the work: the Identity Finish Plan (2026-10-12), handoffs
-  2026-10-12 (b)–(i) and 2026-10-13 (j)–(k), the critic report of 2026-10-13.
-  Claude Design's refinement (Decision 79) is not used: Karim recorded the
-  direction as chosen.
-
-  **(b) The two lines that go with the choice** (handoff (j) §9): (1) screens
-  with no record are quiet by design under this kit — the Terminal carries the
-  identity; Flight Deck and Growth carry the shell, the grid and the chain
-  (finish-plan tests F4 and F5-B failed and stay failed; Karim stopped step 3
-  on 2026-10-13); (2) critic fix 7 — a record-derived element (for example the
-  learner's latest exchange with its cell) on screens with no record — stays
-  an open question, with the product question Karim parked (should a status
-  show its entries?), for after Step 4 and the learner re-test.
-
-  **(c) Karim's two hypotheses, not adopted** (handoff (k)): B — drawing the
-  red tie in once (200 ms or 420 ms) added no identity; C — a rounded or
-  "glass" light read as a selected pill or card, which K3 forbids. K3 stays
-  square and flat. The kit has no motion rule (gap G6): Step 4 adds no motion
-  the kit does not name; everything stays at zero under reduced motion.
-
-  **(d) What this replaces or amends.** Replaced at Step 4 as the slice's
-  visual design: direction A "Margin" and its light values (D31, D42; D77 item
-  1 already superseded light-led). Typefaces (D42): IBM Plex Mono, Public Sans
-  with IBM Plex Sans Arabic, and Literata with Noto Naskh Arabic are replaced
-  by JetBrains Mono (record), Inter (English) and Noto Sans Arabic (Arabic) —
-  all under the SIL Open Font License. Kept: header lockup B (the wordmark was
-  not explored, D78), drawn in the dark values; the nav stays centred while
-  the wordmark is under about 300 stage px. The approved boards in
-  `design/phase4/` stay the record of structure, behaviour, words, ARIA and
-  the phone and tablet layouts; where their look differs from the kit, the kit
-  governs (e). The knowledge copy `design/phase4/tokens.css` stays the D42
-  record; the new token file's sha256 is recorded when Karim accepts the
-  Detour Closing Report. Content (through D77 item 6; both copies identical,
-  F-21): `ui.unverifiedMarker` gets the wording Karim approved on 2026-10-12 —
-  EN "Official Amadeus pattern; small details may differ in the real system,
-  so don't memorise them." AR «النمط الرسمي في Amadeus، لكن تفاصيله الصغيرة قد
-  تختلف في النظام الحقيقي، فلا تحفظها.» — drawn as a dashed rule the width of
-  the display with the note under it (K6); it names no detail (details stay in
-  `disc.6`). Knowledge copies changed now; Step 4 changes the app copies (e).
-
-  **(e) Step 4's design scope, restated** (replaces D69 (b) only where named;
-  everything else in D69 (b) stands — the definition, limits (1)–(4), the
-  exclusions, `src/ui/**` as the only source path, D30 placement, isolation on
-  a feature branch from `step4-base`):
-  1. *Token file.* `src/styles/tokens.css` may be edited, only to implement
-     this identity: one dark theme under the existing role names (no light
-     theme is kept or designed); a role for the error and refused state (D77
-     item 2) and for the light (K3), added only where no existing role fits;
-     the kit's values; layout values `--layout-header` 56→64 px,
-     `--layout-page-margin` 40→32 px, `--layout-column-gap` 40→48 px, and the
-     record grid (number column 40 px, gutter 20 px, text inset 16 px);
-     radius square by default, 2 px for cells and controls, 4 px for the
-     rail's turn. Roles the kit does not use stay in the file unless removing
-     one is needed. Step 4 lists every token it changes or adds, with the kit
-     element it serves.
-  2. *Values the kit does not name* (gap G4 and similar) come from the
-     Terminal reference render for the same role. Where the reference renders
-     disagree with each other, the Terminal's value wins (Karim, 2026-10-13:
-     "the Terminal does not change"), unless WCAG 2.1 AA fails — then the
-     smallest change that passes, applied the same on every screen and
-     reported. Named cases: one value for the K5 line on every screen (the
-     Terminal draws #333, the Flight Deck and Growth chain #666, X1); the
-     nav's current state (critic F9: 1.10:1 band, 2.61:1 text against idle) —
-     Step 4 must pass WCAG 2.1 AA here; the language control becomes a real,
-     focusable control in the Terminal's form.
-  3. *Typefaces.* Delivered the way the current typefaces are delivered. Step
-     4 may add the three typefaces' font files where the current font files
-     live and their licence texts in `docs/licenses/`; if that needs a new
-     dependency or any file outside these places, Step 4 stops at that point
-     (return path).
-  4. *Boards.* Desktop (1280–1440): the kit and its reference renders govern
-     the look; Step 4 lists each difference from the `design/phase4/` boards
-     with the kit element it serves (as D69 (b) already asks). Phone and
-     tablet (320–1024): the boards' structure, drawn with the kit's tokens and
-     elements; not explored — shown to Karim in the Step 4 report. Margin
-     elements the kit does not carry (the margin rule, proof marks, leaders)
-     are not drawn; each removal is listed with the kit element that now does
-     its job.
-  5. *Option C* (Decision 80) at desktop width.
-  6. *Strings.* `ui.unverifiedMarker` joins the keys Step 4 may change, only
-     to the wording in (d), in both app copies.
-  7. *The refused cell.* The refused-entry mark is the "?" cell (K2), not ✕.
-  8. *Not in Step 4:* the `INVALID FORMAT/NOT ENTERED/` line (Kit §4 item 4).
-     It changes what the Terminal shows, so it is not design work: it lands
-     as its own task — the V-entry in the Verified Reference (D12), then the
-     `slice.json` mapping in both copies, then the engine — started by Karim.
-     Step 4 does not wait for it: K9 applies to whatever line the engine
-     returns.
-  Step 4 reads, in this order: this decision; the kit and reference renders
-  in `design/identity/` (g); the Build Spec; the boards.
-
-  **(f) Open after this decision** (named, not decided): G4 type values
-  where the reference renders do not settle them (Step 4 reports what it
-  used); G6 motion; the critic's logged rows of handoff (j) §4 — the brief
-  larger than the newest record line (K1 wording or the brief size), the
-  Arabic order of the panel's booking line, the K5 wording "the tie ends at
-  the dot" against the render's red line down the feedback; the quiet
-  assessment-run boundary (handoff 2026-10-12 (f) §4); icons in the top bar
-  (Karim's idea A, 2026-10-13 item 8: not tested; reopened only by him, with
-  the A/B test he set); (b) item 2. The learner re-test (F-11) may refine the
-  identity; it does not block Step 4.
-
-  **(g) Where Step 4 reads the identity** (Execution Plan §5; closes the
-  D79 open item on how a chosen direction reaches Claude Code): a read-only
-  folder `design/identity/` in this repository — the kit as chosen
-  (`DEIXEN_Identity_Kit.md`), the two reference renders (`.html`), the final
-  boards (`.png`, English and Arabic, 1440 and 1280) and `MANIFEST.md` with
-  each file's sha256. Like `design/phase4/` (D45), Step 4 checks each sha256
-  before relying on a file; a mismatch or a missing file means stop and ask.
-
-  Files changed: 07, Execution Plan (status line, §3, §5, §7), 13, 00 (A3,
-  A10), 04 (status note), Build Spec (§2, §5 marker wording), `CLAUDE.md`
-  (§2, §3 rule 2, §4, §8; master copy), the knowledge copies `text.json` and
-  `text-1.json` (`ui.unverifiedMarker`), Verified Reference §3 (the marker's
-  wording), 08 §28 (Decision 80), new folder `design/identity/`. Not affected:
-  the Constitution, 03 (structure unchanged), 06, LDS/LXA, the Design Brief (a record of what
-  Claude Design was asked), `design/phase4/` (kept as the D42/D45 record),
-  `slice.json` (no key added or removed). Reached later: `deixen-app` by Step
-  4; the Verified Reference and `slice.json` by the `INVALID FORMAT` task (e)
-  item 8.
-
-### Decisions of 2026-10-15 — Step 4 under way: its stop points answered (Karim, and by delegation D29)
-
-- **Decision 82 — Step 4's plan and checkpoint answered: the base, the
-  typefaces, the Ghost Mode explanation, the kit gaps, and a lighting
-  comparison. Partly closed — Karim, 2026-10-15** (items (b), (c) and the
-  request in (h): D69 "How a frozen decision is changed" — the return path,
-  one round, Karim decides; D29 item 2) **and by delegation D29** (items (a),
-  (d)–(g): applying recorded decisions and the chosen kit to cases they do
-  not draw; reversible by Karim). Karim answered through the two replies the
-  project lead wrote for him and he sent to the Step 4 session (Claude Code,
-  cloud, Opus 5.5, Max; S3-06): the plan reply and the checkpoint reply of
-  2026-10-15. This is a self-review by the project lead, not an independent
-  review (Constitution §9).
-
-  **(a) Base and branch.** D69 (c) requires HEAD = `step4-base` =
-  `8f9c355f3407fdbc33c9eebc5f7ff65e3989a434`. The session started on
-  `b44559e`, which carries Karim's copy of `CLAUDE.md` (expected by D80) and a
-  `.gitignore` change that no decision authorises (it stops ignoring
-  `coverage/`, `.vite/`, `playwright-report/` and `*.tsbuildinfo`). The
-  working branch (`claude/sleepy-archimedes-lgsz6i`; the name is the cloud
-  platform's) starts at `step4-base`; its first commit is the master
-  `CLAUDE.md` unchanged (sha256
-  `7a992a23aae1892781236695e229ff74f4bac03ee359f1336b4394eed78d5d55`); the
-  `.gitignore` change is not on the branch. **Open:** the `.gitignore` change
-  of `b44559e` — Karim, after Step 4.
-
-  **(b) Typefaces (D81 (e) item 3 stop point) — Karim: approved.**
-  `@fontsource/jetbrains-mono`, `@fontsource/inter` and
-  `@fontsource/noto-sans-arabic` at exact pinned versions, weights 400, 500
-  and 600 only (the reference renders use only these), only the subsets the
-  screens use; the five former `@fontsource` packages and their imports
-  removed; the three SIL OFL texts in `docs/licenses/` (the former licence
-  files stay). Widens D69 (b) "Source paths" for these named changes only:
-  `package.json` and `package-lock.json` (these dependencies only; no other
-  package upgraded), `src/main.tsx` (the font import lines only),
-  `docs/licenses/` (the three texts).
-
-  **(c) `ui.ghost.explain` — Karim: changed.** After D81 the explanation
-  described colours the screen no longer has (blue entries, black answers). It
-  is an excluded key of D69 (b); the change is a Freeze change by Karim through
-  the content pipeline (D28, D77 item 6). Only the colour words are removed:
-  EN "DEIXEN types each entry on a demonstration booking. Amadeus answers as it
-  will when you practise." AR «يكتب DEIXEN كل إدخال على حجز توضيحي. ويردّ
-  Amadeus كما سيفعل حين تتدرّب.» Knowledge copies `text.json` and
-  `text-1.json` changed now; Step 4 changes the app copies; the two must be
-  identical before Step 4 is pushed (F-21). Ghost Mode entries take the
-  Terminal's ordinary entry look (K1, K4); no new colour.
-
-  **(d) The F-items stay in Step 4** (D69 (c): items 1–4 → their
-  presentation; F-06 (d) lands in Step 4). F-05's question and two notices are
-  interface copy for system states; D69 F-05 assigns their new `ui.*` keys to
-  Step 4, so `CLAUDE.md` §3 rule 3 (learning and Amadeus content) does not
-  apply. Claude Code drafts them in English and Arabic under limit (4); the
-  project lead reviews the wording; Karim approves it in the Step 4 report.
-
-  **(e) Training-line states the kit does not draw** (project lead): (i)
-  refused with no verified Amadeus message — the "?" cell (K2), dotted rail,
-  red tie to its feedback, the labelled training line in K9's place; (ii) as
-  K9 — grey label, solid rail; (iii) outside the simulation (`tm.notRecognized`,
-  `tm.notCovered`, `tm.sliceEnd`, second name) — label, no "?" cell, no red, no
-  tie, dotted rail; **the V-13 bypass** (Build Spec §6A item 2: the booking is
-  filed, the result is `invalid`) — no "?" cell (the system did not refuse
-  it), solid rail, red tie to its feedback. Each state is told apart by text
-  and structure, never colour alone (D77 item 2). The K5 line keeps one value
-  (#333) and the rails keep #333 and #4a4a4a: the state is carried by text and
-  label, and the rail is a supporting mark. **Open:** K2's wrong-character and
-  fix cells are not drawn — the bridge does not report which character is
-  wrong, and the UI may not compute it (D69 (b)); they need a bridge fact in a
-  Phase 6 bridge task.
-
-  **(f) Width.** At 1024 the boards' structure stands (D80; D81 (e) items
-  4–5). Confirms the recorded rule.
-
-  **(g) Evidence and the marker note.** Under D69 (b) the verification loop
-  regenerates the existing files in `docs/screens/` and `docs/a11y/`, so no
-  evidence shows the former light design. The `ui.unverifiedMarker` note is
-  DEIXEN text: on phones it stays inside the visible width of the record
-  (Arabic from the visible right edge, English from the visible left edge);
-  the dashed rule keeps the display's width (K6); engine output is never
-  reflowed (limit 1).
-
-  **(h) Lighting — Karim's request, a comparison, not a decision.** At the
-  checkpoint Karim found the screen uniformly dark and asked for a lighting
-  distribution that gives it presence. A first comparison of flat surface
-  steps (L1, L2) was not what he meant (Karim, 2026-10-15: he meant the
-  cinematic light of the earlier exploration — Stage 5 E1 and Stage 6 / C6,
-  which C8R kept). This would change the chosen identity's values (D81 (a)),
-  so only Karim decides it, from screenshots. Step 4 renders L0 (as built)
-  against: CA — one neutral light model (a soft source off-canvas top-left;
-  the ground falls off toward the bottom-right; the Terminal display opaque,
-  lighter at its left and deeper at its right; edges facing the light a little
-  brighter; soft shadows falling away from it); CB — CA plus Stage 6's rule
-  "light follows attention" (a soft pool around the current work zone — the
-  newest exchange, the entry line and the feedback tied to them — and the
-  chrome receding). Within K3 (one "now" per region, square and flat, history
-  never dimmed), with no hue, no glass or blur, no glows, streaks or motion,
-  and at Stage 6 strength (Karim, 2026-10-08: once the light reads as a
-  separate effect, the line is crossed); each with a WCAG 2.1 AA contrast
-  table. `tokens.css` keeps L0 until Karim chooses; his choice is recorded as
-  a new decision. Project lead's recommendation: CB.
-
-  Files changed: 07, 13, Execution Plan (status line), 00 (A10), the knowledge copies
-  `text.json` and `text-1.json` (`ui.ghost.explain`). Not affected: the
-  Constitution, 03, 04, 06, 08, LDS/LXA, the Build Spec, the Verified
-  Reference, `design/identity/`, `design/phase4/`, `CLAUDE.md`, `slice.json`.
-  Reached later: `deixen-app` by Step 4 (the app copies of
-  `ui.ghost.explain`, the typefaces, the states above).
-
-- **Decision 83 — Lighting, no boxes, and the typeset wordmark. Closed —
-  Karim, 2026-10-15** (D29 item 2: visual direction; amends D81 (a) and (d)
-  where named; answers D82 (h)). Karim chose from the Step 4 renders in the
-  project chat, after two rounds (flat surface steps L1/L2 rejected; the
-  cinematic light CA kept, then refined by him): **(a) Light.** One very wide,
-  soft radial light in the ground itself, from off-canvas top-left, fading into
-  the black with no visible boundary (11 stops), with static grain of at most
-  2%; neutral, no hue; the same on every screen and in both languages; the only
-  lighting — no lit surfaces, glows or motion. **(b) No boxes.** No surface,
-  frame, border, card fill or shadow around the Terminal or the DEIXEN panel's
-  blocks; everything sits on the ground; separation by spacing only (32 px
-  between DEIXEN sections, as in the kit render). Kept: K3 (square, flat, the
-  brightest "now"), the rail, the red tie and its dot, the K6 dashed rule, the
-  dotted booking rule, the 1 px rule under the bar, controls, the refused cell,
-  and the #333 hairline on question dialogs (a dialog over a dimmed page needs
-  its edge). Floating cards and the CB attention pool were tried and not
-  adopted. **(c) Wordmark.** Lockup B is replaced in the bar by the name set as
-  text: "DEIXEN" in Inter 600, uppercase, wide letter-spacing by CSS (never real
-  spaces), record-ink colour, no drawn mark; the same in both languages. Not a
-  logo decision (the name stays provisional, Constitution §1). **(d) AA fixes
-  in the same work:** the meta grey moved to the smallest value that passes AA;
-  the ">" of the current line takes the DEIXEN label grey (styling only; record
-  text unchanged). WCAG 2.1 AA measured at the lightest ground point under the
-  record and the panel, at 1440, 1280 and 1024, in both languages (Step 4
-  report). **Known limit:** Safari on iOS may draw the fixed background a shade
-  off under the phone's number column (app ISSUES I-35). Landed in
-  `deixen-app` on the Step 4 branch (local commit `1648d8b`, not pushed).
-  Files changed: 07, 13, 00 (A10). Reached later: `CLAUDE.md` and the Build
-  Spec only if Step 4's closing shows a line that names lockup B or card
-  surfaces (checked at the Detour Closing Report); `design/identity/` stays the
-  record of the kit as chosen on 2026-10-13.
+- **Decision 83 — Historical visual-design record. Superseded by Decision 100.** This entry carries no current visual identity, visual-design, typography, theme, layout, or styling authority. The implementation history does not imply current approval of the appearance.
 
 - **Decision 84 — The Detour Closing Report accepted; Step 4's design
   changes join the project. Closed — Karim, 2026-10-15** (D68, D69: Karim
@@ -3924,7 +3392,7 @@ If a dependency has not landed:
   §9). Basis: `DEIXEN_Identity_Closure_2026-10-22.md` §3 ("the scenario runs as a mode inside the Terminal"; product
   structure, kept out of the identity) and D91 (k) as drafted, which left it to its own decision and an impact check.
   **(a) The Scenario Bank area is a case page.** It holds no Terminal and no record. It opens with the route band (D91 (c);
-  Kit v0.3 K11), drawn only from the scenario's own task data (`tasks.scenario`, JED to DXB). Under it, the case in
+  as a scenario-case experience, drawn only from the scenario's own task data (`tasks.scenario`, JED to DXB). Under it, the case in
   existing words only: `scn.title`; `scn.brief`; `ui.objective` with `scn.objective`; `ui.brief.constraints` with
   `scn.constraints`; the case's result exactly as the scenario row shows it (Build Spec §7B item 19: `ui.growth.completed`,
   or the dash with `ui.dash.notCompleted`); one primary button, `ui.fd.openScenario`; and `ui.fd.moreScenarios` labelled
