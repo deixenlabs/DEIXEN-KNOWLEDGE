@@ -15,6 +15,7 @@ owns: How work is performed in DEIXEN — method, authority boundaries, evidence
 | 2026-09-24 | §10, §17 | Reading note only (text unchanged): references to a separate "Opus review stage" describe the earlier plan; under the current Execution Plan, §10's reassessment principle applies to the project lead's reviews | Karim (07 Decisions 16–17) |
 | 2026-09-25 | §5 | Repository address updated to `https://github.com/deixenlabs/DEIXEN-KNOWLEDGE` (the old address only redirects there) | Factual correction; Karim informed. Decided by Karim 2026-10-03 (07 Decision 71) |
 | 2026-10-25 | §9 | Project lead role (review, editing, synchronization, Amadeus verification, execution preparation/implementation within authority) and standing technical delegation of Decision 29 moved from Claude (Opus) to Gemini (Gemini 4 Argon as primary project lead); roles attach to tasks, not model names; self-reviews remain labeled as self-reviews | Karim (07 Decision 93) |
+| 2026-11-28 | §9 | Current project team set to Fable 5.2 (two strategic engagements), Claude Opus (standing project lead and implementation executor; D29 delegate), Claude Sonnet and Claude Haiku (implementation executors); D17/D93 current-role assignments superseded where inconsistent; owner-reserved matters and non-delegable Amadeus verification preserved | Karim (07 Decision 99) |
 
 This document governs how work is performed inside the DEIXEN project.
 
@@ -415,69 +416,32 @@ No model or developer may substitute its own memory, intuition, or judgment for 
 
 ---
 
-## 9. CURRENT MODEL AND TOOL ROLES *(amended 2026-09-24 — 07 Decision 17; 2026-10-25 — 07 Decision 93)*
+## 9. CURRENT MODEL AND TOOL ROLES *(amended 2026-11-28 — 07 Decision 99; historical amendments 2026-09-24 D17 and 2026-10-25 D93)*
 
-*(Reading note, 2026-10-25 — 07 Decision 93: Karim moved the project lead role (review, editing, synchronization, Amadeus verification under Decision 12, and execution preparation/implementation within authority) and the standing technical delegation of Decision 29 from Claude (Opus) to Gemini (Gemini 4 Argon as primary project lead). Roles attach to tasks, not model names. Self-reviews remain labeled as self-reviews under Decision 17. All boundaries of Decision 29 and the non-delegable Amadeus Verification Standard (Decisions 12, 13) remain unchanged. Operating Constitution §9, Execution Plan §2, and 07 Decisions 17 and 29 are read with this substitution going forward.)*
+*(Reading note, 2026-11-28 — 07 Decision 99 establishes the current project team. Decision 17's original roster and Decision 93's transfer to Gemini are historical role assignments superseded where inconsistent with D99. Decision 29's reserved matters and delegation mechanics remain in force; its current delegate is Claude Opus. Roles attach to assigned responsibilities, not automatically to a model name or product surface.)*
 
 Karim
 
-Final human authority, as defined in §8.
+Final human authority, as defined in §8 and the reserved matters in 07 Decision 29.
 
-Gemini — Project Lead *(formerly Claude Opus; 07 Decision 93)*
+Fable 5.2 — Project Developer, Planner, and Strategic Expert *(07 Decision 99)*
 
-Under the current execution plan, Gemini (Gemini 4 Argon as primary project lead, assigned by Karim in 07 Decision 93) leads the project's file work: it reviews, edits, synchronizes, performs Amadeus web verification under the Verification Standard (07 Decision 12), and prepares execution within the standing technical delegation of Decision 29.
+Fable has exactly two planned project engagements: one at the beginning of the project development/build cycle to establish and challenge the strategic direction and plan; and one after the planned build is complete, before Karim's learner trial, to review and challenge what was built. It is not the day-to-day project lead and does not coordinate routine implementation between those engagements. No additional project engagement is authorized unless Karim explicitly changes the decision. Fable's recommendations do not become decisions merely because of its strategic role. Its post-build review does not replace Karim's learner trial and is not a formal independent review.
 
-Karim has waived a separate independent review. The project lead's reviews are therefore self-reviews and must be labeled as such — never presented as independent (07 Decision 17).
+Claude Opus — Project Lead and Implementation Executor *(07 Decision 99; current Decision 29 delegate)*
 
-When reviewing, the project lead's purpose is not to search for reasons to approve. Its purpose is to search for:
+Opus is the standing operational project lead while Fable is not in one of its two scheduled engagements. Opus is both a project leader and a hands-on implementation executor. It coordinates and allocates implementation work among Opus, Sonnet, and Haiku according to their capabilities, and works directly with Karim on project decisions and changes. Under the standing delegation of Decision 29, as transferred by D99, Opus may decide, apply, and record matters not reserved to Karim as "by delegation (D29)", report them briefly, and remain subject to Karim's right to reverse them. All D29 reserved matters remain with Karim; Opus must obtain Karim's explicit decision before treating a reserved change as approved. Its reviews are self-reviews unless a validly assigned independent review says otherwise.
 
-- Defects.
-- Contradictions.
-- Unsupported assumptions.
-- Authority-boundary problems.
-- Evidence gaps.
-- Implementation/domain conflicts.
-- Hidden dependencies.
-- Scope expansion.
-- Weaknesses in learning or architecture.
-- Simplifications that materially damage the project.
+Claude Sonnet and Claude Haiku — Implementation Executors *(07 Decision 99)*
 
-The project lead does not become the source of truth. It has no canonicalization authority merely because it authored or revised a document, and its recommendations do not become decisions until Karim approves them. All authority boundaries of Decision 29 and the non-delegable Amadeus Verification Standard (Decisions 12, 13) remain unchanged.
+Sonnet and Haiku execute bounded project tasks with Opus. Opus assigns work according to the capabilities relevant to each task. They may identify defects, challenge assumptions, and recommend improvements within their assigned work, but neither holds standing project-lead authority nor receives the D29 standing delegation. They escalate matters outside the assigned task or reserved to Karim.
 
-Claude Code
+Other AI Models and Tools
 
-Claude Code implements approved decisions.
+No other AI model or tool has an active project role unless Karim explicitly adds it through a later decision. Karim may request consultative input from another tool; that input does not make the tool a project member, confer authority, or authorize execution or file changes. A product surface or execution environment does not itself become a project participant and does not create authority. The use of an environment to run an approved model must preserve the model's assigned role, task scope, and permissions.
 
-It has delegated technical authority for ordinary implementation within approved boundaries.
+The waiver of a separate formal independent-review stage under Decision 17 remains in force. Self-reviews must be labeled as such. Fable's scheduled post-build strategic review is not to be described as a formal independent review. The Amadeus Verification Standard and teaching boundary under Decisions 12 and 13 remain non-delegable.
 
-It must not:
-
-- Redefine the product.
-- Invent a curriculum.
-- Change the meaning of evidence.
-- Add scope.
-- Or reinterpret decisions merely to make implementation easier at the expense of project intent.
-
-If implementation reveals that a decision is unresolved, Claude Code must stop at that boundary and escalate the issue rather than inventing an assumption.
-
-Claude Design
-
-Claude Design is a partner in visual and UX exploration.
-
-It may:
-
-- Propose alternatives.
-- Identify UX risks.
-- Explore directions.
-- Improve proposed visual implementation.
-
-It does not hold final authority over visual direction.
-
-Final visual implementation is governed by the current decision state and Karim's approval.
-
-Other AI Tools
-
-Sonnet, ChatGPT, Manus, and any other AI tool have no project role. Karim may choose to consult any tool; its output is consultative input only — never a source of truth and never a decision.
 
 ---
 
