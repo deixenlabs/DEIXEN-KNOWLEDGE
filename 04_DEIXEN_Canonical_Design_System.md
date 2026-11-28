@@ -1,131 +1,103 @@
 ---
-name: DEIXEN Canonical Design System & UX Principles
-owns: Product-facing design principles, experience-quality constraints, accessibility, responsive behavior, anti-patterns, and current visual-approval status
+name: DEIXEN Canonical UX, Accessibility & Visual Approval Status
+owns: Non-visual product UX requirements, accessibility, localization, validation expectations, and current visual-approval status
 supersedes reading in isolation: AeroBridge_Design_System_and_UX_Principles.md, DESIGN_SYSTEM_UI_BLUEPRINT.md
 ---
 
-# DEIXEN — Canonical Design System & UX Principles
+# DEIXEN — Canonical UX, Accessibility & Visual Approval Status
 
 ## Authority and Current Status
 
-**Product positioning — CLOSED.** DEIXEN should read as professional,
-operational, serious aviation-operations software. It should not drift
-toward a consumer app, classroom product, generic LMS, entertainment
-dashboard, or similar positioning. This is a product-positioning decision,
-not an approval of a particular visual treatment.
+**Product positioning — CLOSED.** DEIXEN is a training and work-simulation
+product for aviation travel operations. It is not a travel-booking product,
+airline, travel agency, generic course library, or certification provider.
+This is product scope and positioning only; it does not prescribe a visual
+style.
 
 **Visual identity and detailed visual design — OPEN (07 Decision 100,
-2026-11-28).** No visual identity or detailed visual-design baseline is
-currently approved. This includes the product's overall visual language and
-its specific visual selections. No earlier design choice, design artifact,
-prototype, exported board, or implementation appearance is a current
-authority or a required starting point for future visual work. Existing
-application code remains its current technical state; it is not evidence of
-an approved visual direction.
+2026-11-28).** No visual identity, visual language, visual system, or
+detailed visual-design baseline is currently approved.
 
-Decision 100 does not change product architecture, the five-area structure,
-Home/Learning responsibilities, operational workflows, learning design,
-Amadeus truth, assistance rules, assessment, evidence, Growth, Arabic/English
-support, or other non-visual decisions. It does not authorize a redesign or
-implementation task. Any future visual exploration requires separate
-authorization from Karim and his explicit approval before adoption.
+No prior aesthetic preference, logo or brand treatment, composition, layout,
+color, typography, theme, imagery, motion, component appearance, spacing
+system, shape language, or design artifact is a current approval or binding
+starting point. Existing application appearance is implementation state
+only, not evidence of design approval.
 
-This document therefore owns durable product-facing design principles and
-quality constraints. It does not define an approved brand identity, a
-palette, a typeface system, a theme, or a finished screen composition.
+Any future visual exploration must start from a new, separately authorized
+task. A proposal becomes current only after Karim explicitly approves it.
+This file does not authorize visual exploration, redesign, asset replacement,
+or implementation.
 
-## Design Principles
+This file owns non-visual product UX constraints, accessibility and
+localization requirements, validation expectations, and the current visual
+approval status. It does not preserve earlier aesthetic preferences or
+pre-approve any visual direction.
 
-DEIXEN should feel professional, precise, intelligent, calm under pressure,
-operational, trustworthy, and globally usable. The experience should
-communicate training for real operational responsibility, not entertainment
-or casual content consumption.
+## Non-Visual Product UX Requirements
 
-**Operational realism.** Interface decisions should support believable
-professional workflows and the learner's understanding of the work. The
-Terminal must remain the operational heart of the product and must not look
-like a game, a quiz interface, or a simple exercise screen.
-
-**Clarity over decoration.** Every visual element needs a clear purpose.
-Avoid decoration without function, excessive animation, and complexity that
-reduces usability. Visual hierarchy should help learners distinguish
-instructions, actions, system responses, task state, and evidence.
-
-**Purposeful use of color.** No color palette or fixed status-color mapping
-is currently approved. When a future design is proposed, color must carry
-clear meaning rather than decoration, and color must never be the only way
-to communicate status, error, success, warning, or action.
-
-**Readable typography.** No typeface system is currently approved. Future
-typography must provide strong hierarchy and excellent readability across
-Latin and Arabic scripts, desktop and mobile, dense operational data, and
-the Terminal. Typeface selection is a separate design decision requiring
-Karim's approval.
-
-**Responsive density.** Professional, balanced visual density matters
-across sizes. Cards and panels must not be enlarged merely to fill space or
-shrunk merely to fit more content. On mobile, the goal is organized
-compactness: minimal dead space, no excessive vertical stacking, no
-oversized or overcompressed controls, and no sacrifice of the Terminal's
-required workspace. Desktop is not simply mobile stretched wide; it should
-support genuine workspace density and simultaneous context.
+- **Operational truth:** the Terminal remains the authoritative simulation
+  environment. Amadeus output must follow the verified domain source and
+  must not be rewritten, fabricated, or confused with DEIXEN teaching text.
+- **Information distinction:** the product must make it possible to
+  distinguish learner input, system output, DEIXEN explanations, hints,
+  feedback, and recorded evidence. Their meaning must not depend on visual
+  styling alone.
+- **Evidence integrity:** interface copy and state presentation must not
+  imply that lesson completion, attendance, assisted work, or a final state
+  proves independent competence. Evidence and assessment meanings remain
+  governed by their owning canonical contracts.
+- **Truthful interaction:** a visible control must perform its stated action
+  or be truthfully identified as planned or unavailable. A successful state
+  must never be shown when the underlying action or persistence did not
+  succeed.
+- **Workflow continuity:** UX decisions must preserve the approved
+  operational workflow, Terminal authority, scenario behavior, learning
+  boundaries, and evidence rules. Detailed navigation and presentation
+  belong to their owning product decisions and future task specifications.
 
 ## Accessibility Baseline
 
 - **Contrast:** WCAG 2.1 AA — 4.5:1 for normal text and 3:1 for large text
-  and UI components. This is a floor for any future visual proposal.
+  and UI components. This is a minimum requirement for any future visual
+  proposal.
 - **Keyboard and focus:** every interactive element must be reachable and
-  operable by keyboard with a visible focus state, including the Terminal's
-  command input and tab-like segmented controls.
-- **Semantic structure:** segmented controls and mode switches must use
-  correct semantic roles and states, not styling alone.
+  operable by keyboard with a visible focus state, including Terminal input
+  and mode-switch controls.
+- **Semantic structure:** controls must expose appropriate names, roles,
+  values, and states to assistive technology; styling alone is insufficient.
 - **Touch targets:** primary actions should be at least 44×44 px. Dense
   secondary controls may use the WCAG 2.2 AA minimum of 24×24 px only where
   density genuinely requires it.
-- **Reduced motion:** motion must explain change, confirm actions, or improve
-  understanding. It must never be decorative and must respect the platform's
-  reduced-motion preference where exposed.
-- **Status communication:** do not rely on color alone; pair status colors
-  with text, shape, iconography, or another perceivable signal.
+- **Reduced motion:** any future motion must respect the platform's
+  reduced-motion preference. Motion must not be required to understand
+  task state, feedback, or system output.
+- **Status communication:** color must never be the sole signal for
+  success, error, warning, refusal, or other meaningful status.
+
+## Localization and Directionality
+
+Arabic and English with RTL and LTR support are a closed product decision
+(07 Decision 11). Future UX and implementation work must preserve correct
+reading order, script handling, input direction, and mixed-script behavior.
+The Terminal remains strictly left-to-right, including when the wider
+application interface is Arabic.
 
 ## Responsive Validation
 
-Validate at minimum: **320 / 360 / 390 / 430 px** on mobile and
-**768 / 1024 / 1280–1440 px** on tablet and desktop. Check real content,
-dense operational states, Arabic and English, and the Terminal workspace.
-The desktop experience should use additional width for genuine work context,
-not simply larger empty cards.
+No detailed responsive layout or breakpoint matrix is currently approved
+by this document. Every future implementation task must define and test a
+representative viewport matrix for small phones, larger phones, tablets,
+and desktop, using real Arabic and English content. The chosen viewports
+and acceptance criteria must be recorded in that task's approved scope;
+they must not be inferred from an earlier design artifact.
 
-## Design Anti-Patterns
+## Future Visual Approval Gate
 
-Avoid generic SaaS dashboard templates; classroom or children's-app
-aesthetics; over-gamification; content-library visual language; excessive or
-purposeless cards and card grids; excessive pill-based UI; repetitive hero
-sections; fake KPIs or meaningless decorative charts; decorative
-glassmorphism without functional need; consumer or travel-app aesthetics;
-visual complexity for its own sake; and visibly template-based or
-automatically generated design patterns.
+A future visual proposal must be reviewed as a new proposal, not as a
+continuation or revision of an earlier visual selection. Its scope must
+identify the surfaces and states it covers, show real DEIXEN content in
+Arabic and English, and include accessibility and responsive evidence.
+No palette, font, logo, layout, component treatment, or visual language
+becomes binding until Karim explicitly approves it.
 
-## Visual Vitality
-
-DEIXEN should feel professional without feeling sterile. Selective,
-high-quality imagery may add atmosphere or human presence where it supports
-the product narrative. Imagery must never become a gallery, a travel-style
-site, or a stock-image collection. No imagery or illustration language is
-currently selected.
-
-## Localization and RTL
-
-Arabic and English with RTL and LTR support are a closed product decision
-(07 Decision 11). The implementation must preserve correct reading order,
-script-specific typography quality, input direction, and mixed-script
-behavior. The Terminal remains strictly left-to-right even when the wider
-application interface is in Arabic.
-
-## Design Evaluation Framework
-
-Evaluate future proposals against: product-positioning alignment, support
-for the product mission, operational realism, user clarity, Terminal
-support, accessibility, multilingual quality, responsive behavior, and
-whether the experience supports credible professional capability rather
-than decorative claims.
