@@ -157,16 +157,13 @@ repository now hold the same current files. In the Project, `text.json` is
 `en/text.json` and `text-1.json` is `ar/text.json`; `text_PATCH.json` is
 obsolete (merged 2026-09-25).
 
-**Phase 4 working material (2026-09-25/26) — not project files.** The Claude
-Design session prompts (session 1; `DEIXEN_Phase4_Claude_Design_Prompt_Refinement_A.md`;
-`DEIXEN_Phase4_Claude_Design_Part1_Fixes.md`; `DEIXEN_Phase4_Claude_Design_Session3_Prompt.md`)
-and the directions artifact (https://claude.ai/artifact/PaSoos61b5By1yqdmUK1JM)
-are session inputs and outputs. **At the Phase 4 gate (07 D42, 2026-09-26)**
-the canvas at version `1790413092-0523` — the boards listed in Build Spec §2
-— became the approved design, and its `tokens.css` the one token file of
-the code repository (`deixen-app/src/styles/tokens.css`, CLAUDE.md §5); a
-read-only copy of those boards is in `design/phase4/` (07 D45). The
-session prompts stay working material.
+**Phase 4 working material (2026-09-25/26) — archived only.** Session
+prompts, working files, prototypes, board exports, and token files from this
+period remain repository history. Under 07 Decision 100, none is a current
+visual-design authority, an approved reference, or a required starting point
+for future work. Non-visual product, operational, content, accessibility,
+localization, and evidence decisions remain governed by their current owning
+sources.
 
 ---
 
